@@ -78,5 +78,10 @@
     "job": "waiter",
     "at": "20261128-235311",
     "video_id": "make:Accepted"
+  },
+  {
+    "job": "dentist",
+    "at": "20261129-235240",
+    "video_id": "make:Accepted"
   }
 ]

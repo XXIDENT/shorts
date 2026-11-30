@@ -2754,3 +2754,421 @@ trips:
   answer_big: 13 months
   answer_sub: last month is 5-6 days
   source: Ethiopian calendar (12 × 30 days + 5-6), Lucy at the National Museum, rough prices
+- id: uyuni
+  num: 100
+  name: Bolivia
+  city: Uyuni
+  tease: How big is Bolivia's Uyuni salt flat? Answer at the end!
+  tease_top:
+  - Uyuni salt flat
+  - How big?
+  tease_big: ??? km²
+  hook: Uyuni! The ground is all white salt.
+  quests:
+  - title: Visit the salt flat without sunglasses
+    say:
+    - An endless white salt flat! I left my sunglasses at the hotel.
+    after: Too bright to open my eyes! The glare is fierce.
+  - title: Take mirror photos
+    say:
+    - After rain, the salt flat turns into a mirror!
+    after: Like walking on the sky. Only in the rainy season!
+  - title: Sleep in a salt hotel
+    say:
+    - A hotel where walls and beds are made of salt blocks!
+    after: Don't lick the walls, they said. Probably salty!
+  answer_say: The answer! The Uyuni salt flat covers about 10,000 km². The biggest salt flat in the world!
+  answer_big: about 10,000 km²
+  answer_sub: the world's largest salt flat
+  source: Salar de Uyuni ~10,582 km², rough prices
+- id: quito
+  num: 101
+  name: Ecuador
+  city: Quito
+  tease: Is Quito's famous equator line really on the equator? Answer at the end!
+  tease_top:
+  - The equator monument
+  - On the real equator?
+  tease_big: '?'
+  hook: Quito! A city near the middle of the world.
+  quests:
+  - title: Balance an egg on the equator
+    say:
+    - They say eggs stand up on the equator. Let's try!
+    after: It rolled away. The equator doesn't make eggs stand!
+  - title: Ride the TelefériQo
+    say:
+    - A cable car up to a lookout about 4,000 m high!
+    after: Clouds below my feet! A row of volcanoes!
+  - title: Eat locro de papa
+    cost: 1.4
+    say:
+    - Locro de papa, a potato soup topped with avocado!
+    after: Melted cheese, so cozy. Perfect up in the mountains!
+  answer_say: The answer! The famous equator monument line is about 240 m off the real equator. An old measuring error!
+  answer_big: About 240 m off
+  answer_sub: measured again with GPS
+  source: Mitad del Mundo monument (~240 m from the true equator), rough prices
+- id: cartagena
+  num: 102
+  name: Colombia
+  city: Cartagena
+  tease: Where does Colombia rank in world coffee production? Answer at the end!
+  tease_top:
+  - Colombian coffee
+  - World rank?
+  tease_big: '#?'
+  hook: Cartagena! A walled city on the Caribbean.
+  quests:
+  - title: Photograph the fruit ladies
+    say:
+    - Fruit sellers in bright dresses! Click!
+    after: She held out her hand. A tip is expected for photos!
+  - title: Walk the walled city
+    say:
+    - Balconies overflowing with flowers! Walls wrap the town.
+    after: A cool breeze on the walls at sunset!
+  - title: Eat an arepa
+    cost: 1.1
+    say:
+    - An arepa, fried corn dough with an egg inside!
+    after: Crispy outside, gooey yolk inside!
+  answer_say: The answer! Colombia is one of the world's top 3 coffee producers, famous for arabica!
+  answer_big: top 3
+  answer_sub: with Brazil and Vietnam
+  source: International Coffee Organization data (Colombia ~3rd), rough prices
+- id: antigua
+  num: 103
+  name: Guatemala
+  city: Antigua
+  tease: How many volcanoes surround Antigua, Guatemala? Answer at the end!
+  tease_top:
+  - Antigua
+  - How many volcanoes?
+  tease_big: '?'
+  hook: Antigua! A colorful old town under volcanoes.
+  quests:
+  - title: Wait for a bus without waving
+    say:
+    - A colorful chicken bus is coming! I'll just wait at the stop.
+    after: It zoomed past! You have to wave it down.
+  - title: Watch a volcano
+    say:
+    - Smoke puffing from Fuego volcano in the distance!
+    after: At night, red lava glows. It's active!
+  - title: Drink Guatemalan coffee
+    cost: 2.1
+    say:
+    - A cup of coffee grown in volcanic soil!
+    after: Hints of chocolate. Rich and smooth!
+  answer_say: The answer! Antigua is surrounded by three volcanoes, and Fuego is still active!
+  answer_big: 3 volcanoes
+  answer_sub: Agua, Fuego, Acatenango
+  source: Volcanoes around Antigua (Agua, Fuego, Acatenango), rough prices
+- id: sanjose
+  num: 104
+  name: Costa Rica
+  city: San José
+  tease: What doesn't Costa Rica have that most countries do? Answer at the end!
+  tease_top:
+  - Costa Rica
+  - What's missing?
+  tease_big: '?'
+  hook: San José! A land of jungles and volcanoes.
+  quests:
+  - title: Touch a sloth
+    say:
+    - A sloth hanging in a tree! Maybe a little pet?
+    after: The guide stopped me. Never touch wild animals!
+  - title: Cross a cloud forest bridge
+    say:
+    - A hanging bridge over the cloud forest! Treetops below me.
+    after: A green bird zips through the mist!
+  - title: Eat gallo pinto
+    cost: 4.3
+    say:
+    - Gallo pinto, rice and black beans fried together! Breakfast!
+    after: Served with eggs and fried plantains!
+  answer_say: The answer! Costa Rica has no army. It abolished it in 1948 and spent the money on schools!
+  answer_big: An army
+  answer_sub: abolished in 1948
+  source: Costa Rica abolished its army (1948, 1949 constitution), rough prices
+- id: montevideo
+  num: 105
+  name: Uruguay
+  city: Montevideo
+  tease: What year did Uruguay host the first World Cup? Answer at the end!
+  tease_top:
+  - Uruguay's first World Cup
+  - What year?
+  tease_big: ????
+  hook: Montevideo! A city on a river as wide as a sea.
+  quests:
+  - title: Go swimming in July
+    say:
+    - It's July, so it's summer! Beach swim time!
+    after: Brrr! In the Southern Hemisphere, July is winter.
+  - title: Walk the Rambla
+    say:
+    - La Rambla, a seaside walk over 20 km long!
+    after: Everyone walks with a mate thermos under their arm!
+  - title: Eat a chivito
+    cost: 8.6
+    say:
+    - A chivito, a sandwich with steak, ham, cheese and egg!
+    after: Too thick for my mouth! Uruguay's national sandwich.
+  answer_say: The answer! The first World Cup was in Uruguay in 1930, and Uruguay won!
+  answer_big: '1930'
+  answer_sub: host Uruguay won
+  source: FIFA (1930 World Cup in Uruguay), rough prices
+- id: accra
+  num: 106
+  name: Ghana
+  city: Accra
+  tease: Where does Ghana rank in world cocoa production? Answer at the end!
+  tease_top:
+  - Ghana's cocoa
+  - World rank?
+  tease_big: '#?'
+  hook: Accra! Where chocolate's beans grow.
+  quests:
+  - title: Pay with my left hand
+    say:
+    - Bought mangoes at the market! Here's the money, left hand.
+    after: Her face froze. The right hand is the polite one!
+  - title: Watch a drum show
+    say:
+    - Drums on the beach! Everyone's dancing.
+    after: I joined in. The rhythm takes over!
+  - title: Eat jollof rice
+    cost: 2.9
+    say:
+    - Jollof rice, cooked in spicy tomato sauce!
+    after: Spicy and rich. Every West African country says theirs is best!
+  answer_say: The answer! Ghana is the world's 2nd biggest cocoa producer!
+  answer_big: 2nd in the world
+  answer_sub: Côte d'Ivoire is 1st
+  source: International Cocoa Organization (Ghana 2nd), rough prices
+- id: dakar
+  num: 107
+  name: Senegal
+  city: Dakar
+  tease: How tall is Dakar's giant monument? Answer at the end!
+  tease_top:
+  - Dakar's giant statue
+  - How tall?
+  tease_big: ??? m
+  hook: Dakar! At the western tip of mainland Africa.
+  quests:
+  - title: Eat from the middle of the shared plate
+    say:
+    - One big shared platter! I'll grab from the tasty middle!
+    after: Everyone laughed. You eat only from your side!
+  - title: See the giant monument
+    say:
+    - A giant bronze statue on a hill! Enormous!
+    after: Taller than the Statue of Liberty. Africa's tallest!
+  - title: Eat thieboudienne
+    cost: 2.9
+    say:
+    - Thieboudienne, tomato rice with fish and vegetables!
+    after: Senegal's national dish. The crispy bottom is the best!
+  answer_say: The answer! The African Renaissance Monument is about 49 m tall. The tallest statue in Africa!
+  answer_big: about 49 m
+  answer_sub: taller than the Statue of Liberty
+  source: African Renaissance Monument (~49 m, 2010), rough prices
+- id: portlouis
+  num: 108
+  name: Mauritius
+  city: Port Louis
+  tease: Which extinct bird lived only on Mauritius? Answer at the end!
+  tease_top:
+  - Only on Mauritius
+  - Which extinct bird?
+  tease_big: '?'
+  hook: Mauritius! A gem in the Indian Ocean.
+  quests:
+  - title: Stand on coral
+    say:
+    - Tired from snorkeling. I'll rest standing on the coral.
+    after: No! Coral is alive, and stepping on it kills it.
+  - title: See the underwater waterfall
+    say:
+    - From the air, it looks like a waterfall under the sea!
+    after: It's actually an illusion made by flowing sand!
+  - title: Eat dholl puri
+    cost: 1.1
+    say:
+    - Dholl puri, thin lentil flatbread wrapped around curry!
+    after: Soft and savory. A Mauritian street snack!
+  answer_say: The answer! The dodo lived only on Mauritius. It vanished in the 1600s!
+  answer_big: The dodo
+  answer_sub: extinct in the 1600s
+  source: Dodo (endemic to Mauritius, extinct 17th century), rough prices
+- id: kasane
+  num: 109
+  name: Botswana
+  city: Kasane
+  tease: How many elephants live in Botswana? Answer at the end!
+  tease_top:
+  - Botswana's elephants
+  - How many?
+  tease_big: ???
+  hook: Kasane! Gateway to elephant country.
+  quests:
+  - title: Stand up in the safari jeep
+    say:
+    - An elephant herd! I'll stand up to see better.
+    after: The guide said sit. Standing up startles the animals!
+  - title: Take a river safari
+    say:
+    - A boat safari on the Chobe River! A hippo yawns.
+    after: Elephants swimming across, trunks up like snorkels!
+  - title: Eat seswaa
+    cost: 4.3
+    say:
+    - Seswaa, slow-boiled shredded beef!
+    after: With maize porridge. A celebration dish!
+  answer_say: The answer! Botswana has about 130,000 elephants. The most in the world!
+  answer_big: about 130,000
+  answer_sub: world's largest elephant population
+  source: Botswana elephant population (~130,000, aerial surveys), rough prices
+- id: kigali
+  num: 110
+  name: Rwanda
+  city: Kigali
+  tease: What do Rwandans do on the last Saturday of every month? Answer at the end!
+  tease_top:
+  - Rwanda, last Saturday
+  - What happens?
+  tease_big: '?'
+  hook: Kigali! Called Africa's cleanest city.
+  quests:
+  - title: Get close to a gorilla
+    say:
+    - A mountain gorilla in the forest! One step closer!
+    after: The guide said stop. Stay at least 7 m away!
+  - title: Walk the clean streets
+    say:
+    - Walking around Kigali, and there's no litter anywhere!
+    after: Green trees on every hill. The land of a thousand hills!
+  - title: Drink Rwandan coffee
+    cost: 1.4
+    say:
+    - A cup of coffee grown on Rwanda's hills!
+    after: Fruity and bright!
+  answer_say: The answer! On the last Saturday of each month, Rwandans clean up together. It's called Umuganda!
+  answer_big: A national cleanup
+  answer_sub: Umuganda
+  source: Rwanda's Umuganda (last Saturday monthly), 7 m gorilla distance rule, rough prices
+- id: bishkek
+  num: 111
+  name: Kyrgyzstan
+  city: Bishkek
+  tease: Does Kyrgyzstan's Lake Issyk-Kul freeze in winter? Answer at the end!
+  tease_top:
+  - Lake Issyk-Kul
+  - Does it freeze?
+  tease_big: '?'
+  hook: Bishkek! A country that's 90% mountains.
+  quests:
+  - title: Wave at a golden eagle
+    say:
+    - A golden eagle on a hunter's arm! I wave like crazy.
+    after: It flared its wings! Sudden moves scare it.
+  - title: Visit Lake Issyk-Kul
+    say:
+    - Lake Issyk-Kul, a huge lake ringed by snowy peaks!
+    after: It goes on forever, like a sea!
+  - title: Eat lagman
+    cost: 2.9
+    say:
+    - Lagman, hand-pulled noodles with stir-fried meat!
+    after: So chewy. A Silk Road noodle!
+  answer_say: The answer! Lake Issyk-Kul never freezes, even in winter. Its name means "warm lake"!
+  answer_big: It never freezes
+  answer_sub: the name means "warm lake"
+  source: 'Lake Issyk-Kul (doesn''t freeze: salty and deep), rough prices'
+- id: manama
+  num: 112
+  name: Bahrain
+  city: Manama
+  tease: How old is Bahrain's Tree of Life? Answer at the end!
+  tease_top:
+  - Tree of Life
+  - How old?
+  tease_big: ???
+  hook: Manama! An island nation in the Gulf.
+  quests:
+  - title: Drink water in public during Ramadan
+    say:
+    - So hot! Gulping water in the middle of the street!
+    after: During Ramadan, don't eat or drink in public by day!
+  - title: See the Tree of Life
+    say:
+    - One big tree standing alone in the desert!
+    after: Where it gets water is still a mystery!
+  - title: Visit a pearl shop
+    say:
+    - A shop of pearls from Bahrain's sea! Sparkling.
+    after: Divers once gathered them by hand. It's a UNESCO site!
+  answer_say: The answer! The Tree of Life is about 400 years old, in a desert with almost no rain!
+  answer_big: about 400 years
+  answer_sub: alone in the desert
+  source: Bahrain's Tree of Life (~400 years), Pearling Path UNESCO (2012), rough prices
+- id: boracay
+  num: 113
+  name: Philippines
+  city: Boracay
+  tease: How long is Boracay's White Beach? Answer at the end!
+  tease_top:
+  - Boracay's White Beach
+  - How long?
+  tease_big: ??? km
+  hook: Boracay! Sand as white as snow.
+  quests:
+  - title: Build a sandcastle
+    say:
+    - White sand! Time to build a giant sandcastle!
+    after: Beach patrol came. Sandcastles are banned here!
+  - title: Ride a paraw sailboat
+    say:
+    - A paraw sailboat with outriggers! Into the sunset!
+    after: Orange sky, sparkling sea!
+  - title: Drink a mango shake
+    cost: 1.8
+    say:
+    - Boracay's famous mango shake! Large, please!
+    after: Like a whole mango in a cup. So thick!
+  answer_say: The answer! Boracay's White Beach is about 4 km long, with sand as fine as flour!
+  answer_big: about 4 km
+  answer_sub: sand as fine as flour
+  source: Boracay White Beach ~4 km, 2019 sandcastle ban, rough prices
+- id: yogyakarta
+  num: 114
+  name: Indonesia
+  city: Yogyakarta
+  tease: How many Buddha statues does Borobudur have? Answer at the end!
+  tease_top:
+  - Borobudur
+  - How many Buddhas?
+  tease_big: ???
+  hook: Yogyakarta! A city of temples and volcanoes.
+  quests:
+  - title: Climb straight to the top
+    say:
+    - Borobudur! Straight up to the top!
+    after: Blocked! The top has a daily limit and special sandals.
+  - title: See sunrise over the temple
+    say:
+    - The sun rises over misty jungle, with volcanoes beyond!
+    after: Light streams between bell-shaped stupas. Magical!
+  - title: Eat gudeg
+    cost: 1.4
+    say:
+    - Gudeg, young jackfruit stewed sweet!
+    after: Sweet and tender. Yogya's signature dish!
+  answer_say: The answer! Borobudur has 504 Buddha statues. The largest Buddhist temple in the world!
+  answer_big: 504 statues
+  answer_sub: world's largest Buddhist temple
+  source: UNESCO Borobudur (504 Buddha statues), 2023 upper-level limits, rough prices

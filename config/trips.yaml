@@ -4121,3 +4121,639 @@ trips:
   answer_big: 13달
   answer_sub: 마지막 달은 5~6일
   source: 에티오피아 달력(30일 × 12달 + 5~6일), 에티오피아 국립박물관 루시, 가격은 대략값
+- id: uyuni
+  num: 100
+  country: bolivia
+  city: 우유니
+  tease: 우유니 소금사막은 서울의 몇 배일까? 정답은 마지막에!
+  tease_top:
+  - 우유니 소금사막
+  - 서울의 몇 배?
+  tease_big: ?배
+  hook: 우유니 도착! 땅이 온통 하얀 소금이야.
+  quests:
+  - title: 선글라스 없이 소금사막 가기
+    scene: street
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 끝없는 하얀 소금사막! 선글라스는 숙소에 두고 왔어.
+    result: fail
+    after: 눈이 부셔서 못 뜨겠어. 햇빛이 반사돼서 꼭 필요하대!
+  - title: 거울 사진 찍기
+    scene: street
+    spot: right
+    fx:
+    - sparkle
+    say:
+    - 비 온 뒤 소금사막이 거울처럼 변했어!
+    result: clear
+    after: 하늘 위를 걷는 것 같아. 우기에만 볼 수 있대!
+  - title: 소금 호텔에서 자기
+    scene: home
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 벽도 침대도 소금 벽돌로 지은 호텔!
+    result: clear
+    after: 벽을 핥으면 안 된대. 짭짤하겠지?
+  answer_say: 정답 공개! 우유니 소금사막은 약 1만㎢. 서울보다 17배쯤 넓어!
+  answer_big: 약 17배
+  answer_sub: 세계 최대 소금사막
+  source: 우유니 소금사막 약 10,582㎢(서울 약 605㎢), 가격은 대략값
+- id: quito
+  num: 101
+  country: ecuador
+  city: 키토
+  tease: 키토 적도 기념비 선, 진짜 적도 위에 있을까? 정답은 마지막에!
+  tease_top:
+  - 적도 기념비 선은
+  - 진짜 적도일까?
+  tease_big: '?'
+  hook: 키토 도착! 지구 한가운데 줄 근처 도시야.
+  quests:
+  - title: 적도에서 달걀 세우기
+    scene: street
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 적도선 위에선 달걀이 선다며? 도전!
+    result: fail
+    after: 데굴데굴 굴러갔어. 적도라서 서는 건 아니래!
+  - title: 케이블카 타기
+    scene: street
+    spot: right
+    say:
+    - 케이블카 타고 해발 약 4,000m 전망대로!
+    result: clear
+    after: 구름이 발밑에! 화산들이 줄지어 보여.
+  - title: 감자 수프 먹기
+    scene: market
+    spot: stall
+    cost: 2000
+    say:
+    - 감자를 푹 끓인 수프 로크로 데 파파! 아보카도도 올려.
+    result: clear
+    after: 치즈가 녹아서 고소해. 추운 고산에 딱!
+  answer_say: 정답 공개! 적도 기념비 선은 진짜 적도에서 약 240m 떨어져 있대. 옛날 측정 오차래!
+  answer_big: 약 240m 벗어남
+  answer_sub: GPS로 다시 재 보니
+  source: 미타드 델 문도 기념비(실제 적도와 약 240m 차이), 가격은 대략값
+- id: cartagena
+  num: 102
+  country: colombia
+  city: 카르타헤나
+  tease: 콜롬비아는 커피 생산 세계 몇 위일까? 정답은 마지막에!
+  tease_top:
+  - 콜롬비아 커피 생산
+  - 세계 몇 위?
+  tease_big: ?위
+  hook: 카르타헤나 도착! 카리브해의 성벽 도시야.
+  quests:
+  - title: 과일 아주머니 사진 찍기
+    scene: street
+    spot: left
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 알록달록 옷을 입은 과일 아주머니! 사진 찰칵!
+    result: fail
+    after: 손을 내미셨어. 같이 찍으려면 팁을 드리는 거래!
+  - title: 성벽 도시 걷기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 꽃 넘치는 발코니 골목! 성벽이 마을을 감싸.
+    result: clear
+    after: 해 질 녘 성벽 위 바람이 시원해!
+  - title: 아레파 먹기
+    scene: market
+    spot: stall
+    cost: 1500
+    fx_after:
+    - sparkle
+    say:
+    - 옥수수 반죽에 계란을 넣고 튀긴 아레파!
+    result: clear
+    after: 겉은 바삭, 속엔 노른자가 몽글!
+  answer_say: 정답 공개! 콜롬비아는 세계 3위권 커피 생산국이야. 아라비카 원두로 유명해!
+  answer_big: 세계 3위권
+  answer_sub: 브라질·베트남과 함께 상위권
+  source: 국제커피기구 생산량 통계(콜롬비아 3위권), 가격은 대략값
+- id: antigua
+  num: 103
+  country: guatemala
+  city: 안티구아
+  tease: 안티구아를 둘러싼 화산은 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 안티구아를 둘러싼
+  - 화산은 몇 개?
+  tease_big: ?개
+  hook: 안티구아 도착! 화산 아래 알록달록 옛 도시야.
+  quests:
+  - title: 손 안 흔들고 버스 기다리기
+    scene: street
+    spot: left
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 알록달록 치킨 버스가 온다! 정류장에 가만히 서 있자.
+    result: fail
+    after: 휙 지나갔어. 손을 흔들어야 세워 준대!
+  - title: 화산 보기
+    scene: street
+    spot: right
+    fx:
+    - sparkle
+    say:
+    - 저 멀리 푸에고 화산에서 연기가 퐁퐁!
+    result: clear
+    after: 밤엔 빨간 용암이 보여. 살아 있는 화산이래!
+  - title: 과테말라 커피 마시기
+    scene: cafe
+    spot: register
+    cost: 3000
+    fx:
+    - steam
+    say:
+    - 화산 흙에서 자란 커피 한 잔!
+    result: clear
+    after: 초콜릿 향이 나. 진하고 부드러워!
+  answer_say: 정답 공개! 안티구아는 화산 세 개에 둘러싸여 있어. 그중 푸에고는 아직 활동 중이래!
+  answer_big: 3개
+  answer_sub: 아과·푸에고·아카테낭고
+  source: 안티구아 과테말라 주변 화산(아과, 푸에고, 아카테낭고), 가격은 대략값
+- id: sanjose
+  num: 104
+  country: costa_rica
+  city: 산호세
+  tease: 코스타리카에 없는 건 뭘까? 정답은 마지막에!
+  tease_top:
+  - 코스타리카에
+  - 없는 건 뭘까?
+  tease_big: '?'
+  hook: 산호세 도착! 정글과 화산의 나라야.
+  quests:
+  - title: 나무늘보 만지기
+    scene: field
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 나무에 매달린 나무늘보! 살짝 쓰다듬어 볼까?
+    result: fail
+    after: 가이드가 말렸어. 야생동물은 만지면 안 된대!
+  - title: 구름 숲 다리 건너기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 구름 속 숲 위 출렁다리! 발밑이 다 나무야.
+    result: clear
+    after: 안개 사이로 초록 새가 휙!
+  - title: 가요 핀토 먹기
+    scene: restaurant
+    spot: seat
+    cost: 6000
+    fx_after:
+    - sparkle
+    say:
+    - 밥이랑 검은콩을 볶은 가요 핀토! 아침 메뉴야.
+    result: clear
+    after: 계란이랑 바나나 튀김이 같이 나와!
+  answer_say: 정답 공개! 코스타리카엔 군대가 없어. 1948년에 없애고 그 돈을 교육에 썼대!
+  answer_big: 군대
+  answer_sub: 1948년 폐지
+  source: 코스타리카 군대 폐지(1948년, 1949년 헌법), 가격은 대략값
+- id: montevideo
+  num: 105
+  country: uruguay
+  city: 몬테비데오
+  tease: 첫 월드컵은 우루과이에서 몇 년에 열렸을까? 정답은 마지막에!
+  tease_top:
+  - 우루과이 첫 월드컵
+  - 몇 년에 열렸을까?
+  tease_big: ?년
+  hook: 몬테비데오 도착! 바다 같은 강가의 도시야.
+  quests:
+  - title: 7월에 해수욕하기
+    scene: street
+    spot: right
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 7월이니까 여름이지! 해변에서 수영하자!
+    result: fail
+    after: 덜덜! 남반구라서 7월이 한겨울이래.
+  - title: 람블라 산책하기
+    scene: street
+    spot: center
+    say:
+    - 바다를 따라 20km 넘게 이어지는 산책로 람블라!
+    result: clear
+    after: 다들 마테 보온병을 끼고 걸어!
+  - title: 치비토 먹기
+    scene: restaurant
+    spot: counter
+    cost: 12000
+    say:
+    - 소고기, 햄, 치즈, 계란을 다 넣은 샌드위치 치비토!
+    result: clear
+    after: 너무 두꺼워서 입에 안 들어가! 우루과이 국민 메뉴래.
+  answer_say: 정답 공개! 첫 월드컵은 1930년 우루과이에서 열렸어. 우승도 우루과이였대!
+  answer_big: 1930년
+  answer_sub: 개최국 우루과이 우승
+  source: FIFA 자료(1930년 우루과이 월드컵), 가격은 대략값
+- id: accra
+  num: 106
+  country: ghana
+  city: 아크라
+  tease: 가나는 카카오 생산 세계 몇 위일까? 정답은 마지막에!
+  tease_top:
+  - 가나 카카오 생산
+  - 세계 몇 위?
+  tease_big: ?위
+  hook: 아크라 도착! 초콜릿 원료가 자라는 나라야.
+  quests:
+  - title: 왼손으로 돈 건네기
+    scene: market
+    spot: stall
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 시장에서 망고 샀다! 왼손으로 돈을 쓱.
+    result: fail
+    after: 아주머니 표정이 굳었어. 오른손으로 건네는 게 예의래!
+  - title: 해변 북 공연 보기
+    scene: street
+    spot: right
+    fx:
+    - notes
+    say:
+    - 해변에서 둥둥 북 공연! 다들 춤을 춰.
+    result: clear
+    after: 나도 따라 흔들흔들. 리듬이 몸에 들어와!
+  - title: 졸로프 라이스 먹기
+    scene: restaurant
+    spot: seat
+    cost: 4000
+    fx:
+    - steam
+    say:
+    - 토마토 소스에 볶은 빨간 밥 졸로프!
+    result: clear
+    after: 매콤하고 진해. 서아프리카 나라마다 자기 게 최고래!
+  answer_say: 정답 공개! 가나는 카카오 생산 세계 2위야. 한국 초콜릿 이름도 여기서 따왔대!
+  answer_big: 세계 2위
+  answer_sub: 1위는 코트디부아르
+  source: 국제코코아기구 생산 통계(가나 2위), 가격은 대략값
+- id: dakar
+  num: 107
+  country: senegal
+  city: 다카르
+  tease: 다카르 거대 동상은 몇 m일까? 정답은 마지막에!
+  tease_top:
+  - 다카르 거대 동상
+  - 높이는 몇 m?
+  tease_big: ?m
+  hook: 다카르 도착! 아프리카 대륙 서쪽 끝 도시야.
+  quests:
+  - title: 큰 쟁반 가운데부터 먹기
+    scene: restaurant
+    spot: seat
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 다 같이 먹는 큰 쟁반! 맛있는 가운데부터 쏙!
+    result: fail
+    after: 다들 웃었어. 자기 앞쪽만 먹는 게 예의래!
+  - title: 거대 동상 보기
+    scene: street
+    spot: center
+    say:
+    - 언덕 위 거대한 청동 동상! 엄청 커!
+    result: clear
+    after: 자유의 여신상보다 크대. 아프리카에서 제일 높아!
+  - title: 티에부디엔 먹기
+    scene: restaurant
+    spot: counter
+    cost: 4000
+    say:
+    - 생선이랑 채소를 얹은 토마토 밥, 티에부디엔!
+    result: clear
+    after: 세네갈 국민 요리래. 바닥 누룽지가 별미!
+  answer_say: 정답 공개! 아프리카 르네상스 기념비는 약 49m야. 아프리카에서 제일 높은 동상이래!
+  answer_big: 약 49m
+  answer_sub: 자유의 여신상보다 높다
+  source: 아프리카 르네상스 기념비(약 49m, 2010년), 가격은 대략값
+- id: portlouis
+  num: 108
+  country: mauritius
+  city: 포트루이스
+  tease: 모리셔스에만 살던 멸종한 새는? 정답은 마지막에!
+  tease_top:
+  - 모리셔스에만 살던
+  - 멸종한 새는?
+  tease_big: '?'
+  hook: 모리셔스 도착! 인도양의 보석 같은 섬이야.
+  quests:
+  - title: 산호 밟고 서기
+    scene: street
+    spot: right
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 스노클링 하다 다리 아파. 산호 위에 잠깐 서야지.
+    result: fail
+    after: 안 돼! 산호는 살아 있는 동물이라 밟으면 죽는대.
+  - title: 바닷속 폭포 보기
+    scene: street
+    spot: center
+    fx:
+    - sparkle
+    say:
+    - 하늘에서 보면 바닷속으로 폭포가 떨어지는 것 같아!
+    result: clear
+    after: 사실은 모래가 흘러서 생긴 착시래!
+  - title: 돌 푸리 먹기
+    scene: market
+    spot: stall
+    cost: 1500
+    fx_after:
+    - sparkle
+    say:
+    - 얇은 콩 전병에 카레를 싸 먹는 돌 푸리!
+    result: clear
+    after: 부드럽고 고소해. 모리셔스 길거리 간식이래!
+  answer_say: 정답 공개! 도도새는 모리셔스에만 살았어. 1600년대에 사라졌대!
+  answer_big: 도도새
+  answer_sub: 1600년대 멸종
+  source: 도도새(모리셔스 고유종, 17세기 멸종), 가격은 대략값
+- id: kasane
+  num: 109
+  country: botswana
+  city: 카사네
+  tease: 보츠와나에는 코끼리가 몇 마리일까? 정답은 마지막에!
+  tease_top:
+  - 보츠와나 코끼리
+  - 몇 마리일까?
+  tease_big: ?마리
+  hook: 카사네 도착! 코끼리 천국의 입구야.
+  quests:
+  - title: 사파리 차에서 일어서기
+    scene: field
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 코끼리 떼다! 더 잘 보려고 벌떡 일어나야지.
+    result: fail
+    after: 가이드가 앉으래. 일어서면 동물이 놀란대!
+  - title: 강 보트 사파리
+    scene: street
+    spot: right
+    say:
+    - 초베 강 보트 사파리! 하마가 하품을 해.
+    result: clear
+    after: 코끼리가 강을 헤엄쳐 건너! 코를 스노클처럼!
+  - title: 세스와 먹기
+    scene: restaurant
+    spot: seat
+    cost: 6000
+    say:
+    - 소고기를 푹 삶아 찢은 세스와!
+    result: clear
+    after: 옥수수죽이랑 같이 먹어. 잔칫날 음식이래!
+  answer_say: 정답 공개! 보츠와나엔 코끼리가 약 13만 마리. 세계에서 제일 많대!
+  answer_big: 약 13만 마리
+  answer_sub: 세계 최대 코끼리 서식지
+  source: 보츠와나 코끼리 개체수(약 13만, 항공 조사), 가격은 대략값
+- id: kigali
+  num: 110
+  country: rwanda
+  city: 키갈리
+  tease: 르완다 사람들은 매달 마지막 토요일에 뭘 할까? 정답은 마지막에!
+  tease_top:
+  - 르완다 매달 마지막 토요일
+  - 뭘 할까?
+  tease_big: '?'
+  hook: 키갈리 도착! 아프리카에서 제일 깨끗한 도시래.
+  quests:
+  - title: 고릴라에게 다가가기
+    scene: field
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 산속에서 마운틴 고릴라를 만났어! 한 발짝 더 가까이!
+    result: fail
+    after: 가이드가 멈추래. 7m 이상 떨어져야 한대!
+  - title: 깨끗한 거리 걷기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 키갈리 거리를 걷는데 쓰레기가 하나도 없어!
+    result: clear
+    after: 언덕마다 초록 나무. 천 개 언덕의 나라래!
+  - title: 르완다 커피 마시기
+    scene: cafe
+    spot: register
+    cost: 2000
+    fx:
+    - steam
+    say:
+    - 언덕에서 자란 르완다 커피 한 잔!
+    result: clear
+    after: 과일 향이 상큼해. 산뜻한 맛!
+  answer_say: 정답 공개! 르완다는 매달 마지막 토요일 아침에 온 국민이 대청소를 해. '우무간다'라고 불러!
+  answer_big: 대청소
+  answer_sub: 우무간다
+  source: 르완다 우무간다(매달 마지막 토요일 공동 작업), 마운틴 고릴라 관찰 거리 7m 규정, 가격은 대략값
+- id: bishkek
+  num: 111
+  country: kyrgyzstan
+  city: 비슈케크
+  tease: 이식쿨 호수는 겨울에 얼까? 정답은 마지막에!
+  tease_top:
+  - 이식쿨 호수는
+  - 겨울에 얼까?
+  tease_big: '?'
+  hook: 비슈케크 도착! 국토의 90%가 산인 나라래.
+  quests:
+  - title: 검독수리에게 손 흔들기
+    scene: field
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 사냥꾼 팔 위에 검독수리! 반가워서 손을 휘휘!
+    result: fail
+    after: 독수리가 날개를 확! 갑자기 움직이면 놀란대.
+  - title: 이식쿨 호수 가기
+    scene: street
+    spot: right
+    say:
+    - 설산에 둘러싸인 거대한 호수 이식쿨!
+    result: clear
+    after: 끝이 안 보여. 바다 같은 호수야!
+  - title: 라그만 먹기
+    scene: restaurant
+    spot: seat
+    cost: 4000
+    fx:
+    - steam
+    say:
+    - 손으로 쭉쭉 늘린 면에 고기 볶음, 라그만!
+    result: clear
+    after: 면발이 쫄깃쫄깃. 실크로드 국수래!
+  answer_say: 정답 공개! 이식쿨 호수는 겨울에도 얼지 않아. 이름 뜻도 '따뜻한 호수'래!
+  answer_big: 얼지 않는다
+  answer_sub: 이름 뜻 '따뜻한 호수'
+  source: 이식쿨 호수(약한 염분과 깊이로 결빙하지 않음), 가격은 대략값
+- id: manama
+  num: 112
+  country: bahrain
+  city: 마나마
+  tease: 바레인 사막의 '생명의 나무'는 몇 살일까? 정답은 마지막에!
+  tease_top:
+  - 사막 속 생명의 나무
+  - 몇 살일까?
+  tease_big: ?살
+  hook: 마나마 도착! 페르시아만의 섬나라야.
+  quests:
+  - title: 라마단 낮에 길에서 물 마시기
+    scene: street
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 덥다! 길 한가운데서 물 벌컥벌컥!
+    result: fail
+    after: 라마단 기간엔 낮에 밖에서 먹고 마시면 안 된대!
+  - title: 생명의 나무 보기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 사막 한가운데 혼자 서 있는 큰 나무!
+    result: clear
+    after: 물이 어디서 오는지 아직 수수께끼래!
+  - title: 진주 가게 구경하기
+    scene: market
+    spot: stall
+    fx_after:
+    - sparkle
+    say:
+    - 바레인 바다에서 난 진주 가게! 반짝반짝.
+    result: clear
+    after: 옛날엔 잠수해서 진주를 땄대. 유네스코 유산이야!
+  answer_say: 정답 공개! 생명의 나무는 약 400살이래. 비도 거의 안 오는 사막에서!
+  answer_big: 약 400살
+  answer_sub: 사막 한가운데 홀로
+  source: 바레인 생명의 나무(수령 약 400년), 진주잡이 유산 유네스코(2012), 가격은 대략값
+- id: boracay
+  num: 113
+  country: philippines
+  city: 보라카이
+  tease: 보라카이 화이트비치는 몇 km일까? 정답은 마지막에!
+  tease_top:
+  - 보라카이 화이트비치
+  - 몇 km일까?
+  tease_big: ?km
+  hook: 보라카이 도착! 모래가 눈처럼 하얘.
+  quests:
+  - title: 모래성 쌓기
+    scene: street
+    spot: right
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 하얀 모래사장! 커다란 모래성 쌓아야지.
+    result: fail
+    after: 단속반이 왔어. 여기선 모래성이 금지래!
+  - title: 돛단배 타기
+    scene: street
+    spot: left
+    say:
+    - 날개 달린 돛단배 파라우! 노을 속으로 출발!
+    result: clear
+    after: 하늘이 주황색, 바다는 반짝반짝!
+  - title: 망고 셰이크 마시기
+    scene: market
+    spot: stall
+    cost: 2500
+    say:
+    - 보라카이 명물 망고 셰이크! 큰 컵으로!
+    result: clear
+    after: 망고를 통째로 간 맛이야. 진해!
+  answer_say: 정답 공개! 보라카이 화이트비치는 약 4km야. 모래가 밀가루처럼 고와!
+  answer_big: 약 4km
+  answer_sub: 밀가루처럼 고운 모래
+  source: 보라카이 화이트비치 약 4km, 2019년 모래성 금지 조례, 가격은 대략값
+- id: yogyakarta
+  num: 114
+  country: indonesia
+  city: 족자카르타
+  tease: 보로부두르 사원엔 부처상이 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 보로부두르 사원
+  - 부처상은 몇 개?
+  tease_big: ?개
+  hook: 족자카르타 도착! 사원과 화산의 도시야.
+  quests:
+  - title: 그냥 탑 꼭대기 오르기
+    scene: street
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 보로부두르 사원! 바로 꼭대기까지 올라가자!
+    result: fail
+    after: 막혔어. 꼭대기는 인원 제한에 전용 샌들까지 신어야 한대!
+  - title: 사원 일출 보기
+    scene: street
+    spot: right
+    fx:
+    - sparkle
+    say:
+    - 안개 낀 정글 위로 해가 떠! 화산 실루엣까지!
+    result: clear
+    after: 종 모양 탑 사이로 빛이 들어와. 신비로워!
+  - title: 구덱 먹기
+    scene: market
+    spot: stall
+    cost: 2000
+    fx_after:
+    - sparkle
+    say:
+    - 어린 잭프루트를 달콤하게 졸인 구덱!
+    result: clear
+    after: 달달하고 부드러워. 족자 대표 음식이래!
+  answer_say: 정답 공개! 보로부두르엔 부처상이 504개나 있어. 세계 최대 불교 사원이래!
+  answer_big: 504개
+  answer_sub: 세계 최대 불교 사원
+  source: 유네스코 보로부두르 자료(불상 504구), 2023년 상층부 인원 제한, 가격은 대략값

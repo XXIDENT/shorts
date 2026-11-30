@@ -90,6 +90,8 @@ def auto_title(ep: dict, c: str) -> str:
     qs = ep["quests"]
     fail = next((q for q in qs if q.get("result") == "fail"), qs[-1])["title"]
     tease = ep.get("tease", "").replace(L.t("answer_end"), "").strip() or f"{c}?"
+    if L.EN and c in ("USA", "UAE", "Philippines", "Netherlands"):
+        c = "the " + c
     return TITLES[ep["num"] % len(TITLES)].format(c=c, fail=fail, tease=tease)
 
 

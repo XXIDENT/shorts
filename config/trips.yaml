@@ -2203,3 +2203,1921 @@ trips:
   answer_big: 134개
   answer_sub: 카르나크 신전 다주실
   source: 카르나크 신전 다주실 기둥 134개, 가격은 2025년 룩소르 기준 대략값
+- id: ulaanbaatar
+  num: 55
+  country: mongolia
+  city: 울란바토르
+  tease: 몽골엔 사람 한 명당 가축이 몇 마리일까? 정답은 마지막에!
+  tease_top:
+  - 몽골 사람 1명당
+  - 가축은 몇 마리?
+  tease_big: ?마리
+  hook: 울란바토르 도착! 도시 밖은 다 초원이야.
+  quests:
+  - title: 게르 문지방 밟기
+    scene: home
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 유목민 집 게르 방문! 문턱을 밟고 쓱 들어가야지.
+    result: fail
+    after: 주인이 손사래! 문지방을 밟으면 큰 실례래.
+  - title: 초원에서 말 타기
+    scene: field
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 끝없는 초원! 작고 튼튼한 몽골 말을 타 보자.
+    result: clear
+    after: 바람을 가르며 달려! 몽골 아이들은 서너 살부터 말을 탄대.
+  - title: 호쇼르 먹기
+    scene: restaurant
+    spot: seat
+    cost: 3000
+    fx:
+    - steam
+    say:
+    - 고기 듬뿍 넣고 튀긴 만두, 호쇼르!
+    result: clear
+    after: 양고기 육즙이 가득! 손으로 들고 먹어.
+  answer_say: 정답 공개! 몽골엔 가축이 약 7천만 마리. 사람 한 명당 약 20마리야!
+  answer_big: 약 20마리
+  answer_sub: 가축 약 7천만, 인구 약 350만
+  source: 몽골 통계청 가축 집계(약 7천만 마리), 인구 약 350만 명
+- id: tbilisi
+  num: 56
+  country: georgia
+  city: 트빌리시
+  tease: 조지아 와인의 역사는 몇 년일까? 정답은 마지막에!
+  tease_top:
+  - 조지아 와인 역사
+  - 몇 년일까?
+  tease_big: ?년
+  hook: 트빌리시 도착! 언덕마다 발코니 집이 있어.
+  quests:
+  - title: 맥주로 건배하기
+    scene: restaurant
+    spot: seat
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 조지아식 잔치 수프라! 나도 맥주잔 들고 건배!
+    result: fail
+    after: 다들 멈칫. 건배는 와인으로 하는 게 전통이래!
+  - title: 하차푸리 먹기
+    scene: bakery
+    spot: oven
+    cost: 4000
+    fx:
+    - steam
+    say:
+    - 배 모양 빵에 치즈랑 버터, 노른자까지 쏙!
+    result: clear
+    after: 빵 끝을 찢어서 치즈에 찍어 먹어. 고소해!
+  - title: 유황 온천 가기
+    scene: street
+    spot: right
+    say:
+    - 벽돌 돔 지붕 아래 유황 온천! 달걀 냄새가 나.
+    result: clear
+    after: 피부가 매끈매끈. 도시 이름도 '따뜻한 곳'이래!
+  answer_say: 정답 공개! 조지아는 약 8,000년 전부터 와인을 만들었대. 세계에서 제일 오래됐어!
+  answer_big: 약 8,000년
+  answer_sub: 항아리 크베브리로 빚는다
+  source: 조지아 신석기 유적의 와인 흔적(약 8,000년 전, 2017년 연구), 가격은 2025년 대략값
+- id: samarkand
+  num: 57
+  country: uzbekistan
+  city: 사마르칸트
+  tease: 우즈베키스탄 빵 하나, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 우즈베키스탄 빵 하나
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 사마르칸트 도착! 실크로드의 도시야.
+  quests:
+  - title: 빵 뒤집어 놓기
+    scene: market
+    spot: stall
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 둥근 빵 논 하나 샀다! 탁자에 뒤집어서 툭.
+    result: fail
+    after: 아주머니가 얼른 바로 놓았어. 빵은 뒤집으면 안 된대!
+  - title: 레기스탄 광장 가기
+    scene: street
+    spot: center
+    fx:
+    - sparkle
+    say:
+    - 파란 타일로 덮인 건물 세 채! 레기스탄 광장이야.
+    result: clear
+    after: 무늬가 정말 촘촘해. 600년 넘은 것도 있대!
+  - title: 플롭 먹기
+    scene: restaurant
+    spot: seat
+    cost: 6000
+    fx:
+    - steam
+    say:
+    - 큰 솥에 고기랑 당근을 넣고 지은 기름밥 플롭!
+    result: clear
+    after: 고소하고 든든해. 결혼식에도 꼭 나온대!
+  answer_say: 정답 공개! 우즈베키스탄 빵 논은 보통 5천 숨 안팎. 한국 돈으로 약 550원이야!
+  answer_big: 약 550원
+  answer_sub: 5천 숨 안팎 (1천 숨 ≈ 110원)
+  source: 가격은 2025년 사마르칸트 시장 기준 대략값, 1천 숨 ≈ 110원
+- id: almaty
+  num: 58
+  country: kazakhstan
+  city: 알마티
+  tease: 카자흐스탄은 한국보다 몇 배 클까? 정답은 마지막에!
+  tease_top:
+  - 카자흐스탄은
+  - 한국의 몇 배?
+  tease_big: ?배
+  hook: 알마티 도착! 도시 뒤로 설산이 병풍처럼 서 있어.
+  quests:
+  - title: 신발 신고 집 들어가기
+    scene: home
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 현지 친구 집에 초대받았어! 그대로 쓱 들어가야지.
+    result: fail
+    after: 다들 내 발을 쳐다봤어. 현관에서 신발을 벗어야 해!
+  - title: 케이블카로 언덕 오르기
+    scene: street
+    spot: right
+    say:
+    - 콕토베 언덕까지 케이블카! 뒤로 설산이 보여.
+    result: clear
+    after: 도시 전체가 발밑에! 사과의 도시래.
+  - title: 베쉬바르막 먹기
+    scene: restaurant
+    spot: seat
+    cost: 8000
+    fx:
+    - steam
+    say:
+    - 넓은 면 위에 삶은 고기를 듬뿍, 베쉬바르막!
+    result: clear
+    after: 이름이 '다섯 손가락'이래. 손으로 먹었거든!
+  answer_say: 정답 공개! 카자흐스탄은 한국보다 약 27배 커. 세계에서 9번째로 큰 나라야!
+  answer_big: 약 27배
+  answer_sub: 세계에서 가장 큰 내륙국
+  source: 국토 면적 약 272만㎢(한국 약 10만㎢), 가격은 2025년 대략값
+- id: siemreap
+  num: 59
+  country: cambodia
+  city: 시엠레아프
+  tease: 앙코르와트는 몇 년 전에 지어졌을까? 정답은 마지막에!
+  tease_top:
+  - 앙코르와트는
+  - 몇 년 전에 지었을까?
+  tease_big: ?년 전
+  hook: 시엠레아프 도착! 정글 속 사원의 도시야.
+  quests:
+  - title: 아이 머리 쓰다듬기
+    scene: street
+    spot: left
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 귀여운 아이가 손을 흔들어! 머리를 쓰담쓰담.
+    result: fail
+    after: 엄마가 깜짝. 머리는 신성해서 만지면 실례래!
+  - title: 앙코르와트 일출 보기
+    scene: street
+    spot: center
+    fx:
+    - sparkle
+    say:
+    - 새벽 다섯 시! 연못 앞에서 해 뜨기를 기다려.
+    result: clear
+    after: 탑 뒤로 하늘이 주황색으로! 연못에도 비쳐.
+  - title: 아목 먹기
+    scene: market
+    spot: stall
+    cost: 4000
+    fx:
+    - steam
+    say:
+    - 바나나 잎 그릇에 담긴 생선 카레, 아목!
+    result: clear
+    after: 코코넛 향이 부드러워. 캄보디아 대표 요리래.
+  answer_say: 정답 공개! 앙코르와트는 약 900년 전에 지어졌어. 세계에서 가장 큰 종교 건축물이래!
+  answer_big: 약 900년 전
+  answer_sub: 12세기 초 건설
+  source: 유네스코 자료(12세기 초 건설), 가격은 2025년 시엠레아프 기준 대략값
+- id: luangprabang
+  num: 60
+  country: laos
+  city: 루앙프라방
+  tease: 라오스에는 바다가 있을까? 정답은 마지막에!
+  tease_top:
+  - 라오스에는
+  - 바다가 있을까?
+  tease_big: '?'
+  hook: 루앙프라방 도착! 강 사이 조용한 옛 마을이야.
+  quests:
+  - title: 탁발 행렬 플래시 찍기
+    scene: street
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 새벽 스님들 탁발 행렬! 플래시 켜고 찰칵!
+    result: fail
+    after: 다들 날 쳐다봐. 조용히 멀리서 봐야 한대!
+  - title: 꽝시 폭포 수영하기
+    scene: street
+    spot: right
+    say:
+    - 하늘색 계단 폭포 꽝시! 물이 우유 섞인 듯 파래.
+    result: clear
+    after: 시원하다! 석회 성분 때문에 이런 색이래.
+  - title: 찹쌀밥 먹기
+    scene: market
+    spot: stall
+    cost: 2000
+    say:
+    - 대나무 바구니에 담긴 찹쌀밥! 손으로 조물조물.
+    result: clear
+    after: 동그랗게 뭉쳐서 반찬에 콕 찍어 먹어!
+  answer_say: 정답 공개! 라오스엔 바다가 없어. 동남아에서 유일하게 바다가 없는 나라야!
+  answer_big: 없다
+  answer_sub: 동남아 유일의 내륙국
+  source: 라오스는 동남아시아 유일의 내륙국, 가격은 2025년 루앙프라방 기준 대략값
+- id: doha
+  num: 61
+  country: qatar
+  city: 도하
+  tease: 카타르 휘발유 1리터, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 카타르 휘발유 1리터
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 도하 도착! 사막 위 반짝이는 도시야.
+  quests:
+  - title: 기도 시간에 모스크 구경
+    scene: street
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 하얀 대모스크! 금요일 정오에 구경 가야지.
+    result: fail
+    after: 지금은 기도 시간이래. 관광은 기도 끝나고!
+  - title: 수크 와키프 구경
+    scene: market
+    spot: stall2
+    fx_after:
+    - sparkle
+    say:
+    - 흙벽 골목 시장 수크 와키프! 향신료 냄새 가득.
+    result: clear
+    after: 매를 파는 가게도 있어. 매 전용 병원도 있대!
+  - title: 해변 산책로 걷기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 바다를 따라 7km 산책로 코니시!
+    result: clear
+    after: 건너편 빌딩 숲이 반짝반짝. 밤바람이 시원해!
+  answer_say: 정답 공개! 카타르 휘발유는 1리터에 약 2리얄. 한국 돈으로 약 750원이야!
+  answer_big: 약 750원
+  answer_sub: 1리터 약 2리얄 (1리얄 ≈ 380원)
+  source: 카타르에너지 2025년 휘발유 가격(약 2리얄), 1리얄 ≈ 380원
+- id: rio
+  num: 62
+  country: brazil
+  city: 리우데자네이루
+  tease: 리우 예수상은 몇 m일까? 정답은 마지막에!
+  tease_top:
+  - 리우 예수상
+  - 높이는 몇 m?
+  tease_big: ?m
+  hook: 리우 도착! 산 위에서 예수상이 내려다봐.
+  quests:
+  - title: OK 손짓 하기
+    scene: street
+    spot: left
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 맛있다는 뜻으로 손가락 동그랗게 OK!
+    result: fail
+    after: 분위기 싸늘. 브라질에선 무례한 손짓이래!
+  - title: 코파카바나 해변 걷기
+    scene: street
+    spot: right
+    say:
+    - 물결무늬 보도를 따라 코파카바나 해변!
+    result: clear
+    after: 비치발리볼이 쉴 새 없이 오가. 다들 신났어!
+  - title: 치즈빵 먹기
+    scene: bakery
+    spot: counter
+    cost: 1500
+    say:
+    - 동글동글 치즈빵 빵지케이주!
+    result: clear
+    after: 쫀득쫀득! 타피오카 가루로 만든대.
+  answer_say: 정답 공개! 리우 예수상은 약 30m야. 받침대까지 합치면 38m래!
+  answer_big: 약 30m
+  answer_sub: 받침대 포함 38m
+  source: 예수상 높이 30m(받침대 8m), 가격은 2025년 리우 기준 대략값(1헤알 ≈ 250원)
+- id: buenosaires
+  num: 63
+  country: argentina
+  city: 부에노스아이레스
+  tease: 아르헨티나 사람들은 저녁을 몇 시에 먹을까? 정답은 마지막에!
+  tease_top:
+  - 아르헨티나 저녁 식사
+  - 몇 시에 먹을까?
+  tease_big: ?시
+  hook: 부에노스아이레스 도착! 남미의 파리래.
+  quests:
+  - title: 마테 빨대 휘젓기
+    scene: cafe
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 마테 차를 받았어! 쇠 빨대로 휘휘 저어야지.
+    result: fail
+    after: 주인이 말렸어. 빨대를 저으면 막혀서 안 된대!
+  - title: 탱고 구경하기
+    scene: street
+    spot: center
+    fx:
+    - notes
+    say:
+    - 라보카 거리에서 탱고 공연! 발이 엄청 빨라.
+    result: clear
+    after: 알록달록 집 앞에서 빙글빙글. 탱고의 고향이래!
+  - title: 아사도 먹기
+    scene: restaurant
+    spot: seat
+    cost: 25000
+    fx:
+    - steam
+    say:
+    - 숯불에 천천히 구운 소고기 아사도!
+    result: clear
+    after: 두툼한데 부드러워. 주말마다 가족이 모여 굽는대.
+  answer_say: 정답 공개! 아르헨티나 사람들은 보통 밤 9시에서 10시에 저녁을 먹어. 식당도 그때 붐벼!
+  answer_big: 밤 9~10시
+  answer_sub: 식당은 밤늦게 붐빈다
+  source: 아르헨티나의 늦은 저녁 식사 문화, 가격은 2025년 대략값
+- id: santiago
+  num: 64
+  country: chile
+  city: 산티아고
+  tease: 칠레는 남북으로 몇 km일까? 정답은 마지막에!
+  tease_top:
+  - 칠레 남북 길이
+  - 몇 km일까?
+  tease_big: ?km
+  hook: 산티아고 도착! 길쭉한 나라의 수도야.
+  quests:
+  - title: 버스에 현금 내기
+    scene: train
+    spot: door
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 산티아고 버스 탑승! 동전 내밀었는데…
+    result: fail
+    after: 현금은 안 받는대. 교통카드가 꼭 있어야 해!
+  - title: 언덕 위 성모상 가기
+    scene: street
+    spot: right
+    say:
+    - 언덕 꼭대기 하얀 성모상까지 푸니쿨라 타고!
+    result: clear
+    after: 도시 뒤로 안데스 산맥이 쫙!
+  - title: 엠파나다 먹기
+    scene: restaurant
+    spot: counter
+    cost: 4000
+    say:
+    - 고기랑 양파, 올리브 넣은 큰 만두 엠파나다!
+    result: clear
+    after: 오븐에서 갓 나와 뜨끈해. 계란도 들었어!
+  answer_say: 정답 공개! 칠레는 남북으로 약 4,300km나 돼. 폭은 평균 180km도 안 되는데!
+  answer_big: 약 4,300km
+  answer_sub: 평균 폭 약 177km
+  source: 칠레 국토 길이 약 4,300km, 평균 폭 약 177km, 가격은 대략값
+- id: havana
+  num: 65
+  country: cuba
+  city: 아바나
+  tease: 아바나 클래식카는 몇 년대 차일까? 정답은 마지막에!
+  tease_top:
+  - 아바나 클래식카
+  - 몇 년대 차?
+  tease_big: ?년대
+  hook: 아바나 도착! 파스텔색 건물이 늘어서 있어.
+  quests:
+  - title: 아무 데서나 와이파이 쓰기
+    scene: street
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 사진 올려야지! 와이파이… 어디 있지?
+    result: fail
+    after: 공원에 사람들이 모여 있어. 와이파이 카드를 사서 거기서 쓴대!
+  - title: 클래식카 타기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 분홍색 오픈카 택시! 바닷가 길을 달려 보자.
+    result: clear
+    after: 엔진 소리가 우렁차. 시간 여행 온 것 같아!
+  - title: 로파 비에하 먹기
+    scene: restaurant
+    spot: seat
+    cost: 8000
+    fx_after:
+    - sparkle
+    say:
+    - 잘게 찢은 소고기 스튜, 로파 비에하!
+    result: clear
+    after: 이름이 '헌 옷'이래. 고기가 천 조각 같아서!
+  answer_say: 정답 공개! 아바나 클래식카는 대부분 1950년대 미국 차야. 아직도 택시로 달려!
+  answer_big: 1950년대
+  answer_sub: 대부분 미국 차
+  source: 쿠바의 1950년대 미국산 클래식카, 가격은 2025년 대략값
+- id: nairobi
+  num: 66
+  country: kenya
+  city: 나이로비
+  tease: 나이로비 국립공원은 도심에서 몇 km일까? 정답은 마지막에!
+  tease_top:
+  - 나이로비 국립공원
+  - 도심에서 몇 km?
+  tease_big: ?km
+  hook: 나이로비 도착! 아프리카 사파리의 출발점이야.
+  quests:
+  - title: 비닐봉지 쓰기
+    scene: store
+    spot: register
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 기념품 샀다! 가방에 있던 비닐봉지에 담아야지.
+    result: fail
+    after: 직원이 깜짝! 케냐는 비닐봉지가 금지래.
+  - title: 사파리 하기
+    scene: field
+    spot: center
+    say:
+    - 지프차 타고 사파리! 저기 기린이 걸어가!
+    result: clear
+    after: 뒤로 빌딩이 보이는데 기린이 있어. 신기해!
+  - title: 우갈리 먹기
+    scene: restaurant
+    spot: seat
+    cost: 3000
+    say:
+    - 옥수수 가루를 쪄 만든 우갈리! 스튜랑 같이.
+    result: clear
+    after: 손으로 떼서 동그랗게 굴려 찍어 먹어!
+  answer_say: 정답 공개! 나이로비 국립공원은 도심에서 약 7km야. 빌딩 옆 사파리라니!
+  answer_big: 약 7km
+  answer_sub: 도시 안의 국립공원
+  source: 케냐 야생동물청(나이로비 국립공원, 도심에서 약 7km), 2017년 비닐봉지 금지법
+- id: dublin
+  num: 67
+  country: ireland
+  city: 더블린
+  tease: 아일랜드에는 뱀이 살까? 정답은 마지막에!
+  tease_top:
+  - 아일랜드에는
+  - 뱀이 살까?
+  tease_big: '?'
+  hook: 더블린 도착! 하루에 사계절이 다 온대.
+  quests:
+  - title: 자리에서 주문 기다리기
+    scene: bar
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 펍에 앉아서 직원이 주문 받으러 오길 기다리는 중.
+    result: fail
+    after: 30분째 아무도 안 와. 바에 가서 직접 주문하는 거래!
+  - title: 템플 바 거리 걷기
+    scene: street
+    spot: right
+    fx:
+    - notes
+    say:
+    - 빨간 펍 건물이 있는 템플 바 거리!
+    result: clear
+    after: 길거리에서 바이올린 연주가 흘러나와!
+  - title: 아이리시 스튜 먹기
+    scene: restaurant
+    spot: seat
+    cost: 22000
+    fx:
+    - steam
+    say:
+    - 양고기랑 감자를 푹 끓인 아이리시 스튜!
+    result: clear
+    after: 뜨끈하고 든든해. 비 오는 날 딱이야.
+  answer_say: 정답 공개! 아일랜드엔 원래 뱀이 살지 않아. 빙하기 이후 바다에 막혀서 못 왔대!
+  answer_big: 없다
+  answer_sub: 토종 뱀이 없는 섬
+  source: 아일랜드 토종 뱀 부재(빙하기 이후 해수면 상승), 가격은 2025년 대략값
+- id: krakow
+  num: 68
+  country: poland
+  city: 크라쿠프
+  tease: 크라쿠프 근처 소금 광산, 깊이는 몇 m일까? 정답은 마지막에!
+  tease_top:
+  - 비엘리치카 소금 광산
+  - 깊이는 몇 m?
+  tease_big: ?m
+  hook: 크라쿠프 도착! 동화 같은 중세 광장이야.
+  quests:
+  - title: 꽃 두 송이 선물하기
+    scene: market
+    spot: stall2
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 숙소 주인께 꽃 선물! 장미 두 송이 주세요.
+    result: fail
+    after: 꽃집 사장님이 말렸어. 짝수는 장례식용이래!
+  - title: 나팔 소리 듣기
+    scene: street
+    spot: center
+    fx:
+    - notes
+    say:
+    - 성모 마리아 성당 탑에서 매시간 나팔 소리!
+    result: clear
+    after: 노래가 중간에 뚝 끊겨. 옛 전설 때문이래!
+  - title: 피에로기 먹기
+    scene: restaurant
+    spot: seat
+    cost: 9000
+    fx:
+    - steam
+    say:
+    - 감자랑 치즈 넣은 폴란드 만두 피에로기!
+    result: clear
+    after: 구운 양파를 올려 먹어. 쫄깃쫄깃!
+  answer_say: 정답 공개! 비엘리치카 소금 광산은 약 327m 깊이야. 지하 성당도 다 소금이래!
+  answer_big: 약 327m
+  answer_sub: 소금으로 만든 지하 성당
+  source: 비엘리치카 소금 광산 자료(깊이 327m), 가격은 2025년 크라쿠프 기준 대략값
+- id: interlaken
+  num: 69
+  country: switzerland
+  city: 인터라켄
+  tease: 유럽에서 제일 높은 기차역, 해발 몇 m일까? 정답은 마지막에!
+  tease_top:
+  - 융프라우요흐역
+  - 해발 몇 m?
+  tease_big: ?m
+  hook: 인터라켄 도착! 호수 두 개 사이 마을이야.
+  quests:
+  - title: 반팔로 산꼭대기 가기
+    scene: street
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 맑은 날이니까 반팔로 융프라우요흐까지!
+    result: fail
+    after: 덜덜덜! 꼭대기는 한여름에도 영하래.
+  - title: 산악 열차 타기
+    scene: train
+    spot: seat
+    fx_after:
+    - sparkle
+    say:
+    - 톱니바퀴 열차가 산을 오르기 시작해!
+    result: clear
+    after: 터널 속 창문으로 빙하가 보여. 와!
+  - title: 뢰스티 먹기
+    scene: restaurant
+    spot: counter
+    cost: 9000
+    fx_after:
+    - sparkle
+    say:
+    - 감자를 채 썰어 바삭하게 부친 뢰스티!
+    result: clear
+    after: 겉은 바삭, 속은 촉촉. 계란 프라이랑 찰떡!
+  answer_say: 정답 공개! 융프라우요흐역은 해발 약 3,454m. 유럽에서 제일 높은 기차역이야!
+  answer_big: 약 3,454m
+  answer_sub: 유럽에서 가장 높은 기차역
+  source: 융프라우 철도 자료(해발 3,454m), 가격은 2025년 대략값(1프랑 ≈ 1,650원)
+- id: agra
+  num: 70
+  country: india
+  city: 아그라
+  tease: 타지마할은 짓는 데 몇 년 걸렸을까? 정답은 마지막에!
+  tease_top:
+  - 타지마할 짓는 데
+  - 몇 년 걸렸을까?
+  tease_big: ?년
+  hook: 아그라 도착! 하얀 궁전이 기다리고 있어.
+  quests:
+  - title: 금요일에 타지마할 가기
+    scene: street
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 오늘은 금요일! 드디어 타지마할 보러 간다!
+    result: fail
+    after: 문이 닫혔어. 금요일은 기도 때문에 쉬는 날이래!
+  - title: 해 뜰 때 입장하기
+    scene: street
+    spot: right
+    fx:
+    - sparkle
+    say:
+    - 해 뜰 무렵 하얀 대리석이 분홍빛으로 물들어!
+    result: clear
+    after: 연못에 비친 모습까지 완벽한 대칭이야!
+  - title: 페타 먹기
+    scene: market
+    spot: stall
+    cost: 500
+    fx_after:
+    - sparkle
+    say:
+    - 아그라 명물 호박 젤리 사탕 페타!
+    result: clear
+    after: 투명하고 달콤해. 쫀득한 젤리 같아!
+  answer_say: 정답 공개! 타지마할은 짓는 데 약 20년이 걸렸대. 2만 명이 함께 지었어!
+  answer_big: 약 20년
+  answer_sub: 1632년 착공, 약 2만 명 참여
+  source: 유네스코·인도 고고학조사국 자료(1632~1653년경), 금요일 휴관, 가격은 대략값
+- id: cancun
+  num: 71
+  country: mexico
+  city: 칸쿤
+  tease: 치첸이트사 피라미드, 계단은 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 치첸이트사 피라미드
+  - 계단은 몇 개?
+  tease_big: ?개
+  hook: 칸쿤 도착! 카리브해가 민트색이야.
+  quests:
+  - title: 선크림 바르고 세노테 가기
+    scene: street
+    spot: right
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 동굴 속 맑은 샘 세노테! 선크림 듬뿍 바르고 풍덩!
+    result: fail
+    after: 먼저 씻고 들어오래. 선크림이 물을 오염시킨대!
+  - title: 피라미드 보기
+    scene: street
+    spot: center
+    say:
+    - 치첸이트사의 거대한 계단 피라미드!
+    result: clear
+    after: 손뼉을 치면 새소리 같은 메아리가 울려!
+  - title: 돼지고기 타코 먹기
+    scene: restaurant
+    spot: counter
+    cost: 5000
+    say:
+    - 오렌지랑 향신료에 재운 돼지고기 타코!
+    result: clear
+    after: 붉은 양파 절임을 올리니까 상큼해!
+  answer_say: 정답 공개! 치첸이트사 피라미드는 계단이 365개야. 1년 날짜 수랑 같아!
+  answer_big: 365개
+  answer_sub: 네 면 91개씩 + 꼭대기 1개
+  source: 치첸이트사 엘 카스티요(4면 × 91계단 + 1), 가격은 2025년 대략값
+- id: chefchaouen
+  num: 72
+  country: morocco
+  city: 셰프샤우엔
+  tease: 셰프샤우엔 민트차 한 잔, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 셰프샤우엔 민트차
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 셰프샤우엔 도착! 온 마을이 파란색이야.
+  quests:
+  - title: 허락 없이 사람 찍기
+    scene: street
+    spot: left
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 파란 골목의 할아버지가 멋져! 몰래 찰칵.
+    result: fail
+    after: 손으로 얼굴을 가리셨어. 사람은 꼭 먼저 물어봐야 해!
+  - title: 파란 골목 걷기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 벽도 계단도 문도 온통 파란색!
+    result: clear
+    after: 하늘 속을 걷는 것 같아. 고양이도 많아!
+  - title: 민트차 마시기
+    scene: cafe
+    spot: register
+    cost: 1400
+    fx:
+    - steam
+    say:
+    - 생 민트를 듬뿍 넣은 달달한 모로코 차!
+    result: clear
+    after: 설탕이 많이 들어가서 엄청 달아!
+  answer_say: 정답 공개! 셰프샤우엔 민트차는 보통 10디르함 안팎. 한국 돈으로 약 1,400원이야!
+  answer_big: 약 1,400원
+  answer_sub: 10디르함 안팎 (1디르함 ≈ 140원)
+  source: 가격은 2025년 셰프샤우엔 카페 기준 대략값, 1디르함 ≈ 140원
+- id: lima
+  num: 73
+  country: peru
+  city: 리마
+  tease: 세비체 생선은 불 대신 뭘로 익힐까? 정답은 마지막에!
+  tease_top:
+  - 세비체 생선은
+  - 무엇으로 익힐까?
+  tease_big: '?'
+  hook: 리마 도착! 남미 미식의 수도래.
+  quests:
+  - title: 수돗물 벌컥 마시기
+    scene: kitchen
+    spot: sink
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 목말라! 수돗물 한 잔 쭉 마셔야지.
+    result: fail
+    after: 배가 꾸르륵. 여기선 생수를 사 마셔야 한대!
+  - title: 절벽 공원 산책
+    scene: street
+    spot: right
+    say:
+    - 미라플로레스 절벽 위 공원! 아래는 태평양이야.
+    result: clear
+    after: 패러글라이더가 머리 위를 날아다녀!
+  - title: 세비체 먹기
+    scene: restaurant
+    spot: seat
+    cost: 15000
+    say:
+    - 생선회에 양파랑 고추를 버무린 세비체!
+    result: clear
+    after: 새콤하고 시원해. 리마는 미식 도시래!
+  answer_say: 정답 공개! 세비체 생선은 불 대신 라임즙으로 익혀. 산 때문에 하얗게 변해!
+  answer_big: 라임즙
+  answer_sub: 불 없이 산으로 익힌다
+  source: 페루 세비체 조리법(라임즙 절임), 가격은 2025년 리마 기준 대략값
+- id: bergen
+  num: 74
+  country: norway
+  city: 베르겐
+  tease: 베르겐은 1년에 며칠이나 비가 올까? 정답은 마지막에!
+  tease_top:
+  - 베르겐 비 오는 날
+  - 1년에 며칠?
+  tease_big: ?일
+  hook: 베르겐 도착! 산 일곱 개에 둘러싸인 항구야.
+  quests:
+  - title: 우산 쓰고 걷기
+    scene: street
+    spot: left
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 또 비가 와! 우산 펴고 항구 산책!
+    result: fail
+    after: 바람에 우산이 뒤집혔어. 다들 비옷을 입는대!
+  - title: 브뤼겐 걷기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 항구에 늘어선 알록달록 나무 건물 브뤼겐!
+    result: clear
+    after: 옛 상인들이 살던 곳이래. 유네스코 유산이야!
+  - title: 어시장 새우 먹기
+    scene: market
+    spot: stall
+    cost: 15000
+    fx_after:
+    - sparkle
+    say:
+    - 어시장에서 갓 삶은 새우 한 봉지!
+    result: clear
+    after: 탱글탱글! 빵에 올려 먹는 게 현지식이래.
+  answer_say: 정답 공개! 베르겐은 1년에 200일 넘게 비가 와. 유럽에서 손꼽히는 비의 도시래!
+  answer_big: 200일 넘게
+  answer_sub: 유럽에서 손꼽히는 비의 도시
+  source: 노르웨이 기상청 자료(연간 강수일 200일 이상), 가격은 대략값
+- id: xian
+  num: 75
+  country: china
+  city: 시안
+  tease: 병마용에는 병사가 몇 명이나 있을까? 정답은 마지막에!
+  tease_top:
+  - 시안 병마용
+  - 병사는 몇 명?
+  tease_big: ?명
+  hook: 시안 도착! 옛 중국의 수도였대.
+  quests:
+  - title: 병마용 만지기
+    scene: street
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 흙으로 만든 병사들! 가까이 가서 만져 볼까?
+    result: fail
+    after: 경비원이 휘슬! 2천 년 넘은 유물이라 절대 안 된대.
+  - title: 성벽 위 자전거 타기
+    scene: street
+    spot: right
+    say:
+    - 시안 성벽 위에서 자전거 타기! 한 바퀴 14km래.
+    result: clear
+    after: 성벽 위로 바람이 솔솔. 옛 도시가 한눈에!
+  - title: 로우자모 먹기
+    scene: market
+    spot: stall
+    cost: 2000
+    fx:
+    - steam
+    say:
+    - 바삭한 빵에 고기를 끼운 중국식 버거 로우자모!
+    result: clear
+    after: 고기가 부드럽고 짭짤해. 시안 명물이래!
+  answer_say: 정답 공개! 병마용에는 병사가 약 8,000명이나 있어. 얼굴이 다 다르대!
+  answer_big: 약 8,000명
+  answer_sub: 진시황릉 병마용
+  source: 진시황릉 박물관 자료(약 8,000점 추정), 시안 성벽 약 14km, 가격은 대략값
+- id: penang
+  num: 76
+  country: malaysia
+  city: 페낭
+  tease: 페낭 차퀘테우 한 접시, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 페낭 차퀘테우
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 페낭 도착! 길거리 음식 천국이래.
+  quests:
+  - title: 두리안 들고 숙소 가기
+    scene: home
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 과일의 왕 두리안 샀다! 방에서 먹어야지.
+    result: fail
+    after: 입구에서 막혔어. 냄새 때문에 반입 금지래!
+  - title: 벽화 거리 걷기
+    scene: street
+    spot: left
+    fx_after:
+    - sparkle
+    say:
+    - 조지타운 골목 벽화! 자전거 탄 아이들 그림이야.
+    result: clear
+    after: 진짜 자전거가 붙어 있어. 같이 사진 찍었어!
+  - title: 차퀘테우 먹기
+    scene: market
+    spot: stall
+    cost: 2900
+    fx:
+    - steam
+    say:
+    - 센 불에 볶은 납작 쌀국수 차퀘테우!
+    result: clear
+    after: 불맛이 확! 새우랑 꼬막이 들었어.
+  answer_say: 정답 공개! 페낭 차퀘테우는 보통 9링깃 안팎. 한국 돈으로 약 2,900원이야!
+  answer_big: 약 2,900원
+  answer_sub: 9링깃 안팎 (1링깃 ≈ 320원)
+  source: 가격은 2025년 페낭 노점 기준 대략값, 1링깃 ≈ 320원
+- id: sanfrancisco
+  num: 77
+  country: usa
+  city: 샌프란시스코
+  tease: 금문교는 이름과 달리 무슨 색일까? 정답은 마지막에!
+  tease_top:
+  - 금문교의
+  - 진짜 색은?
+  tease_big: '?'
+  hook: 샌프란시스코 도착! 언덕이 롤러코스터 같아.
+  quests:
+  - title: 7월에 반바지 입기
+    scene: street
+    spot: left
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 7월이니까 반바지에 반팔! 여름 여행이다!
+    result: fail
+    after: 안개가 몰려와서 덜덜. 여름이 제일 쌀쌀하대!
+  - title: 케이블카 타기
+    scene: train
+    spot: door
+    cost: 11000
+    say:
+    - 언덕을 오르는 케이블카! 밖에 매달려서 출발!
+    result: clear
+    after: 경사가 엄청나. 종소리가 땡땡!
+  - title: 빵 그릇 수프 먹기
+    scene: bakery
+    spot: counter
+    cost: 13000
+    say:
+    - 동그란 사워도우 빵 속에 클램차우더!
+    result: clear
+    after: 그릇까지 다 먹었어. 설거지 끝!
+  answer_say: 정답 공개! 금문교 색 이름은 '인터내셔널 오렌지'야. 안개 속에서도 잘 보이래!
+  answer_big: 주황색
+  answer_sub: '공식 색 이름: 인터내셔널 오렌지'
+  source: 금문교 관리청(인터내셔널 오렌지), 가격은 2025년 샌프란시스코 기준 대략값
+- id: lasvegas
+  num: 78
+  country: usa
+  city: 라스베이거스
+  tease: 라스베이거스에는 호텔 방이 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 라스베이거스 호텔 방
+  - 모두 몇 개?
+  tease_big: ?개
+  hook: 라스베이거스 도착! 사막 한가운데 불빛 도시야.
+  quests:
+  - title: 카지노 사진 찍기
+    scene: bar
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 반짝이는 카지노! 기념사진 찰칵!
+    result: fail
+    after: 직원이 막았어. 게임하는 곳은 촬영 금지래!
+  - title: 분수 쇼 보기
+    scene: street
+    spot: center
+    fx:
+    - notes
+    say:
+    - 호텔 앞 호수에서 음악 분수 쇼!
+    result: clear
+    after: 물줄기가 하늘 높이 춤을 춰! 공짜래!
+  - title: 뷔페 먹기
+    scene: restaurant
+    spot: counter
+    cost: 50000
+    fx_after:
+    - sparkle
+    say:
+    - 끝이 안 보이는 뷔페! 접시를 몇 번 채우지?
+    result: clear
+    after: 다섯 접시째. 가격도 꽤 세대!
+  answer_say: 정답 공개! 라스베이거스엔 호텔 방이 약 15만 개야. 하루씩 자도 400년 넘게 걸려!
+  answer_big: 약 15만 개
+  answer_sub: 하루씩 자면 400년 넘게
+  source: 라스베이거스 관광청(LVCVA) 객실 수 약 15만 개, 가격은 2025년 대략값
+- id: florence
+  num: 79
+  country: italy
+  city: 피렌체
+  tease: 피렌체 두오모 꼭대기까지, 계단은 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 피렌체 두오모
+  - 계단은 몇 개?
+  tease_big: ?개
+  hook: 피렌체 도착! 르네상스가 시작된 도시야.
+  quests:
+  - title: 성당 계단에서 먹기
+    scene: street
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 젤라토 샀다! 성당 계단에 앉아서 먹어야지.
+    result: fail
+    after: 경찰이 일어나래. 계단에서 먹으면 벌금이래!
+  - title: 베키오 다리 건너기
+    scene: street
+    spot: right
+    say:
+    - 다리 위에 금은방이 줄지어 있어!
+    result: clear
+    after: 중세 때 지은 다리래. 전쟁도 견뎠대!
+  - title: 티본 스테이크 먹기
+    scene: restaurant
+    spot: seat
+    cost: 60000
+    say:
+    - 두툼한 티본 스테이크! 1kg짜리가 나왔어.
+    result: clear
+    after: 겉은 바삭, 속은 빨갛게. 이렇게 먹는 거래!
+  answer_say: 정답 공개! 피렌체 두오모 꼭대기까진 계단이 463개야. 엘리베이터는 없어!
+  answer_big: 463개
+  answer_sub: 브루넬레스키의 돔
+  source: 피렌체 두오모 공식 안내(463계단), 성당 계단 취식 금지 조례, 가격은 대략값
+- id: seville
+  num: 80
+  country: spain
+  city: 세비야
+  tease: 세비야 스페인 광장, 타일 벤치는 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 스페인 광장 타일 벤치
+  - 몇 개일까?
+  tease_big: ?개
+  hook: 세비야 도착! 오렌지 나무가 가로수야.
+  quests:
+  - title: 오후 3시에 쇼핑하기
+    scene: store
+    spot: door
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 기념품 사러 가자! 지금 오후 3시.
+    result: fail
+    after: 셔터가 내려왔어. 한낮엔 쉬는 가게가 많대!
+  - title: 플라멩코 보기
+    scene: street
+    spot: center
+    fx:
+    - notes
+    say:
+    - 손뼉이랑 구두 소리가 탁탁! 플라멩코 공연!
+    result: clear
+    after: 기타 소리에 맞춰 빙그르르. 소름 돋았어!
+  - title: 하몽 먹기
+    scene: bar
+    spot: counter
+    cost: 15000
+    fx_after:
+    - sparkle
+    say:
+    - 얇게 썬 이베리코 하몽 한 접시!
+    result: clear
+    after: 입에서 살살 녹아. 도토리 먹고 자란 돼지래!
+  answer_say: 정답 공개! 스페인 광장엔 타일 벤치가 48개야. 스페인 지방마다 하나씩이래!
+  answer_big: 48개
+  answer_sub: 지방마다 하나씩
+  source: 세비야 스페인 광장(지방별 타일 벤치 48개), 가격은 2025년 대략값
+- id: fussen
+  num: 81
+  country: germany
+  city: 퓌센
+  tease: 노이슈반슈타인 성은 디즈니 어떤 성의 모델일까? 정답은 마지막에!
+  tease_top:
+  - 노이슈반슈타인 성
+  - 디즈니 어떤 성?
+  tease_big: '?'
+  hook: 퓌센 도착! 동화 속 성이 산 위에 있어.
+  quests:
+  - title: 성 안에서 사진 찍기
+    scene: home
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 왕의 방이 화려해! 휴대폰 꺼내서 찰칵!
+    result: fail
+    after: 가이드가 말렸어. 성 안은 촬영 금지래!
+  - title: 마리엔 다리 가기
+    scene: street
+    spot: right
+    say:
+    - 협곡 위 마리엔 다리! 성이 정면으로 보여.
+    result: clear
+    after: 다리가 살짝 흔들려. 그래도 경치 최고!
+  - title: 학센 먹기
+    scene: restaurant
+    spot: seat
+    cost: 22000
+    fx:
+    - steam
+    say:
+    - 겉이 바삭한 돼지 다리 구이 학센!
+    result: clear
+    after: 껍질은 과자처럼 바삭, 속은 촉촉!
+  answer_say: 정답 공개! 노이슈반슈타인 성은 디즈니 '잠자는 숲속의 공주' 성의 모델이래!
+  answer_big: 잠자는 공주의 성
+  answer_sub: 디즈니랜드 성의 모델
+  source: 노이슈반슈타인 성과 디즈니랜드 잠자는 숲속의 공주 성(널리 알려진 영감), 가격은 대략값
+- id: abudhabi
+  num: 82
+  country: uae
+  city: 아부다비
+  tease: 아부다비 하얀 모스크의 카펫, 넓이는 몇 ㎡일까? 정답은 마지막에!
+  tease_top:
+  - 셰이크 자이드 모스크 카펫
+  - 넓이는?
+  tease_big: ?㎡
+  hook: 아부다비 도착! 하얀 모스크가 눈부셔.
+  quests:
+  - title: 맨발로 모래언덕 걷기
+    scene: street
+    spot: left
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 사막의 고운 모래! 신발 벗고 맨발로 걸어야지.
+    result: fail
+    after: 앗 뜨거! 한낮 모래는 발이 델 만큼 뜨겁대.
+  - title: 하얀 모스크 가기
+    scene: street
+    spot: center
+    fx:
+    - sparkle
+    say:
+    - 하얀 대리석 돔이 82개인 셰이크 자이드 모스크!
+    result: clear
+    after: 바닥 꽃무늬까지 반짝반짝. 너무 넓어!
+  - title: 루카이마트 먹기
+    scene: market
+    spot: stall
+    cost: 2000
+    fx_after:
+    - sparkle
+    say:
+    - 동글동글 튀긴 도넛에 대추 시럽, 루카이마트!
+    result: clear
+    after: 겉은 바삭, 속은 폭신. 계속 손이 가!
+  answer_say: 정답 공개! 이 모스크 카펫은 약 5,600㎡. 손으로 짠 카펫 중 세계 최대급이래!
+  answer_big: 약 5,600㎡
+  answer_sub: 손으로 짠 세계 최대급 카펫
+  source: 셰이크 자이드 그랜드 모스크 자료(카펫 5,627㎡, 돔 82개), 가격은 대략값
+- id: quebec
+  num: 83
+  country: canada
+  city: 퀘벡시티
+  tease: 퀘벡 사람들은 주로 무슨 말을 쓸까? 정답은 마지막에!
+  tease_top:
+  - 퀘벡 사람들이
+  - 쓰는 말은?
+  tease_big: '?'
+  hook: 퀘벡시티 도착! 유럽 같은 성곽 도시야.
+  quests:
+  - title: 장갑 없이 겨울 산책
+    scene: street
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 눈 내리는 옛 시가지! 장갑은 귀찮으니까 그냥 나가자.
+    result: fail
+    after: 손이 꽁꽁! 한겨울엔 영하 20도까지 내려간대.
+  - title: 메이플 태피 먹기
+    scene: market
+    spot: stall
+    cost: 3000
+    say:
+    - 눈 위에 뜨거운 메이플 시럽을 붓고 막대로 돌돌!
+    result: clear
+    after: 쫀득한 사탕이 됐어! 캐나다식 겨울 간식이래.
+  - title: 성 같은 호텔 보기
+    scene: street
+    spot: right
+    fx:
+    - sparkle
+    say:
+    - 언덕 위 초록 지붕 성! 사실은 호텔이래.
+    result: clear
+    after: 세계에서 사진이 가장 많이 찍힌 호텔이래!
+  answer_say: 정답 공개! 퀘벡 사람들은 대부분 프랑스어를 써. 표지판도 다 프랑스어야!
+  answer_big: 프랑스어
+  answer_sub: 퀘벡주의 공용어
+  source: 퀘벡주 공용어 프랑스어, 가격은 2025년 대략값
+- id: fukuoka
+  num: 84
+  country: japan
+  city: 후쿠오카
+  tease: 후쿠오카에는 포장마차가 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 후쿠오카 포장마차
+  - 모두 몇 개?
+  tease_big: ?개
+  hook: 후쿠오카 도착! 한국이랑 정말 가까워.
+  quests:
+  - title: 걸으면서 먹기
+    scene: street
+    spot: left
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 편의점 주먹밥! 걸으면서 냠냠 먹어야지.
+    result: fail
+    after: 다들 서서 먹고 있어. 걸으며 먹는 건 실례래!
+  - title: 돈코츠 라멘 먹기
+    scene: restaurant
+    spot: counter
+    cost: 8000
+    fx:
+    - steam
+    say:
+    - 뽀얀 돼지뼈 국물 하카타 라멘! 면은 아주 얇아.
+    result: clear
+    after: 면 추가는 '카에다마'! 국물에 면만 더 넣어 줘.
+  - title: 포장마차 가기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 강가에 불 켜진 포장마차 야타이!
+    result: clear
+    after: 옆자리 손님이랑 금방 친구가 됐어!
+  answer_say: 정답 공개! 후쿠오카엔 포장마차가 약 100개나 있어. 일본에서 제일 많대!
+  answer_big: 약 100개
+  answer_sub: 일본 최다 포장마차 도시
+  source: 후쿠오카시 야타이 자료(약 100개), 가격은 2025년 대략값(1엔 ≈ 9.4원)
+- id: tallinn
+  num: 85
+  country: estonia
+  city: 탈린
+  tease: 에스토니아 사람들이 만든 유명한 화상통화 앱은? 정답은 마지막에!
+  tease_top:
+  - 에스토니아에서 만든
+  - 화상통화 앱은?
+  tease_big: '?'
+  hook: 탈린 도착! 중세 성벽이 그대로 남아 있어.
+  quests:
+  - title: 캐리어 끌고 돌길 걷기
+    scene: street
+    spot: left
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 숙소까지 캐리어 끌고 구시가지 돌길을 달려!
+    result: fail
+    after: 덜컹덜컹, 바퀴가 빠질 뻔! 돌길이 울퉁불퉁해.
+  - title: 성벽 탑 구경하기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 빨간 고깔 지붕 탑이 줄지어 있어!
+    result: clear
+    after: 중세 성벽이 이렇게 많이 남은 곳은 드물대.
+  - title: 검은 빵 먹기
+    scene: restaurant
+    spot: seat
+    cost: 5000
+    fx_after:
+    - sparkle
+    say:
+    - 새까만 호밀빵! 에스토니아 사람들 주식이래.
+    result: clear
+    after: 살짝 시큼하고 쫀득해. 버터 바르면 최고!
+  answer_say: 정답 공개! 스카이프는 에스토니아 개발자들이 만들었어. 디지털 강국이래!
+  answer_big: 스카이프
+  answer_sub: 디지털 강국 에스토니아
+  source: 스카이프 초기 개발(에스토니아 개발자), 가격은 2025년 대략값
+- id: riga
+  num: 86
+  country: latvia
+  city: 리가
+  tease: 리가 중앙시장 건물은 원래 뭐였을까? 정답은 마지막에!
+  tease_top:
+  - 리가 중앙시장은
+  - 원래 뭐였을까?
+  tease_big: '?'
+  hook: 리가 도착! 아르누보 건물의 도시래.
+  quests:
+  - title: 예쁜 건물에 쑥 들어가기
+    scene: street
+    spot: left
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 조각이 화려한 아르누보 건물! 안에도 구경해야지.
+    result: fail
+    after: 사람들이 사는 집이었어. 밖에서만 구경하래!
+  - title: 중앙시장 구경하기
+    scene: market
+    spot: stall
+    cost: 3000
+    say:
+    - 거대한 아치 지붕 시장! 훈제 생선이 가득해.
+    result: clear
+    after: 건물이 다섯 동이나 돼. 유럽에서 손꼽히게 크대!
+  - title: 회색 완두콩 먹기
+    scene: restaurant
+    spot: seat
+    cost: 6000
+    say:
+    - 라트비아 전통 회색 완두콩에 베이컨!
+    result: clear
+    after: 고소하고 짭짤해. 크리스마스에도 먹는대!
+  answer_say: 정답 공개! 리가 중앙시장은 원래 비행선 격납고였대. 그래서 지붕이 아치 모양이야!
+  answer_big: 비행선 격납고
+  answer_sub: 1930년 시장으로 개장
+  source: 리가 중앙시장(독일 비행선 격납고를 옮겨 1930년 개장), 가격은 대략값
+- id: vilnius
+  num: 87
+  country: lithuania
+  city: 빌뉴스
+  tease: 빌뉴스의 예술가 공화국, 헌법은 몇 조일까? 정답은 마지막에!
+  tease_top:
+  - 우주피스 공화국 헌법
+  - 몇 조일까?
+  tease_big: ?조
+  hook: 빌뉴스 도착! 성당 탑이 숲처럼 솟아 있어.
+  quests:
+  - title: 모자 쓰고 성당 들어가기
+    scene: street
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 하얀 빌뉴스 대성당! 모자 쓴 채로 쓱 들어가자.
+    result: fail
+    after: 할머니가 모자를 가리키셨어. 성당에선 벗는 거래!
+  - title: 우주피스 공화국 가기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 다리 건너면 예술가 마을 우주피스! 자칭 독립 공화국이래.
+    result: clear
+    after: 벽에 헌법이 여러 나라 말로 걸려 있어!
+  - title: 체펠리나이 먹기
+    scene: restaurant
+    spot: seat
+    cost: 9000
+    fx:
+    - steam
+    say:
+    - 비행선 모양 감자 만두 체펠리나이!
+    result: clear
+    after: 엄청 크고 든든해. 사워크림을 듬뿍!
+  answer_say: 정답 공개! 우주피스 헌법은 41조야. 고양이는 주인을 사랑할 의무가 없대!
+  answer_big: 41조
+  answer_sub: 매년 4월 1일 독립 기념일
+  source: 우주피스 공화국 헌법(41조), 가격은 2025년 대략값
+- id: bled
+  num: 88
+  country: slovenia
+  city: 블레드
+  tease: 블레드 섬 성당까지 계단은 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 블레드 섬 성당
+  - 계단은 몇 개?
+  tease_big: ?개
+  hook: 블레드 도착! 호수 한가운데 작은 섬이 있어.
+  quests:
+  - title: 크림 케이크 손으로 먹기
+    scene: cafe
+    spot: register
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 블레드 명물 크림 케이크! 손으로 들고 한입!
+    result: fail
+    after: 크림이 쭉 터졌어. 포크로 먹는 거래!
+  - title: 나룻배 타기
+    scene: street
+    spot: right
+    say:
+    - 나무 나룻배 플레트나를 타고 섬으로!
+    result: clear
+    after: 사공이 서서 노를 저어. 대대로 이어온 일이래!
+  - title: 소원의 종 치기
+    scene: street
+    spot: center
+    fx:
+    - notes
+    say:
+    - 섬 성당의 소원 종! 줄을 당겨 딩동!
+    result: clear
+    after: 종을 치면 소원이 이뤄진대. 내 소원은 비밀!
+  answer_say: 정답 공개! 블레드 섬 성당까지 계단은 99개야. 결혼식 날 신랑이 신부를 안고 오른대!
+  answer_big: 99개
+  answer_sub: 신부를 안고 오르는 전통
+  source: 블레드 섬 성모승천 성당(계단 99개, 결혼 풍습), 가격은 대략값
+- id: valletta
+  num: 89
+  country: malta
+  city: 발레타
+  tease: 몰타는 서울보다 클까, 작을까? 정답은 마지막에!
+  tease_top:
+  - 몰타는 서울보다
+  - 클까, 작을까?
+  tease_big: '?'
+  hook: 발레타 도착! 꿀색 돌로 지은 요새 도시야.
+  quests:
+  - title: 왼쪽만 보고 길 건너기
+    scene: street
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 길 건너기 전에 왼쪽 확인! 아무것도 없네.
+    result: fail
+    after: 오른쪽에서 차가 빵! 몰타는 차가 왼쪽으로 다녀!
+  - title: 정오 대포 보기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 항구 위 포대에서 정오 대포를 쏜대!
+    result: clear
+    after: 쾅! 깜짝 놀랐어. 매일 한대!
+  - title: 파스티치 먹기
+    scene: bakery
+    spot: counter
+    cost: 1500
+    fx_after:
+    - sparkle
+    say:
+    - 리코타 넣은 바삭한 페이스트리 파스티치!
+    result: clear
+    after: 겉이 바삭바삭. 몰타 국민 간식이래!
+  answer_say: 정답 공개! 몰타는 약 316㎢로 서울의 절반쯤이야. 유럽연합에서 제일 작은 나라래!
+  answer_big: 서울의 절반쯤
+  answer_sub: EU에서 가장 작은 나라
+  source: 몰타 면적 약 316㎢(서울 약 605㎢), 가격은 2025년 대략값
+- id: luxembourg
+  num: 90
+  country: luxembourg
+  city: 룩셈부르크
+  tease: 룩셈부르크에서 공짜인 건 뭘까? 정답은 마지막에!
+  tease_top:
+  - 룩셈부르크에서
+  - 공짜인 건?
+  tease_big: '?'
+  hook: 룩셈부르크 도착! 협곡 위에 지은 도시야.
+  quests:
+  - title: 지하 요새에서 길 잃기
+    scene: street
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 바위 속 지하 요새 터널! 아무 길이나 가 보자.
+    result: fail
+    after: 같은 굴만 계속 나와. 원래 17km나 됐대!
+  - title: 기차 타고 국경 넘기
+    scene: train
+    spot: seat
+    say:
+    - 기차 타고 옆 나라까지 가 볼까?
+    result: clear
+    after: 잠깐 졸았는데 벌써 프랑스래. 나라가 작아!
+  - title: 감자전 먹기
+    scene: bakery
+    spot: counter
+    cost: 3000
+    say:
+    - 바삭한 감자전, 그롬페레키흘허! 이름이 길어!
+    result: clear
+    after: 사과 소스를 찍어 먹어. 맛은 쉬워!
+  answer_say: 정답 공개! 룩셈부르크는 버스, 기차, 트램이 모두 공짜야. 2020년부터래!
+  answer_big: 대중교통
+  answer_sub: 2020년부터 전국 무료
+  source: 룩셈부르크 전국 대중교통 무료화(2020년 3월), 보크 지하 요새(원래 약 17km), 가격은 대략값
+- id: brasov
+  num: 91
+  country: romania
+  city: 브라쇼브
+  tease: 드라큘라 성 브란 성, 드라큘라가 진짜 살았을까? 정답은 마지막에!
+  tease_top:
+  - 드라큘라 성
+  - 진짜 살았을까?
+  tease_big: '?'
+  hook: 브라쇼브 도착! 산으로 둘러싸인 동화 마을이야.
+  quests:
+  - title: 쓰레기 밖에 두기
+    scene: home
+    spot: boxes
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 숙소 앞에 쓰레기봉투 툭! 내일 버려야지.
+    result: fail
+    after: 밤에 곰이 뒤졌대! 이 동네는 곰이 내려온대.
+  - title: 브란 성 가기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 뾰족 탑이 솟은 브란 성! 으스스한데?
+    result: clear
+    after: 안은 생각보다 아늑해. 여왕이 살았던 곳이래!
+  - title: 사르말레 먹기
+    scene: restaurant
+    spot: seat
+    cost: 8000
+    fx:
+    - steam
+    say:
+    - 양배추 잎에 고기를 싼 사르말레!
+    result: clear
+    after: 사워크림이랑 옥수수죽 마말리가와 함께!
+  answer_say: 정답 공개! 진짜 블라드 3세가 여기 살았다는 증거는 없대. 소설 속 성과 닮아서 유명해졌어!
+  answer_big: 아니다
+  answer_sub: 소설 속 성과 닮았을 뿐
+  source: 브란 성 공식 자료(블라드 3세 거주 증거 없음, 마리 왕비 거주), 브라쇼브 곰 출몰, 가격은 대략값
+- id: sofia
+  num: 92
+  country: bulgaria
+  city: 소피아
+  tease: 불가리아에서 고개를 끄덕이면 무슨 뜻일까? 정답은 마지막에!
+  tease_top:
+  - 불가리아에서
+  - 끄덕이면 무슨 뜻?
+  tease_big: '?'
+  hook: 소피아 도착! 산 아래 오래된 도시야.
+  quests:
+  - title: 성당 안에서 플래시 찍기
+    scene: street
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 금빛 돔 알렉산더 넵스키 대성당! 플래시 켜고 찰칵!
+    result: fail
+    after: 관리인이 손사래. 성당 안에선 플래시 금지래!
+  - title: 요구르트 수프 먹기
+    scene: restaurant
+    spot: seat
+    cost: 4000
+    say:
+    - 차가운 요구르트 오이 수프 타라토르!
+    result: clear
+    after: 시원하고 상큼해. 불가리아 요구르트는 유명하대!
+  - title: 온천수 받기
+    scene: street
+    spot: right
+    say:
+    - 길가 수도에서 따뜻한 온천수가 나와!
+    result: clear
+    after: 동네 사람들이 물통 들고 줄 서 있어. 공짜래!
+  answer_say: 정답 공개! 불가리아에선 고개를 끄덕이면 '아니요', 저으면 '네'야. 반대라 헷갈려!
+  answer_big: 아니요
+  answer_sub: 고개 젓기는 '네'
+  source: 불가리아의 고개 몸짓 관습, 소피아 시내 온천수 수도, 가격은 대략값
+- id: belgrade
+  num: 93
+  country: serbia
+  city: 베오그라드
+  tease: 베오그라드 체바피 열 개, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 베오그라드 체바피 10개
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 베오그라드 도착! 사바강과 다뉴브강의 도시야.
+  quests:
+  - title: 눈 안 보고 건배하기
+    scene: restaurant
+    spot: seat
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 건배! 잔만 보고 쨍!
+    result: fail
+    after: 다들 웃었어. 건배할 땐 눈을 꼭 마주쳐야 한대!
+  - title: 칼레메그단 요새 가기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 두 강이 만나는 언덕 위 요새!
+    result: clear
+    after: 두 강이 한눈에 보여. 노을 명소래!
+  - title: 체바피 먹기
+    scene: restaurant
+    spot: counter
+    cost: 9000
+    fx:
+    - steam
+    say:
+    - 손가락 모양 숯불 고기 체바피 열 개!
+    result: clear
+    after: 빵에 양파랑 끼워 먹어. 불맛 가득!
+  answer_say: 정답 공개! 베오그라드 체바피 열 개는 보통 700디나르 안팎. 한국 돈으로 약 9,000원이야!
+  answer_big: 약 9,000원
+  answer_sub: 700디나르 안팎 (1디나르 ≈ 13원)
+  source: 가격은 2025년 베오그라드 식당 기준 대략값, 1디나르 ≈ 13원
+- id: bratislava
+  num: 94
+  country: slovakia
+  city: 브라티슬라바
+  tease: 브라티슬라바는 다른 나라 몇 곳과 맞닿아 있을까? 정답은 마지막에!
+  tease_top:
+  - 브라티슬라바는
+  - 몇 나라와 맞닿았을까?
+  tease_big: ?개
+  hook: 브라티슬라바 도착! 다뉴브 강가의 작은 수도야.
+  quests:
+  - title: 앞만 보고 걷기
+    scene: street
+    spot: left
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 구시가지 산책! 앞만 보고 성큼성큼.
+    result: fail
+    after: 발밑 맨홀에서 나온 아저씨 동상! 걸려 넘어질 뻔.
+  - title: 브라티슬라바 성 가기
+    scene: street
+    spot: right
+    say:
+    - 언덕 위 하얀 네모 성! 테이블 뒤집은 모양이래.
+    result: clear
+    after: 성에서 다뉴브강이 내려다보여!
+  - title: 할루슈키 먹기
+    scene: restaurant
+    spot: seat
+    cost: 7000
+    fx:
+    - steam
+    say:
+    - 감자 뇨끼에 양젖 치즈랑 베이컨!
+    result: clear
+    after: 꾸덕꾸덕 고소해. 슬로바키아 국민 요리래!
+  answer_say: 정답 공개! 브라티슬라바는 오스트리아, 헝가리 두 나라와 맞닿아 있어. 이런 수도는 여기뿐이래!
+  answer_big: 2개
+  answer_sub: 오스트리아·헝가리
+  source: 브라티슬라바(두 나라와 국경을 맞댄 유일한 수도), 가격은 대략값
+- id: ohrid
+  num: 95
+  country: north_macedonia
+  city: 오흐리드
+  tease: 오흐리드 호수는 몇 살일까? 정답은 마지막에!
+  tease_top:
+  - 오흐리드 호수
+  - 몇 살일까?
+  tease_big: ?년
+  hook: 오흐리드 도착! 호숫가 언덕 마을이야.
+  quests:
+  - title: 호수에서 송어 낚기
+    scene: street
+    spot: right
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 맑은 호수! 낚싯대 던져서 송어 잡아 볼까?
+    result: fail
+    after: 보호 어종이라 잡으면 안 된대!
+  - title: 절벽 위 성당 보기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 호수 절벽 위 작은 성당 성 요한 카네오!
+    result: clear
+    after: 그림엽서랑 똑같아. 물빛이 투명해!
+  - title: 콩 요리 먹기
+    scene: restaurant
+    spot: seat
+    cost: 6000
+    fx_after:
+    - sparkle
+    say:
+    - 질그릇에 구운 콩 요리 타브체 그라브체!
+    result: clear
+    after: 파프리카 향이 은은해. 국민 요리래!
+  answer_say: 정답 공개! 오흐리드 호수는 100만 년이 넘었대. 유럽에서 가장 오래된 호수 중 하나야!
+  answer_big: 100만 년 넘게
+  answer_sub: 유럽에서 가장 오래된 호수 중 하나
+  source: 유네스코·연구 자료(호수 나이 100만 년 이상), 오흐리드 송어 보호, 가격은 대략값
+- id: baku
+  num: 96
+  country: azerbaijan
+  city: 바쿠
+  tease: 아제르바이잔은 왜 '불의 나라'라고 불릴까? 정답은 마지막에!
+  tease_top:
+  - 아제르바이잔이
+  - 불의 나라인 이유?
+  tease_big: '?'
+  hook: 바쿠 도착! 카스피해 바람의 도시야.
+  quests:
+  - title: 남은 빵 버리기
+    scene: home
+    spot: boxes
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 먹고 남은 빵, 쓰레기통에 쏙!
+    result: fail
+    after: 집주인이 깜짝! 빵은 신성해서 버리지 않는대.
+  - title: 불꽃 빌딩 보기
+    scene: street
+    spot: right
+    fx:
+    - sparkle
+    say:
+    - 불꽃 모양 빌딩 세 채! 밤엔 불꽃처럼 일렁여.
+    result: clear
+    after: 건물 전체가 화면이야. 진짜 불 같아!
+  - title: 잼이랑 차 마시기
+    scene: cafe
+    spot: register
+    cost: 1500
+    fx:
+    - steam
+    say:
+    - 배 모양 유리잔에 홍차! 설탕 대신 잼이랑 같이.
+    result: clear
+    after: 잼을 한 입 먹고 차를 홀짝. 달콤해!
+  answer_say: 정답 공개! 땅에서 천연가스가 새어 나와 꺼지지 않고 타는 언덕이 있대. 그래서 불의 나라야!
+  answer_big: 땅에서 나오는 가스
+  answer_sub: 꺼지지 않는 불 야나르다그
+  source: 아제르바이잔 야나르다그(천연가스 자연발화), 가격은 2025년 대략값
+- id: yerevan
+  num: 97
+  country: armenia
+  city: 예레반
+  tease: 예레반 건물들은 왜 분홍색일까? 정답은 마지막에!
+  tease_top:
+  - 예레반 건물이
+  - 분홍색인 이유?
+  tease_big: '?'
+  hook: 예레반 도착! 도시 전체가 분홍빛이야.
+  quests:
+  - title: 아라라트 산 가는 버스 찾기
+    scene: train
+    spot: door
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 창밖에 거대한 설산 아라라트! 버스 타고 가 보자.
+    result: fail
+    after: 산은 국경 너머 튀르키예 땅이래. 보기만 해야 해!
+  - title: 캐스케이드 오르기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 하얀 계단 건물 캐스케이드! 꼭대기까지 올라가자.
+    result: clear
+    after: 맑은 날엔 도시 너머 설산이 보여!
+  - title: 라바시 굽는 것 보기
+    scene: bakery
+    spot: oven
+    cost: 2000
+    fx:
+    - steam
+    say:
+    - 땅속 화덕 벽에 얇은 빵을 착 붙여 구워!
+    result: clear
+    after: 종이처럼 얇은 라바시. 유네스코 유산이래!
+  answer_say: 정답 공개! 예레반 건물은 분홍빛 화산암 '투프'로 지어서 분홍색이야. 별명이 분홍 도시래!
+  answer_big: 분홍 화산암
+  answer_sub: 별명 '분홍 도시'
+  source: 예레반 건축의 분홍 응회암(투프), 라바시 유네스코 무형유산(2014), 가격은 대략값
+- id: tunis
+  num: 98
+  country: tunisia
+  city: 튀니스
+  tease: 튀니지 사막은 어떤 영화의 촬영지일까? 정답은 마지막에!
+  tease_top:
+  - 튀니지 사막
+  - 어떤 영화 촬영지?
+  tease_big: '?'
+  hook: 튀니스 도착! 고대 카르타고가 있던 곳이야.
+  quests:
+  - title: 첫 가격 그대로 사기
+    scene: market
+    spot: stall2
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 메디나 시장에서 예쁜 접시! 부르는 값 그대로 주세요.
+    result: fail
+    after: 옆 사람은 반값에 샀대. 흥정이 기본이래!
+  - title: 시디부사이드 가기
+    scene: street
+    spot: right
+    say:
+    - 하얀 벽, 파란 문 마을 시디부사이드!
+    result: clear
+    after: 지중해가 반짝여. 바다 색이랑 문 색이 똑같아!
+  - title: 브릭 먹기
+    scene: restaurant
+    spot: seat
+    cost: 4000
+    say:
+    - 얇은 피 속에 계란 하나 통째로, 튀긴 브릭!
+    result: clear
+    after: 한입 물면 노른자가 주르륵! 조심!
+  answer_say: 정답 공개! 튀니지 사막 마을은 스타워즈 행성 '타투인' 촬영지야. 이름도 근처 마을에서 따왔대!
+  answer_big: 스타워즈
+  answer_sub: 타투인 촬영지
+  source: 스타워즈 타투인 튀니지 촬영지(마트마타·토죄르, 타타윈 지명), 가격은 대략값
+- id: addisababa
+  num: 99
+  country: ethiopia
+  city: 아디스아바바
+  tease: 에티오피아 달력은 1년이 몇 달일까? 정답은 마지막에!
+  tease_top:
+  - 에티오피아 달력
+  - 1년은 몇 달?
+  tease_big: ?달
+  hook: 아디스아바바 도착! 커피가 태어난 나라야.
+  quests:
+  - title: 커피 한 잔만 마시고 일어나기
+    scene: cafe
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 커피 세리머니! 한 잔 마셨으니 이제 가 볼까?
+    result: fail
+    after: 다들 아쉬운 눈빛. 보통 세 잔까지 마신대!
+  - title: 인제라 먹기
+    scene: restaurant
+    spot: seat
+    cost: 4000
+    fx_after:
+    - sparkle
+    say:
+    - 시큼한 스펀지 같은 빵 인제라 위에 반찬 듬뿍!
+    result: clear
+    after: 빵을 찢어서 반찬을 싸 먹어. 숟가락 필요 없어!
+  - title: 루시 화석 보기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 320만 년 전 인류 조상 화석 루시!
+    result: clear
+    after: 키가 1m 남짓이래. 작지만 엄청난 할머니!
+  answer_say: 정답 공개! 에티오피아 달력은 1년이 13달이야. 마지막 달은 5일이나 6일뿐이래!
+  answer_big: 13달
+  answer_sub: 마지막 달은 5~6일
+  source: 에티오피아 달력(30일 × 12달 + 5~6일), 에티오피아 국립박물관 루시, 가격은 대략값

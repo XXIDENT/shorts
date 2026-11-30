@@ -78,8 +78,8 @@ def build_segments(ep: dict, seed: int) -> list[Seg]:
             segs.append(Seg("say", line, i))
         segs.append(Seg("result", q["after"], i))
     if J.CUT:   # 20초 편집: 정답만 짧게
-        ans = ep["answer_big"].replace("about ", "")
-        segs.append(Seg("data", f"The answer: about {ans}!" if L.EN else f"정답! {ep['answer_big'].replace('~', '에서 ')}!"))
+        # 영어 정답은 answer_big 그대로("about $6.50", "Bikes win!"). 예전엔 "about"을 늘 붙여서 "about No!"처럼 나왔다
+        segs.append(Seg("data", f"The answer: {ep['answer_big'].rstrip('!')}!" if L.EN else f"정답! {ep['answer_big'].replace('~', '에서 ')}!"))
     else:
         segs.append(Seg("data", ep["answer_say"]))
     segs.append(Seg("outro", rnd.choice(SHORT_OUTROS) if J.CUT else (ep.get("outro") or rnd.choice(OUTROS))))

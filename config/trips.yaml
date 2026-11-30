@@ -921,3 +921,1285 @@ trips:
   answer_big: 약 828m
   answer_sub: 세계에서 가장 높은 건물
   source: 부르즈 할리파 공식 높이 828m, 아브라 요금 1디르함(≈ 370원), 두바이 메트로 여성·어린이 전용칸 규정
+- id: bali
+  num: 25
+  country: indonesia
+  city: 발리
+  tease: 발리 노점 나시고렝 한 접시, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 발리 노점 나시고렝
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 발리 도착! 신들의 섬이래.
+  quests:
+  - title: 반바지로 사원 들어가기
+    scene: street
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 울루와뚜 사원! 반바지 그대로 들어가 볼까?
+    result: fail
+    after: 입구에서 허리에 두르는 천 사롱을 빌려줬어.
+  - title: 계단식 논 걷기
+    scene: street
+    spot: left
+    fx_after:
+    - sparkle
+    say:
+    - 우붓의 계단식 논! 초록 계단이 산을 덮었어.
+    result: clear
+    after: 물길이 논 사이로 졸졸. 천 년 넘은 방식이래.
+  - title: 나시고렝 먹기
+    scene: market
+    spot: stall
+    cost: 2100
+    fx:
+    - steam
+    say:
+    - 노점 나시고렝! 볶음밥 위에 계란 프라이 하나!
+    result: clear
+    after: 달콤짭짤한 간장 맛. 매운 삼발도 곁들여!
+  answer_say: 정답 공개! 발리 노점 나시고렝은 보통 2만5천 루피아 안팎. 한국 돈으로 약 2,100원이야!
+  answer_big: 약 2,100원
+  answer_sub: 2만5천 루피아 안팎 (1만 루피아 ≈ 850원)
+  source: 가격은 2025년 발리 노점 기준 대략값, 1만 루피아 ≈ 850원
+- id: cebu
+  num: 26
+  country: philippines
+  city: 세부
+  tease: 세부 시장 망고 1킬로, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 세부 망고 1킬로
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 세부 도착! 바다 색이 세 가지야.
+  quests:
+  - title: 지프니 요금 내기
+    scene: train
+    spot: door
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 알록달록 지프니 탑승! 요금 내러 기사님한테 가야지.
+    result: fail
+    after: 흔들려서 넘어질 뻔. 앞사람한테 건네 달라고 하면 된대!
+  - title: 섬 호핑 하기
+    scene: street
+    spot: right
+    say:
+    - 방카 배 타고 섬 호핑! 바닷물이 유리처럼 맑아.
+    result: clear
+    after: 물고기 떼가 발밑에서 반짝여. 스노클링 최고!
+  - title: 망고 사기
+    scene: market
+    spot: stall
+    cost: 2900
+    say:
+    - 시장에서 망고 1킬로 주세요! 노랗게 익은 걸로.
+    result: clear
+    after: 꿀처럼 달아. 필리핀 망고가 유명한 이유가 있네!
+  answer_say: 정답 공개! 세부 시장 망고 1킬로는 보통 120페소 안팎. 한국 돈으로 약 3,000원이야!
+  answer_big: 약 3,000원
+  answer_sub: 120페소 안팎 (1페소 ≈ 24원)
+  source: 가격은 2025년 세부 시장 기준 대략값, 1페소 ≈ 24원
+- id: prague
+  num: 27
+  country: czechia
+  city: 프라하
+  tease: 프라하 펍 맥주 500ml, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 프라하 펍 맥주 500ml
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 프라하 도착! 빨간 지붕이 끝없이 이어져.
+  quests:
+  - title: 표 안 찍고 트램 타기
+    scene: train
+    spot: seat
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 트램 표 샀다! 주머니에 넣고 바로 앉아야지.
+    result: fail
+    after: 검표원이 왔어. 타자마자 노란 기계에 찍어야 한대!
+  - title: 천문시계 보기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 구시가 광장 천문시계! 정각에 인형들이 움직인대.
+    result: clear
+    after: 해골 인형이 종을 쳤어. 600년이 넘은 시계래!
+  - title: 펍 메뉴 보기
+    scene: bar
+    spot: counter
+    fx_after:
+    - sparkle
+    say:
+    - 펍 메뉴판을 봤는데… 맥주가 콜라보다 싸!
+    result: clear
+    after: 체코는 1인당 맥주를 세계에서 제일 많이 마신대.
+  answer_say: 정답 공개! 프라하 펍 맥주 500ml는 보통 60코루나 안팎. 한국 돈으로 약 3,700원이야!
+  answer_big: 약 3,700원
+  answer_sub: 60코루나 안팎 (1코루나 ≈ 62원)
+  source: 가격은 2025년 프라하 펍 기준 대략값, 1코루나 ≈ 62원
+- id: vienna
+  num: 28
+  country: austria
+  city: 빈
+  tease: 빈 카페에서 커피를 시키면 꼭 같이 나오는 건? 정답은 마지막에!
+  tease_top:
+  - 빈 카페 커피와
+  - 같이 나오는 건?
+  tease_big: '?'
+  hook: 빈 도착! 음악의 도시래.
+  quests:
+  - title: 빨간 길에 서기
+    scene: street
+    spot: left
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 링 거리 산책! 빨간 길이 넓으니까 여기서 사진 찍어야지.
+    result: fail
+    after: 자전거 벨이 따릉따릉! 빨간 길은 자전거 도로래.
+  - title: 멜랑게 주문하기
+    scene: cafe
+    spot: register
+    cost: 7000
+    fx:
+    - steam
+    say:
+    - 우유 거품 올린 빈의 커피 멜랑게 주문!
+    result: clear
+    after: 은쟁반에 나왔어. 몇 시간씩 앉아 있어도 된대.
+  - title: 슈니첼 먹기
+    scene: restaurant
+    spot: seat
+    cost: 25000
+    say:
+    - 접시보다 큰 슈니첼! 얇게 편 송아지 고기 튀김이야.
+    result: clear
+    after: 바삭바삭! 레몬 즙을 뿌려 먹는 게 정석이래.
+  answer_say: 정답 공개! 빈 카페에선 커피에 물 한 잔이 같이 나와. 리필도 해 줘!
+  answer_big: 물 한 잔
+  answer_sub: 리필도 해 준다
+  source: 빈 카페 문화(커피와 함께 물 제공), 가격은 2025년 빈 기준 대략값
+- id: budapest
+  num: 29
+  country: hungary
+  city: 부다페스트
+  tease: 헝가리 국회의사당, 방이 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 헝가리 국회의사당
+  - 방은 몇 개?
+  tease_big: ?개
+  hook: 부다페스트 도착! 다뉴브 강이 도시를 가로질러.
+  quests:
+  - title: 수영모 없이 수영하기
+    scene: street
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 세체니 온천! 수영장 레인에 바로 풍덩!
+    result: fail
+    after: 안전요원이 휘슬! 수영 레인에선 수영모를 꼭 써야 한대.
+  - title: 랑고시 먹기
+    scene: market
+    spot: stall
+    cost: 6000
+    fx_after:
+    - sparkle
+    say:
+    - 튀긴 빵 랑고시! 사워크림이랑 치즈를 듬뿍.
+    result: clear
+    after: 겉은 바삭, 속은 쫄깃. 마늘 향이 솔솔!
+  - title: 야경 보기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 강 건너 국회의사당! 밤이 되니 금빛으로 빛나.
+    result: clear
+    after: 강물에 비친 모습까지 반짝. 사진이 저절로 찍혀!
+  answer_say: 정답 공개! 헝가리 국회의사당엔 방이 약 690개나 있어. 헝가리에서 제일 큰 건물이래!
+  answer_big: 약 690개
+  answer_sub: 헝가리에서 가장 큰 건물
+  source: 헝가리 국회 자료(방 691개), 가격은 2025년 대략값
+- id: osaka
+  num: 30
+  country: japan
+  city: 오사카
+  tease: 오사카 타코야키 8개, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 오사카 타코야키 8개
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 오사카 도착! 먹다가 망한다는 도시래.
+  quests:
+  - title: 에스컬레이터 왼쪽에 서기
+    scene: train
+    spot: door
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 도쿄에선 왼쪽에 섰으니까 오사카에서도 왼쪽!
+    result: fail
+    after: 뒤에서 다들 멈칫. 오사카는 오른쪽에 선대!
+  - title: 타코야키 사기
+    scene: market
+    spot: stall
+    cost: 5600
+    fx:
+    - steam
+    say:
+    - 도톤보리 타코야키! 동글동글 뒤집는 손이 엄청 빨라.
+    result: clear
+    after: 겉은 바삭, 속은 뜨끈! 입천장 조심!
+  - title: 달리는 간판 포즈
+    scene: street
+    spot: center
+    say:
+    - 두 팔 든 달리기 간판! 똑같은 포즈로 찰칵!
+    result: clear
+    after: 옆 사람들도 다 같은 포즈야. 오사카 필수 코스래!
+  answer_say: 정답 공개! 도톤보리 타코야키는 8개에 보통 600엔 안팎. 한국 돈으로 약 5,600원이야!
+  answer_big: 약 5,600원
+  answer_sub: 8개 600엔 안팎 (1엔 ≈ 9.4원)
+  source: 가격은 2025년 오사카 도톤보리 기준 대략값, 1엔 ≈ 9.4원
+- id: hawaii
+  num: 31
+  country: usa
+  city: 호놀룰루
+  tease: 하와이의 공식 언어는 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 하와이의 공식 언어
+  - 몇 개일까?
+  tease_big: ?개
+  hook: 호놀룰루 도착! 바람에서 꽃향기가 나.
+  quests:
+  - title: 바다거북 만지기
+    scene: street
+    spot: right
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 해변에 바다거북이 쉬고 있어! 살짝 쓰다듬어 볼까?
+    result: fail
+    after: 떨어지래! 바다거북을 만지면 법 위반이래.
+  - title: 포케 먹기
+    scene: restaurant
+    spot: counter
+    cost: 22000
+    fx_after:
+    - sparkle
+    say:
+    - 깍둑 썬 생참치를 밥 위에 올린 포케!
+    result: clear
+    after: 간장이랑 참기름 맛. 하와이식 회덮밥 같아!
+  - title: 알로하 인사하기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 꽃목걸이를 받았어! 인사는 무조건 알로하!
+    result: clear
+    after: 알로하는 안녕, 사랑, 고마움이 다 담긴 말이래.
+  answer_say: 정답 공개! 하와이는 영어랑 하와이어, 두 개가 공식 언어야. 주 헌법에 적혀 있어!
+  answer_big: 2개
+  answer_sub: 영어와 하와이어
+  source: 하와이 주 헌법(1978) 공식 언어 조항, 가격은 2025년 대략값
+- id: danang
+  num: 32
+  country: vietnam
+  city: 다낭
+  tease: 다낭 길거리 반미 하나, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 다낭 길거리 반미
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 다낭 도착! 해변이 끝도 없이 길어.
+  quests:
+  - title: 지폐로 계산하기
+    scene: store
+    spot: register
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 물 한 병 계산! 파란 지폐 한 장이면 되겠지?
+    result: fail
+    after: 2만 동 대신 50만 동을 냈어. 둘 다 파래서 헷갈린대!
+  - title: 바구니배 타기
+    scene: street
+    spot: right
+    say:
+    - 동그란 바구니배 탑승! 사공이 노를 젓기 시작해.
+    result: clear
+    after: 배가 팽이처럼 빙글빙글! 어지러운데 재밌어.
+  - title: 반미 사기
+    scene: market
+    spot: stall
+    cost: 1400
+    say:
+    - 바삭한 바게트에 고기, 채소, 고수까지 꽉꽉!
+    result: clear
+    after: 한입 베어 물자 바삭! 아침밥으로 딱이야.
+  answer_say: 정답 공개! 다낭 길거리 반미는 보통 2만5천 동 안팎. 한국 돈으로 약 1,400원이야!
+  answer_big: 약 1,400원
+  answer_sub: 2만5천 동 안팎 (1만 동 ≈ 550원)
+  source: 가격은 2025년 다낭 길거리 기준 대략값, 1만 동 ≈ 550원
+- id: rovaniemi
+  num: 33
+  country: finland
+  city: 로바니에미
+  tease: 핀란드에는 사우나가 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 핀란드 사우나는
+  - 모두 몇 개?
+  tease_big: ?개
+  hook: 로바니에미 도착! 산타가 사는 마을이래.
+  quests:
+  - title: 늦잠 자고 관광 가기
+    scene: home
+    spot: sofa
+    fx:
+    - zzz
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 오후에 나가면 되겠지? 일단 푹 자자!
+    result: fail
+    after: 깼더니 벌써 깜깜해. 겨울엔 해가 몇 시간만 뜬대!
+  - title: 북극권 선 넘기
+    scene: street
+    spot: center
+    fx:
+    - sparkle
+    say:
+    - 산타 마을 바닥에 하얀 선! 여기가 북극권 시작이래.
+    result: clear
+    after: 한 발 넘었다! 산타 할아버지랑 인사도 했어.
+  - title: 사우나 후 눈밭 뒹굴기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 뜨끈한 사우나 끝! 이제 바깥 눈밭으로 뛰어들자!
+    result: clear
+    after: 으아 시원해! 핀란드식 마무리래.
+  answer_say: 정답 공개! 핀란드에는 사우나가 약 300만 개나 있대. 거의 집집마다 있는 셈이야!
+  answer_big: 약 300만 개
+  answer_sub: 인구 약 560만 명
+  source: 핀란드 사우나 협회 추정(약 300만 개), 로바니에미 겨울 일조 시간
+- id: la
+  num: 34
+  country: usa
+  city: 로스앤젤레스
+  tease: 할리우드 명예의 거리, 별은 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 할리우드 명예의 거리
+  - 별은 몇 개?
+  tease_big: ?개
+  hook: LA 도착! 야자수랑 햇살이 가득해.
+  quests:
+  - title: 걸어서 해변 가기
+    scene: street
+    spot: left
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 할리우드에서 산타모니카 해변까지 걸어가 볼까?
+    result: fail
+    after: 세 시간째 걷는 중. 여긴 차 없으면 힘든 도시래!
+  - title: 명예의 거리 걷기
+    scene: street
+    spot: center
+    say:
+    - 바닥에 별 모양 이름판이 쭉! 명예의 거리야.
+    result: clear
+    after: 걸어도 걸어도 별이 계속 나와. 끝이 안 보여!
+  - title: 타코 트럭
+    scene: restaurant
+    spot: counter
+    cost: 14000
+    say:
+    - 길가 타코 트럭! 고기 타코 세 개 주세요.
+    result: clear
+    after: 고수랑 라임을 뿌리니까 상큼해. LA 명물이래!
+  answer_say: 정답 공개! 할리우드 명예의 거리엔 별이 2,800개가 넘어. 해마다 더 늘어나!
+  answer_big: 2,800개 넘게
+  answer_sub: 해마다 새 별이 추가된다
+  source: 할리우드 상공회의소 자료(2,800개 이상), 가격은 2025년 LA 기준 대략값
+- id: stockholm
+  num: 35
+  country: sweden
+  city: 스톡홀름
+  tease: 스톡홀름 시나몬 번 하나, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 스톡홀름 시나몬 번
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 스톡홀름 도착! 섬 열네 개 위에 있는 도시래.
+  quests:
+  - title: 현금으로 계산하기
+    scene: cafe
+    spot: register
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 카페 계산대에서 지폐를 쓱 내밀었어.
+    result: fail
+    after: 현금은 안 받는대! 스웨덴은 거의 카드로만 계산해.
+  - title: 피카 하기
+    scene: bakery
+    spot: counter
+    cost: 5600
+    fx_after:
+    - sparkle
+    say:
+    - 커피에 시나몬 번 하나! 스웨덴식 커피 타임 피카야.
+    result: clear
+    after: 카다멈 향이 솔솔. 회사에서도 매일 피카를 한대!
+  - title: 감라스탄 걷기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 구시가지 감라스탄! 알록달록 건물이 줄지어 있어.
+    result: clear
+    after: 돌길 골목이 동화 같아. 700년도 넘은 동네래!
+  answer_say: 정답 공개! 스톡홀름 시나몬 번은 보통 40크로나 안팎. 한국 돈으로 약 5,600원이야!
+  answer_big: 약 5,600원
+  answer_sub: 40크로나 안팎 (1크로나 ≈ 140원)
+  source: 가격은 2025년 스톡홀름 카페 기준 대략값, 1크로나 ≈ 140원
+- id: reykjavik
+  num: 36
+  country: iceland
+  city: 레이캬비크
+  tease: 아이슬란드 인구는 몇 명일까? 정답은 마지막에!
+  tease_top:
+  - 아이슬란드 인구는
+  - 몇 명일까?
+  tease_big: ?명
+  hook: 레이캬비크 도착! 화산이랑 빙하의 나라야.
+  quests:
+  - title: 샤워 없이 온천 들어가기
+    scene: street
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 하늘색 온천이다! 바로 풍덩 해야지.
+    result: fail
+    after: 직원이 막았어. 들어가기 전에 꼭 샤워부터 해야 한대!
+  - title: 수돗물 마시기
+    scene: kitchen
+    spot: sink
+    say:
+    - 생수 사려다가… 여기선 수돗물을 그냥 마신대.
+    result: clear
+    after: 차갑고 맛있어. 게다가 공짜야!
+  - title: 오로라 보기
+    scene: street
+    spot: right
+    fx:
+    - sparkle
+    say:
+    - 밤하늘에 초록 커튼이 일렁여! 오로라다!
+    result: clear
+    after: 너무 예뻐서 넋 놓고 봤어. 겨울이 명당이래.
+  answer_say: 정답 공개! 아이슬란드 인구는 약 40만 명. 서울 송파구보다 적어!
+  answer_big: 약 40만 명
+  answer_sub: 서울 송파구(약 65만 명)보다 적다
+  source: 아이슬란드 통계청 2025년 인구(약 39만 명)
+- id: brussels
+  num: 37
+  country: belgium
+  city: 브뤼셀
+  tease: 브뤼셀 길거리 와플 하나, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 브뤼셀 길거리 와플
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 브뤼셀 도착! 초콜릿 냄새가 나는 도시야.
+  quests:
+  - title: 오줌싸개 동상 찾기
+    scene: street
+    spot: left
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 유명한 오줌싸개 동상! 크니까 금방 찾겠지?
+    result: fail
+    after: 바로 앞을 지나쳤어. 키가 60cm 남짓이래!
+  - title: 와플 사기
+    scene: bakery
+    spot: counter
+    cost: 6200
+    fx_after:
+    - sparkle
+    say:
+    - 갓 구운 와플에 슈가파우더 솔솔!
+    result: clear
+    after: 겉바속촉! 현지인은 토핑 없이 먹는 걸 좋아한대.
+  - title: 홍합 요리 먹기
+    scene: restaurant
+    spot: seat
+    cost: 18000
+    fx_after:
+    - sparkle
+    say:
+    - 냄비 한가득 홍합찜! 감자튀김도 같이 나와.
+    result: clear
+    after: 빈 껍데기를 집게처럼 써서 빼 먹는대.
+  answer_say: 정답 공개! 브뤼셀 길거리 와플은 보통 4유로 안팎. 한국 돈으로 약 6,200원이야!
+  answer_big: 약 6,200원
+  answer_sub: 4유로 안팎 (1유로 ≈ 1,550원)
+  source: 가격은 2025년 브뤼셀 기준 대략값, 1유로 ≈ 1,550원
+- id: dubrovnik
+  num: 38
+  country: croatia
+  city: 두브로브니크
+  tease: 두브로브니크 성벽 한 바퀴는 몇 km일까? 정답은 마지막에!
+  tease_top:
+  - 두브로브니크 성벽
+  - 한 바퀴는 몇 km?
+  tease_big: ?km
+  hook: 두브로브니크 도착! 바다 위 주황색 성이야.
+  quests:
+  - title: 성벽 거꾸로 걷기
+    scene: street
+    spot: left
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 성벽 길 출발! 오른쪽이 경치 좋아 보이니까 이쪽으로!
+    result: fail
+    after: 사람들이 다 마주 와. 성벽은 한 방향으로만 걷는대!
+  - title: 케이블카 타기
+    scene: street
+    spot: right
+    say:
+    - 케이블카 타고 산 위로! 주황 지붕이 점점 작아져.
+    result: clear
+    after: 바다랑 성벽이 한눈에! 사진 명소래.
+  - title: 먹물 리조또 먹기
+    scene: restaurant
+    spot: seat
+    cost: 20000
+    say:
+    - 오징어 먹물로 만든 까만 리조또!
+    result: clear
+    after: 맛은 고소한데… 이가 까맣게 됐어!
+  answer_say: 정답 공개! 두브로브니크 성벽 한 바퀴는 약 2km. 천천히 걸으면 2시간쯤 걸려!
+  answer_big: 약 2km
+  answer_sub: 한 바퀴 약 1,940m
+  source: 두브로브니크 성벽 약 1,940m, 성벽 일방통행 규정, 가격은 대략값
+- id: copenhagen
+  num: 39
+  country: denmark
+  city: 코펜하겐
+  tease: 코펜하겐엔 사람과 자전거 중 뭐가 더 많을까? 정답은 마지막에!
+  tease_top:
+  - 코펜하겐엔
+  - 사람? 자전거?
+  tease_big: '?'
+  hook: 코펜하겐 도착! 자전거가 물결처럼 흘러.
+  quests:
+  - title: 자전거 타다 멈추기
+    scene: street
+    spot: left
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 자전거 빌려서 출발! 예쁜 가게다, 그냥 멈춰야지.
+    result: fail
+    after: 뒤에서 벨이 울렸어. 멈출 땐 손을 들어 신호해야 한대!
+  - title: 니하운 구경하기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 알록달록 집들이 늘어선 운하 니하운!
+    result: clear
+    after: 동화 작가 안데르센도 여기 살았대!
+  - title: 데니시 페이스트리 먹기
+    scene: bakery
+    spot: rack
+    cost: 5000
+    fx_after:
+    - sparkle
+    say:
+    - 덴마크 빵집 진짜 페이스트리! 버터 향 가득.
+    result: clear
+    after: 덴마크에선 '빈의 빵'이라고 부른대. 신기해!
+  answer_say: 정답 공개! 코펜하겐엔 사람보다 자전거가 더 많대. 출근도 자전거로 해!
+  answer_big: 자전거
+  answer_sub: 사람보다 자전거가 많다
+  source: 코펜하겐시 자전거 통계, 가격은 2025년 대략값
+- id: kyoto
+  num: 40
+  country: japan
+  city: 교토
+  tease: 교토에는 절과 신사가 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 교토의 절과 신사
+  - 모두 몇 개?
+  tease_big: ?개
+  hook: 교토 도착! 천 년 넘게 일본의 수도였대.
+  quests:
+  - title: 기온 골목에서 사진 찍기
+    scene: street
+    spot: left
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 기온의 옛 골목! 예쁘니까 사진 잔뜩 찍어야지.
+    result: fail
+    after: 촬영 금지 골목이었어. 사유지라서 벌금도 있대!
+  - title: 붉은 도리이 길 걷기
+    scene: street
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 후시미이나리! 빨간 기둥 문이 끝없이 이어져.
+    result: clear
+    after: 문이 수천 개래. 산꼭대기까지 이어져!
+  - title: 말차 마시기
+    scene: cafe
+    spot: register
+    cost: 6000
+    fx_after:
+    - sparkle
+    say:
+    - 진한 초록빛 말차 한 잔에 화과자 하나!
+    result: clear
+    after: 쌉싸름한데 단 과자랑 먹으니 딱이야.
+  answer_say: 정답 공개! 교토엔 절이 약 1,600개, 신사가 약 400개. 합치면 약 2,000개야!
+  answer_big: 약 2,000개
+  answer_sub: 절 약 1,600 + 신사 약 400
+  source: 교토시 관광 자료(절 약 1,600, 신사 약 400), 기온 사유지 골목 촬영 금지, 가격은 대략값
+- id: sapporo
+  num: 41
+  country: japan
+  city: 삿포로
+  tease: 삿포로엔 1년에 눈이 몇 m나 내릴까? 정답은 마지막에!
+  tease_top:
+  - 삿포로 1년 눈
+  - 모두 몇 m?
+  tease_big: ?m
+  hook: 삿포로 도착! 온 세상이 하얘.
+  quests:
+  - title: 운동화로 눈길 걷기
+    scene: street
+    spot: left
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 하얀 눈길! 운동화 신고 신나게 달려 보자!
+    result: fail
+    after: 쿵! 꽁꽁 언 길이라 미끄럼 방지 신발이 필요하대.
+  - title: 미소 라멘 먹기
+    scene: restaurant
+    spot: counter
+    cost: 11000
+    fx:
+    - steam
+    say:
+    - 삿포로 하면 미소 라멘! 버터랑 옥수수도 올려 줘.
+    result: clear
+    after: 국물이 고소하고 뜨끈해. 추위가 싹 날아갔어!
+  - title: 눈축제 구경하기
+    scene: street
+    spot: center
+    fx:
+    - sparkle
+    say:
+    - 눈으로 만든 거대한 성! 눈축제 조각이야.
+    result: clear
+    after: 밤엔 조명이 켜져서 더 예뻐! 2월에 열린대.
+  answer_say: 정답 공개! 삿포로엔 1년에 눈이 약 5m나 내려. 큰 도시치고는 엄청 많대!
+  answer_big: 약 5m
+  answer_sub: 연평균 강설량 약 4.8m
+  source: 일본 기상청 삿포로 평년 강설량(약 479cm), 가격은 2025년 대략값
+- id: shanghai
+  num: 42
+  country: china
+  city: 상하이
+  tease: 상하이 타워는 몇 m일까? 정답은 마지막에!
+  tease_top:
+  - 상하이 타워
+  - 높이는 몇 m?
+  tease_big: ?m
+  hook: 상하이 도착! 미래 도시 같아.
+  quests:
+  - title: 밥에 젓가락 꽂기
+    scene: restaurant
+    spot: seat
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 만두 기다리는 중. 젓가락은 밥에 꽂아 둬야지.
+    result: fail
+    after: 다들 깜짝! 제사 향처럼 보여서 실례래.
+  - title: 샤오롱바오 먹기
+    scene: restaurant
+    spot: counter
+    cost: 7000
+    fx:
+    - steam
+    say:
+    - 얇은 피 속에 뜨거운 육즙 가득 샤오롱바오!
+    result: clear
+    after: 숟가락에 올려 살짝 구멍부터! 육즙 폭발!
+  - title: 와이탄 야경 보기
+    scene: street
+    spot: right
+    fx:
+    - sparkle
+    say:
+    - 와이탄 강변! 건너편 빌딩들이 무지개처럼 빛나.
+    result: clear
+    after: 옛 건물이랑 초고층 빌딩이 마주 보고 있어!
+  answer_say: 정답 공개! 상하이 타워는 약 632m야. 중국에서 제일 높은 건물이래!
+  answer_big: 약 632m
+  answer_sub: 중국에서 가장 높은 건물
+  source: 상하이 타워 공식 높이 632m, 가격은 2025년 대략값(1위안 ≈ 190원)
+- id: chiangmai
+  num: 43
+  country: thailand
+  city: 치앙마이
+  tease: 치앙마이 카오소이 한 그릇, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 치앙마이 카오소이
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 치앙마이 도착! 산으로 둘러싸인 옛 도시야.
+  quests:
+  - title: 코끼리 타기
+    scene: field
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 코끼리 보호소 도착! 등에 올라타 볼까?
+    result: fail
+    after: 타면 안 된대! 대신 먹이 주고 같이 목욕해.
+  - title: 도이수텝 사원 가기
+    scene: street
+    spot: center
+    say:
+    - 산 위 황금 사원 도이수텝! 계단이 300개가 넘어.
+    result: clear
+    after: 꼭대기에서 도시가 한눈에 보여. 반짝반짝!
+  - title: 카오소이 먹기
+    scene: market
+    spot: stall
+    cost: 2400
+    fx:
+    - steam
+    say:
+    - 카레 국물에 꼬불꼬불 면, 위엔 바삭한 튀김면까지!
+    result: clear
+    after: 부드럽게 매콤해. 북부 태국 대표 음식이래.
+  answer_say: 정답 공개! 치앙마이 카오소이는 보통 60바트 안팎. 한국 돈으로 약 2,400원이야!
+  answer_big: 약 2,400원
+  answer_sub: 60바트 안팎 (1바트 ≈ 40원)
+  source: 가격은 2025년 치앙마이 식당 기준 대략값, 1바트 ≈ 40원
+- id: phuket
+  num: 44
+  country: thailand
+  city: 푸켓
+  tease: 푸켓 해변 코코넛 하나, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 푸켓 해변 코코넛
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 푸켓 도착! 바다가 에메랄드색이야.
+  quests:
+  - title: 굴러가는 동전 밟기
+    scene: street
+    spot: right
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 동전이 데굴데굴! 발로 꾹 밟아서 멈춰야지.
+    result: fail
+    after: 다들 깜짝! 국왕 얼굴이 있어서 밟으면 큰 실례래.
+  - title: 롱테일 보트 타기
+    scene: street
+    spot: left
+    fx_after:
+    - sparkle
+    say:
+    - 꼬리가 긴 배 롱테일 보트! 엔진 소리가 엄청 커.
+    result: clear
+    after: 바다 위로 우뚝 솟은 바위섬들이 신기해!
+  - title: 코코넛 마시기
+    scene: market
+    spot: stall
+    cost: 3200
+    fx_after:
+    - sparkle
+    say:
+    - 해변에서 코코넛 하나! 칼로 톡 따서 빨대 꽂아 줘.
+    result: clear
+    after: 시원하고 은은하게 달아. 더위가 싹!
+  answer_say: 정답 공개! 푸켓 해변 코코넛은 보통 80바트 안팎. 한국 돈으로 약 3,200원이야!
+  answer_big: 약 3,200원
+  answer_sub: 80바트 안팎 (1바트 ≈ 40원)
+  source: 가격은 2025년 푸켓 해변 기준 대략값, 1바트 ≈ 40원
+- id: hochiminh
+  num: 45
+  country: vietnam
+  city: 호치민
+  tease: 호치민엔 오토바이가 몇 대일까? 정답은 마지막에!
+  tease_top:
+  - 호치민 오토바이
+  - 모두 몇 대?
+  tease_big: ?대
+  hook: 호치민 도착! 오토바이 소리가 음악 같아.
+  quests:
+  - title: 길 건너다 뛰기
+    scene: street
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 오토바이가 쏟아져! 틈 보이면 전력 질주!
+    result: fail
+    after: 빵빵! 일정한 속도로 천천히 걸어야 피해 간대.
+  - title: 연유 커피 마시기
+    scene: cafe
+    spot: register
+    cost: 1800
+    say:
+    - 연유 넣은 아이스 커피, 카페 쓰어다!
+    result: clear
+    after: 진하고 달달해. 낮은 의자에 앉아 마시는 게 국룰!
+  - title: 껌떰 먹기
+    scene: market
+    spot: stall
+    cost: 2500
+    say:
+    - 부서진 쌀로 지은 밥에 숯불 돼지갈비, 껌떰!
+    result: clear
+    after: 달콤짭짤 숯불 향! 호치민 대표 아침밥이래.
+  answer_say: 정답 공개! 호치민엔 오토바이가 700만 대가 넘는대. 거의 한 사람에 한 대야!
+  answer_big: 700만 대 넘게
+  answer_sub: 인구 약 900만 명
+  source: 호치민시 교통 당국 집계(오토바이 700만 대 이상), 가격은 2025년 대략값
+- id: nice
+  num: 46
+  country: france
+  city: 니스
+  tease: 니스 해변엔 모래 대신 뭐가 있을까? 정답은 마지막에!
+  tease_top:
+  - 니스 해변엔
+  - 모래 대신 뭐?
+  tease_big: '?'
+  hook: 니스 도착! 햇살이 쏟아지는 바닷가야.
+  quests:
+  - title: 오후 4시에 저녁 먹기
+    scene: restaurant
+    spot: seat
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 배고파! 오후 4시지만 식당 가서 저녁 먹어야지.
+    result: fail
+    after: 문이 닫혔어. 저녁 장사는 7시쯤 시작한대!
+  - title: 소카 먹기
+    scene: market
+    spot: stall
+    cost: 4000
+    fx_after:
+    - sparkle
+    say:
+    - 병아리콩 전병 소카! 니스 시장의 명물이야.
+    result: clear
+    after: 바삭하고 고소해. 후추를 톡톡 뿌려 먹어!
+  - title: 해변 산책하기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 영국인 산책로! 파란 의자에 앉아 바다 구경.
+    result: clear
+    after: 바다가 진짜 쪽빛이야. 그래서 코트다쥐르래!
+  answer_say: 정답 공개! 니스 해변은 모래 대신 동글동글한 자갈이야. 아쿠아슈즈 챙겨!
+  answer_big: 자갈
+  answer_sub: 모래가 아닌 자갈 해변
+  source: 니스 해변(자갈 해변), 가격은 2025년 니스 기준 대략값
+- id: barcelona
+  num: 47
+  country: spain
+  city: 바르셀로나
+  tease: 사그라다 파밀리아, 몇 년째 짓고 있을까? 정답은 마지막에!
+  tease_top:
+  - 사그라다 파밀리아
+  - 몇 년째 공사?
+  tease_big: ?년
+  hook: 바르셀로나 도착! 건물이 다 곡선이야.
+  quests:
+  - title: 표 없이 성당 가기
+    scene: street
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 사그라다 파밀리아! 매표소에서 바로 사면 되겠지?
+    result: fail
+    after: 오늘 표는 매진이래. 미리 시간 예약을 해야 한대!
+  - title: 타파스 먹기
+    scene: bar
+    spot: counter
+    cost: 9000
+    say:
+    - 매운 소스 감자튀김, 파타타스 브라바스!
+    result: clear
+    after: 작은 접시 여러 개를 나눠 먹는 게 재미래.
+  - title: 구엘 공원 걷기
+    scene: street
+    spot: right
+    say:
+    - 타일 조각 도마뱀이 반짝이는 구엘 공원!
+    result: clear
+    after: 알록달록 벤치에서 도시랑 바다가 다 보여.
+  answer_say: 정답 공개! 사그라다 파밀리아는 1882년에 짓기 시작했어. 140년 넘게 공사 중이야!
+  answer_big: 140년 넘게
+  answer_sub: 1882년 착공
+  source: 사그라다 파밀리아 재단(1882년 착공), 가격은 2025년 바르셀로나 기준 대략값
+- id: munich
+  num: 48
+  country: germany
+  city: 뮌헨
+  tease: 옥토버페스트엔 해마다 몇 명이 올까? 정답은 마지막에!
+  tease_top:
+  - 옥토버페스트 방문객
+  - 해마다 몇 명?
+  tease_big: ?명
+  hook: 뮌헨 도착! 맥주 축제의 도시야.
+  quests:
+  - title: 일요일에 청소기 돌리기
+    scene: home
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 일요일 아침, 숙소 대청소! 청소기 윙윙!
+    result: fail
+    after: 이웃이 문을 두드렸어. 일요일은 조용히 쉬는 날이래!
+  - title: 브레첼 먹기
+    scene: bakery
+    spot: counter
+    cost: 3000
+    fx_after:
+    - sparkle
+    say:
+    - 매듭 모양 빵 브레첼! 굵은 소금이 콕콕.
+    result: clear
+    after: 겉은 쫄깃, 속은 폭신. 흰 소시지랑 먹는대!
+  - title: 시계탑 인형극 보기
+    scene: street
+    spot: center
+    fx:
+    - notes
+    say:
+    - 시청 시계탑에서 인형들이 춤을 춰!
+    result: clear
+    after: 종소리에 맞춰 빙글빙글. 100년이 넘었대!
+  answer_say: 정답 공개! 옥토버페스트엔 해마다 약 600만 명이 와. 세계 최대 맥주 축제래!
+  answer_big: 약 600만 명
+  answer_sub: 세계 최대 맥주 축제
+  source: 뮌헨시 옥토버페스트 공식 집계(연 약 600만 명), 가격은 2025년 대략값
+- id: vancouver
+  num: 49
+  country: canada
+  city: 밴쿠버
+  tease: 밴쿠버 스탠리 공원, 뉴욕 센트럴파크보다 클까? 정답은 마지막에!
+  tease_top:
+  - 스탠리 공원 vs 센트럴파크
+  - 어디가 더 클까?
+  tease_big: '?'
+  hook: 밴쿠버 도착! 바다랑 설산이 한 번에 보여.
+  quests:
+  - title: 무단횡단하기
+    scene: street
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 차가 없네? 빨간불이지만 그냥 건너야지!
+    result: fail
+    after: 경찰이 불렀어. 무단횡단하면 벌금이래!
+  - title: 푸틴 먹기
+    scene: restaurant
+    spot: counter
+    cost: 9000
+    say:
+    - 감자튀김에 치즈 커드랑 그레이비 소스, 푸틴!
+    result: clear
+    after: 치즈가 쭉쭉 늘어나! 캐나다 국민 간식이래.
+  - title: 해안 자전거 타기
+    scene: street
+    spot: right
+    say:
+    - 바다를 따라 공원 한 바퀴 자전거 타기!
+    result: clear
+    after: 한쪽은 바다, 한쪽은 숲! 10km 가까이 돼.
+  answer_say: 정답 공개! 스탠리 공원은 약 405헥타르로, 센트럴파크보다 더 커!
+  answer_big: 더 크다
+  answer_sub: 약 405ha vs 약 341ha
+  source: 밴쿠버시 자료(스탠리 공원 약 405ha), 센트럴파크 약 341ha, 가격은 대략값
+- id: porto
+  num: 50
+  country: portugal
+  city: 포르투
+  tease: 포르투 프란세지냐 한 접시, 한국 돈으로 얼마일까? 정답은 마지막에!
+  tease_top:
+  - 포르투 프란세지냐
+  - 한국 돈으로 얼마?
+  tease_big: ?원
+  hook: 포르투 도착! 파란 타일 건물이 가득해.
+  quests:
+  - title: 공짜인 줄 알고 빵 먹기
+    scene: restaurant
+    spot: seat
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 안 시켰는데 빵이랑 올리브가 나왔어! 서비스인가 봐.
+    result: fail
+    after: 계산서에 있어! 손대면 돈을 내는 거래.
+  - title: 동 루이스 다리 건너기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 강 위 철제 다리 위층을 걸어서 건너자!
+    result: clear
+    after: 강가 알록달록 집들이 한눈에. 바람이 시원해!
+  - title: 프란세지냐 먹기
+    scene: restaurant
+    spot: counter
+    cost: 18000
+    fx_after:
+    - sparkle
+    say:
+    - 고기 샌드위치에 치즈 덮고 소스 듬뿍, 프란세지냐!
+    result: clear
+    after: 엄청 묵직해! 한 접시면 하루 종일 배불러.
+  answer_say: 정답 공개! 포르투 프란세지냐는 보통 12유로 안팎. 한국 돈으로 약 1만8천 원이야!
+  answer_big: 약 1만8천 원
+  answer_sub: 12유로 안팎 (1유로 ≈ 1,550원)
+  source: 가격은 2025년 포르투 식당 기준 대략값, 1유로 ≈ 1,550원
+- id: santorini
+  num: 51
+  country: greece
+  city: 산토리니
+  tease: 산토리니는 왜 초승달 모양이 됐을까? 정답은 마지막에!
+  tease_top:
+  - 산토리니가 초승달 모양인
+  - 이유는?
+  tease_big: '?'
+  hook: 산토리니 도착! 하얀 마을이 절벽에 걸려 있어.
+  quests:
+  - title: 변기에 휴지 버리기
+    scene: home
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 숙소 화장실! 휴지는 당연히 변기에 쏙.
+    result: fail
+    after: 막힐 뻔! 그리스에선 휴지를 옆 휴지통에 버린대.
+  - title: 이아 마을 노을 보기
+    scene: street
+    spot: right
+    fx:
+    - sparkle
+    say:
+    - 하얀 집, 파란 지붕 이아 마을! 해가 진다.
+    result: clear
+    after: 하늘이 분홍색이 됐어. 다들 박수를 쳤어!
+  - title: 토마토 튀김 먹기
+    scene: restaurant
+    spot: seat
+    cost: 6000
+    say:
+    - 산토리니 특산 방울토마토 튀김!
+    result: clear
+    after: 새콤달콤 바삭! 섬 토마토는 작고 진하대.
+  answer_say: 정답 공개! 약 3,600년 전 거대한 화산 폭발로 섬 가운데가 무너져서 초승달 모양이 됐대!
+  answer_big: 화산 폭발
+  answer_sub: 약 3,600년 전 미노스 분화
+  source: 산토리니 미노스 분화(기원전 약 1600년), 그리스 화장실 휴지 관행, 가격은 대략값
+- id: cappadocia
+  num: 52
+  country: turkey
+  city: 카파도키아
+  tease: 카파도키아 아침 하늘, 열기구가 몇 개나 뜰까? 정답은 마지막에!
+  tease_top:
+  - 카파도키아 열기구
+  - 몇 개나 뜰까?
+  tease_big: ?개
+  hook: 카파도키아 도착! 버섯 모양 바위가 가득해.
+  quests:
+  - title: 오후에 열기구 타기
+    scene: street
+    spot: center
+    face_after: shock
+    fx_after:
+    - sweat
+    say:
+    - 열기구 타러 가자! 오후 3시니까 여유롭게 출발.
+    result: fail
+    after: 하나도 없어. 바람 잔잔한 새벽에만 뜬대!
+  - title: 동굴 호텔에서 자기
+    scene: home
+    spot: center
+    fx_after:
+    - sparkle
+    say:
+    - 바위를 파서 만든 동굴 호텔! 방이 동글동글해.
+    result: clear
+    after: 여름엔 시원하고 겨울엔 따뜻하대. 신기해!
+  - title: 항아리 케밥 먹기
+    scene: restaurant
+    spot: seat
+    cost: 15000
+    fx:
+    - steam
+    say:
+    - 항아리째 구운 케밥! 망치로 톡 깨서 먹어.
+    result: clear
+    after: 고기가 푹 익어서 부드러워. 깨는 맛도 최고!
+  answer_say: 정답 공개! 날씨 좋은 아침엔 열기구가 100개 넘게 떠. 하늘이 풍선 바다야!
+  answer_big: 100개 넘게
+  answer_sub: 날씨 좋은 날 새벽
+  source: 카파도키아 열기구 운항(맑은 날 100기 이상), 가격은 2025년 대략값
+- id: venice
+  num: 53
+  country: italy
+  city: 베네치아
+  tease: 베네치아에는 다리가 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 베네치아의 다리
+  - 모두 몇 개?
+  tease_big: ?개
+  hook: 베네치아 도착! 길 대신 물길이야.
+  quests:
+  - title: 비둘기 먹이 주기
+    scene: street
+    spot: center
+    face_after: sad
+    fx_after:
+    - sweat
+    say:
+    - 산마르코 광장 비둘기들! 빵 부스러기 줘야지.
+    result: fail
+    after: 경찰이 막았어. 비둘기 먹이 주면 벌금이래!
+  - title: 곤돌라 타기
+    scene: street
+    spot: right
+    fx:
+    - notes
+    say:
+    - 곤돌라 출발! 사공이 노를 저으며 노래해.
+    result: clear
+    after: 좁은 물길 사이로 미끄러지듯. 진짜 낭만이야!
+  - title: 치케티 먹기
+    scene: bar
+    spot: counter
+    cost: 3000
+    say:
+    - 바에서 작은 빵 안주 치케티! 하나씩 골라 먹어.
+    result: clear
+    after: 대구 크림 올린 게 베네치아식이래!
+  answer_say: 정답 공개! 베네치아엔 다리가 약 400개야. 섬 100개 넘게를 이어 준대!
+  answer_big: 약 400개
+  answer_sub: 섬 118개를 잇는다
+  source: 베네치아시 자료(다리 약 400개, 섬 118개), 비둘기 먹이 금지 조례, 가격은 대략값
+- id: luxor
+  num: 54
+  country: egypt
+  city: 룩소르
+  tease: 카르나크 신전 큰 홀, 기둥은 몇 개일까? 정답은 마지막에!
+  tease_top:
+  - 카르나크 신전
+  - 기둥은 몇 개?
+  tease_big: ?개
+  hook: 룩소르 도착! 거대한 신전이 가득한 도시야.
+  quests:
+  - title: 물 없이 왕가의 계곡 가기
+    scene: street
+    spot: center
+    face_after: dizzy
+    fx_after:
+    - sweat
+    say:
+    - 왕들의 무덤 계곡! 금방 보고 올 거니까 물은 두고 가자.
+    result: fail
+    after: 어질어질. 그늘이 없어서 물을 꼭 챙겨야 한대!
+  - title: 펠루카 타기
+    scene: street
+    spot: right
+    fx_after:
+    - sparkle
+    say:
+    - 나일강 돛단배 펠루카! 바람으로만 가.
+    result: clear
+    after: 노을 지는 강 위에서 둥실둥실. 평화로워!
+  - title: 타메이야 먹기
+    scene: market
+    spot: stall
+    cost: 400
+    fx_after:
+    - sparkle
+    say:
+    - 누에콩으로 만든 이집트식 팔라펠, 타메이야!
+    result: clear
+    after: 겉은 바삭, 속은 초록색! 빵에 싸서 먹어.
+  answer_say: 정답 공개! 카르나크 신전 큰 기둥 홀엔 기둥이 134개나 있어. 기둥 숲 같아!
+  answer_big: 134개
+  answer_sub: 카르나크 신전 다주실
+  source: 카르나크 신전 다주실 기둥 134개, 가격은 2025년 룩소르 기준 대략값

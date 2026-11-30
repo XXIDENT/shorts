@@ -1,6 +1,6 @@
 """밤 점검: 오늘(KST) 올라간 편 수를 기록과 대조하고, 빠졌으면 이유를 출력한다(종료 코드 1).
 
-기대: 한국어 직업체험 2·세계여행 2, 영어 직업체험 1·여행 1 (예약: jobs.yml·travel.yml).
+기대: 한국어 직업체험 1·세계여행 1, 영어 직업체험 1·여행 1 (예약: jobs.yml·travel.yml).
 기록 파일의 at은 UTC 'YYYYMMDD-HHMMSS'.
 """
 from __future__ import annotations
@@ -13,8 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KST = timezone(timedelta(hours=9))
 EXPECTED = {
-    "한국어 직업체험": ("data/jobs_history.json", 2),
-    "한국어 세계여행": ("data/trip_history.json", 2),
+    "한국어 직업체험": ("data/jobs_history.json", 1),
+    "한국어 세계여행": ("data/trip_history.json", 1),
     "영어 직업체험": ("data/en/jobs_history.json", 1),
     "영어 여행": ("data/en/trip_history.json", 1),
 }

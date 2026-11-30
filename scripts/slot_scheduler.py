@@ -17,9 +17,10 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-# (UTC 시, 분, 워크플로, 언어)  = KST 07:52 한국 직업, 08:52 영어 직업, 10:52 영어 여행, 11:52·18:52 한국 여행, 20:52 한국 직업
-SLOTS = [(22, 52, "jobs.yml", "ko"), (23, 52, "jobs.yml", "en"), (1, 52, "travel.yml", "en"),
-         (2, 52, "travel.yml", "ko"), (9, 52, "travel.yml", "ko"), (11, 52, "jobs.yml", "ko")]
+# (UTC 시, 분, 워크플로, 언어)  = KST 08:52 영어 직업, 10:52 영어 여행, 11:52 한국 여행, 20:52 한국 직업
+# 2026-11-30: 한국어는 하루 4편 → 2편(같은 틀을 많이 올리면 편당 첫 노출만 줄어서, 점심·저녁만 남김)
+SLOTS = [(23, 52, "jobs.yml", "en"), (1, 52, "travel.yml", "en"),
+         (2, 52, "travel.yml", "ko"), (11, 52, "jobs.yml", "ko")]
 HISTORY = {("jobs.yml", "ko"): "data/jobs_history.json", ("jobs.yml", "en"): "data/en/jobs_history.json",
            ("travel.yml", "ko"): "data/trip_history.json", ("travel.yml", "en"): "data/en/trip_history.json"}
 CATCH_UP = timedelta(hours=3)

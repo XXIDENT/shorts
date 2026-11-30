@@ -66,11 +66,12 @@ OUTROS = [
     "다음 체험할 직업, 댓글로 정해 줘! 구독, 좋아요 부탁해!",
     "너라면 AI한테 맡길래? 댓글로 알려 줘. 구독이랑 좋아요도!",
 ]
+# 제목: 편마다 그 편의 내용(실패 퀘스트·자동화 확률)으로 만든 질문. 고정 문구 반복은 넘김이 많았고,
+# 조회수 1~3위가 모두 구체적인 질문형이었다(2026-11-30 진단: "편의점 캐셔, AI가 대신할 확률 몇 %?").
 TITLES = [
-    "AI가 {job} 하루 해봤더니 #Shorts",
-    "AI 신입이 {job} 체험해 봄 #Shorts",
-    "AI한테 {job}를 시켜봤다 #Shorts",
-    "{job}, AI가 하면 몇 점? #Shorts",
+    "{job}, AI가 대신할 확률 몇 %? #Shorts",
+    "AI {job}의 '{fail}' 도전, 결과는? #Shorts",
+    "AI가 끝내 못 한 {job} 일, 뭘까? #Shorts",
 ]
 # 짧은 편 끝인사: 댓글을 부르는 질문 + 구독(좋아요·댓글이 1천 회당 1~2개라 반응 신호가 약했음)
 SHORT_OUTROS = ["너라면 이 일, AI한테 맡길래? 댓글 주고 구독!", "AI가 더 잘할까, 사람이 더 잘할까? 댓글로! 구독도 꾹!",
@@ -90,10 +91,9 @@ if L.EN:
         "Would you let AI do this job? Comment below, and subscribe for more!",
     ]
     TITLES = [
-        "I let an AI work as a {job} for a day #Shorts",
-        "AI rookie tries being a {job} #Shorts",
-        "Can a robot be a {job}? #Shorts",
-        "{job}: how would AI score? #Shorts",
+        "{job}: what are the odds AI takes this job? #Shorts",
+        "AI {job} tries \"{fail}\". Did it work? #Shorts",
+        "The one {job} task AI couldn't do? #Shorts",
     ]
 
 
@@ -169,10 +169,19 @@ def build_segments(ep: dict, seed: int) -> list[Seg]:
     return segs
 
 
+def fail_quest(ep: dict) -> str:
+    qs = ep["quests"]
+    return next((q for q in qs if q.get("result") == "fail"), qs[-1])["title"]
+
+
+def auto_title(ep: dict) -> str:
+    return TITLES[ep["num"] % len(TITLES)].format(job=ep["job"], fail=fail_quest(ep))
+
+
 def metadata(ep: dict, seed: int) -> dict:
     rnd = random.Random(seed)
     job = ep["job"]
-    title = (ep.get("title_en") if L.EN else ep.get("title")) or TITLES[ep["num"] % len(TITLES)].format(job=job)
+    title = (ep.get("title_en") if L.EN else ep.get("title")) or auto_title(ep)
     if L.EN:
         return metadata_en(ep, title)
     lines = [f"퀘스트 {i + 1}. {q['title']} - {'성공' if q['result'] == 'clear' else '실패'}"
@@ -824,7 +833,7 @@ def main(argv: list[str] | None = None) -> int:
     ep = next(e for e in episodes if e["id"] == args.job) if args.job else pick(episodes, history)
     if ep is None:
         print("[jobs] 남은 에피소드가 없어요. config/jobs.yaml에 새 직업을 추가하세요.")
-        return 0
+        return 1   # 실패로 끝내야 실패 이슈(알림)가 생긴다(11/28 대본 소진 때 success라 아무도 몰랐음)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     seed = (ep["num"] * 7919 + len(history)) & 0xFFFF
     if CUT:

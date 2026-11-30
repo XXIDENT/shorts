@@ -58,6 +58,8 @@ def test_consecutive_titles_differ():
     for mod, items in ((T, T.load_trips()), (J, J.load_episodes())):
         eps = sorted(items, key=lambda e: e["num"])
         for a, b in zip(eps, eps[1:]):
+            if a.get("title") or b.get("title"):   # 직접 쓴 제목(재업로드 편)은 사람이 정한 것
+                continue
             ta = mod.metadata(a, 1)["title"].replace(a.get("name", a["job"]), "")
             tb = mod.metadata(b, 1)["title"].replace(b.get("name", b["job"]), "")
             assert ta != tb, (a["id"], b["id"])

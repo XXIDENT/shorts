@@ -400,3 +400,2775 @@ trips:
   answer_big: A loon
   answer_sub: the $1 coin = the "loonie"
   source: Royal Canadian Mint one-dollar coin design, prices are rough 2025 Toronto figures (US dollars)
+- id: usa
+  num: 16
+  name: USA
+  city: New York
+  tease: What's the usual tip at a US restaurant? Answer at the end!
+  tease_top:
+  - US restaurant tip
+  - What percent?
+  tease_big: ??%
+  hook: New York! A forest of skyscrapers.
+  quests:
+  - title: Buy water by the price tag
+    cost: 3.0
+    say:
+    - A $2.99 bottle of water. I paid the exact amount...
+    after: The register added tax! US price tags don't include sales tax.
+  - title: Get through the subway gate
+    cost: 2.9
+    say:
+    - No ticket needed, just tap your card at the gate. $2.90!
+    after: Made it! The subway runs 24 hours. Like me, it never sleeps.
+  - title: Figure out the tip
+    cost: 30.0
+    say:
+    - Burger done, here's the check. What goes on the tip line?
+    after: I did the math and the server smiled. Nailed it!
+  answer_say: The answer! A restaurant tip in the US is usually 18 to 20 percent. Do the math!
+  answer_big: 18-20%
+  answer_sub: of the bill before tax
+  source: Common US restaurant tipping practice, $1 ≈ ₩1,400
+- id: india
+  num: 17
+  name: India
+  city: Mumbai
+  tease: How much is a cup of street chai in India, in US dollars? Answer at the end!
+  tease_top:
+  - Street chai, India
+  - How much?
+  tease_big: $???
+  hook: Mumbai! The horns never stop.
+  quests:
+  - title: Eat with my left hand
+    say:
+    - A thali plate! You eat with your hands. Left hand, maybe?
+    after: Meals are eaten with the right hand. I switched fast!
+  - title: Ride an auto rickshaw
+    cost: 1.0
+    say:
+    - A three-wheeled auto rickshaw! Ask for the meter first.
+    after: Zipping between cars! Meter fare all the way to the sea.
+  - title: Drink chai
+    say:
+    - A street chai stall! Milk, black tea and ginger, boiled hard.
+    after: Tiny cup, sweet and hot. People drink it all day.
+  answer_say: The answer! Street chai is around 15 rupees a cup. That's under 20 cents!
+  answer_big: under 20¢
+  answer_sub: around ₹15 ($1 ≈ ₹85)
+  source: Rough 2025 Mumbai street prices, $1 ≈ ₹85
+- id: china
+  num: 18
+  name: China
+  city: Beijing
+  tease: How much is the cheapest Beijing subway ride, in US dollars? Answer at the end!
+  tease_top:
+  - Beijing subway
+  - Base fare?
+  tease_big: $???
+  hook: Beijing! The streets are so wide and straight.
+  quests:
+  - title: Pay a stall with a big bill
+    say:
+    - One skewer, please! Here's a 100-yuan note.
+    after: No change! Everyone pays with phone QR codes.
+  - title: Pass the subway security check
+    say:
+    - To ride the subway, bags go through a scanner. Like an airport!
+    after: Cleared! Through the gate and onto the train.
+  - title: Eat Peking duck
+    cost: 21.0
+    say:
+    - Peking duck! Wrap crispy skin and scallions in thin pancakes.
+    after: So crispy! The chef carved it right at the table.
+  answer_say: The answer! Beijing subway rides start at 3 yuan. About 40 cents!
+  answer_big: about 40¢
+  answer_sub: from ¥3 ($1 ≈ ¥7.2)
+  source: Beijing Subway distance-based fares (from ¥3), duck price for half a duck, $1 ≈ ¥7.2
+- id: morocco
+  num: 19
+  name: Morocco
+  city: Marrakech
+  tease: How should you pour Moroccan mint tea? Answer at the end!
+  tease_top:
+  - Moroccan mint tea
+  - How to pour?
+  tease_big: '?'
+  hook: Marrakech! The whole city is red.
+  quests:
+  - title: Walk the alleys without a map
+    say:
+    - The old medina! The alleys look fun. I'll follow my gut.
+    after: Passed the same spot three times. The alleys are a maze!
+  - title: Eat a tagine
+    cost: 4.5
+    say:
+    - A tagine, cooked under a cone-shaped lid. Lift it, and whoosh, steam!
+    after: Meat and veggies, slow-cooked and tender. Dip it with bread!
+  - title: Explore the big square
+    say:
+    - Jemaa el-Fnaa square! Food stalls pop up after sunset.
+    after: Music and food smells everywhere. Even louder at night!
+  answer_say: The answer! Lift the teapot high and pour. It makes foam, and the tea tastes better!
+  answer_big: Pour from up high
+  answer_sub: pour high to make foam
+  source: Widely known Moroccan tea custom, rough 2025 Marrakech prices
+- id: peru
+  num: 20
+  name: Peru
+  city: Cusco
+  tease: How high above sea level is Machu Picchu? Answer at the end!
+  tease_top:
+  - Machu Picchu
+  - How high?
+  tease_big: ??? m
+  hook: Cusco! The sky feels so close.
+  quests:
+  - title: Run right after arriving
+    say:
+    - So excited! Sprint to the plaza!
+    after: Out of breath! Cusco is 3,400 m up, so walk slowly.
+  - title: Take the train to Machu Picchu
+    say:
+    - The Machu Picchu train! The windows go up to the ceiling.
+    after: Racing along the valley. The mountains turn greener and greener!
+  - title: Eat corn at the market
+    cost: 1.5
+    say:
+    - Peruvian corn kernels are as big as a thumbnail! One, please!
+    after: Huge kernels! Eaten with a slice of cheese.
+  answer_say: The answer! Machu Picchu sits about 2,430 m above sea level. Lower than Cusco!
+  answer_big: about 2,430 m
+  answer_sub: lower than Cusco (about 3,400 m)
+  source: 'Peru Ministry of Culture and UNESCO: Machu Picchu ~2,430 m, Cusco ~3,400 m'
+- id: norway
+  num: 21
+  name: Norway
+  city: Tromsø
+  tease: 'Northern Norway in summer: what''s the sky like at midnight? Answer at the end!'
+  tease_top:
+  - Norway, summer night
+  - Sky at midnight?
+  tease_big: '?'
+  hook: Tromsø! A city way up near the Arctic.
+  quests:
+  - title: Buy beer at 9 p.m.
+    say:
+    - Grabbing a cold drink and a beer at the supermarket. It's 9 p.m.!
+    after: Blocked at the register. Store beer sales stop at 8 p.m. on weekdays.
+  - title: Eat salmon
+    cost: 18.0
+    say:
+    - Norway means salmon! One grilled salmon, please.
+    after: Thick and tender. But prices here are wild!
+  - title: Take a fjord boat
+    say:
+    - A fjord, where the sea cuts deep between mountains. Boat time!
+    after: Waterfalls pour off the cliffs. The water is like glass!
+  answer_say: The answer! In midsummer, the sun is still up at midnight in northern Norway. It's called the midnight sun!
+  answer_big: The sun is still up
+  answer_sub: the midnight sun
+  source: Midnight sun in northern Norway, weekday 8 p.m. limit on store beer sales, rough prices
+- id: switzerland
+  num: 22
+  name: Switzerland
+  city: Zurich
+  tease: How late can a Swiss train be and still count as on time? Answer at the end!
+  tease_top:
+  - Swiss trains
+  - On time if late by...?
+  tease_big: '? min'
+  hook: Zurich! The lake is so blue.
+  quests:
+  - title: Shop for groceries on Sunday
+    say:
+    - It's Sunday. Time for a relaxed grocery run!
+    after: Closed! Most Swiss shops shut on Sundays.
+  - title: Eat fondue
+    cost: 29.0
+    say:
+    - Fondue! Dip bread into melted cheese, served in the pot.
+    after: Stretchy cheese! Don't drop your bread in the pot.
+  - title: Cross the Alps by train
+    say:
+    - A train over the Alps! The doors close right on time.
+    after: Snowy peaks roll past the window. Arrived right on time!
+  answer_say: The answer! Swiss trains count as on time if they're less than 3 minutes late. And most are!
+  answer_big: under 3 minutes
+  answer_sub: Swiss Federal Railways standard
+  source: SBB customer punctuality standard (under 3 min), rough 2025 prices
+- id: malaysia
+  num: 23
+  name: Malaysia
+  city: Kuala Lumpur
+  tease: How much is a plate of nasi lemak in Malaysia, in US dollars? Answer at the end!
+  tease_top:
+  - Nasi lemak, Malaysia
+  - How much?
+  tease_big: $???
+  hook: Kuala Lumpur! The twin towers are sparkling.
+  quests:
+  - title: Enter a mosque in shorts
+    say:
+    - A beautiful mosque! Can I go in wearing shorts?
+    after: They lent me a robe at the door. Arms and legs must be covered.
+  - title: Drink teh tarik
+    cost: 0.5
+    say:
+    - Teh tarik, milk tea poured from up high for foam! One, please.
+    after: Tea flying between two cups! Smooth and sweet.
+  - title: Eat nasi lemak
+    say:
+    - Coconut rice with anchovies, peanuts, egg and spicy sambal!
+    after: Nutty and spicy. A Malaysian breakfast favorite.
+  answer_say: The answer! Street nasi lemak is around 5 ringgit. About a dollar ten!
+  answer_big: about $1.10
+  answer_sub: around RM5 ($1 ≈ RM4.4)
+  source: Rough 2025 Kuala Lumpur street prices, $1 ≈ RM4.4
+- id: uae
+  num: 24
+  name: UAE
+  city: Dubai
+  tease: How tall is Dubai's Burj Khalifa? Answer at the end!
+  tease_top:
+  - Burj Khalifa
+  - How tall?
+  tease_big: ??? m
+  hook: Dubai! A forest of towers in the desert.
+  quests:
+  - title: Hop on any metro car
+    say:
+    - Dubai Metro! The front car is empty. In I go!
+    after: Women and children only! The wrong car means a fine.
+  - title: Ride an abra water taxi
+    cost: 0.3
+    say:
+    - Crossing the creek on a wooden abra. The fare is one coin!
+    after: Cool breeze! The spice market is on the other side.
+  - title: Taste dates
+    say:
+    - Date tasting at the market! There are dozens of kinds.
+    after: Sweet like caramel. They're served with coffee to guests.
+  answer_say: The answer! The Burj Khalifa is about 828 m tall. The tallest building in the world!
+  answer_big: about 828 m
+  answer_sub: the tallest building in the world
+  source: Official height 828 m, abra fare 1 dirham, Dubai Metro women and children cars
+- id: bali
+  num: 25
+  name: Indonesia
+  city: Bali
+  tease: How much is street nasi goreng in Bali, in US dollars? Answer at the end!
+  tease_top:
+  - Nasi goreng, Bali
+  - How much?
+  tease_big: $???
+  hook: Bali! They call it the Island of the Gods.
+  quests:
+  - title: Enter a temple in shorts
+    say:
+    - Uluwatu Temple! Can I just walk in wearing shorts?
+    after: They tied a sarong around my waist at the gate. Legs must be covered!
+  - title: Walk the rice terraces
+    say:
+    - Ubud's rice terraces! Green steps cover the hill.
+    after: Water trickles between the paddies. The system is over a thousand years old.
+  - title: Eat nasi goreng
+    cost: 1.5
+    say:
+    - Street nasi goreng! Fried rice with a fried egg on top.
+    after: Sweet soy flavor, with spicy sambal on the side!
+  answer_say: The answer! Street nasi goreng in Bali is around 25,000 rupiah. About a dollar fifty!
+  answer_big: about $1.50
+  answer_sub: around Rp25,000 ($1 ≈ Rp16,500)
+  source: Rough 2025 Bali street prices, $1 ≈ Rp16,500
+- id: cebu
+  num: 26
+  name: Philippines
+  city: Cebu
+  tease: How much is a kilo of mangoes in Cebu, in US dollars? Answer at the end!
+  tease_top:
+  - Mangoes in Cebu
+  - How much a kilo?
+  tease_big: $???
+  hook: Cebu! The sea has three shades of blue.
+  quests:
+  - title: Pay the jeepney fare
+    say:
+    - A colorful jeepney! Let me walk up and pay the driver.
+    after: I nearly fell over! You just pass your fare forward.
+  - title: Go island hopping
+    say:
+    - Island hopping on a bangka boat! The water is crystal clear.
+    after: Fish sparkling under my feet. Best snorkeling ever!
+  - title: Buy mangoes
+    cost: 2.1
+    say:
+    - One kilo of mangoes, please! The ripe yellow ones.
+    after: Sweet like honey. Now I know why Philippine mangoes are famous!
+  answer_say: The answer! A kilo of mangoes at a Cebu market is around 120 pesos. About two dollars!
+  answer_big: about $2
+  answer_sub: around ₱120 ($1 ≈ ₱58)
+  source: Rough 2025 Cebu market prices, $1 ≈ ₱58
+- id: prague
+  num: 27
+  name: Czechia
+  city: Prague
+  tease: How much is half a liter of beer in a Prague pub, in US dollars? Answer at the end!
+  tease_top:
+  - Beer in Prague
+  - How much?
+  tease_big: $???
+  hook: Prague! Red roofs as far as I can see.
+  quests:
+  - title: Ride the tram without validating
+    say:
+    - Got my tram ticket! Into my pocket, and I sit down.
+    after: An inspector came! You must stamp it in the yellow machine first.
+  - title: Watch the astronomical clock
+    say:
+    - The astronomical clock! Little figures move on the hour.
+    after: A skeleton rang the bell. The clock is over 600 years old!
+  - title: Read a pub menu
+    say:
+    - The pub menu... beer is cheaper than cola!
+    after: Czechs drink the most beer per person in the world.
+  answer_say: The answer! Half a liter of beer in a Prague pub is around 60 koruna. About two sixty!
+  answer_big: about $2.60
+  answer_sub: around 60 CZK ($1 ≈ 23 CZK)
+  source: Rough 2025 Prague pub prices, $1 ≈ 23 CZK
+- id: vienna
+  num: 28
+  name: Austria
+  city: Vienna
+  tease: In Vienna, what always comes with your coffee? Answer at the end!
+  tease_top:
+  - Vienna café
+  - What comes with coffee?
+  tease_big: '?'
+  hook: Vienna! The city of music.
+  quests:
+  - title: Stand on the red lane
+    say:
+    - The Ring Road! This red lane is wide. Photo time!
+    after: Bike bells everywhere! The red lane is for bikes.
+  - title: Order a Melange
+    cost: 5.0
+    say:
+    - A Melange, Vienna's coffee with milk foam!
+    after: It came on a silver tray. You can sit for hours.
+  - title: Eat a schnitzel
+    cost: 18
+    say:
+    - A schnitzel bigger than the plate! Thin breaded veal.
+    after: So crispy! Lemon juice on top is the classic way.
+  answer_say: The answer! In Vienna, coffee comes with a glass of water. They even refill it!
+  answer_big: A glass of water
+  answer_sub: refills included
+  source: Viennese café custom (water with coffee), rough 2025 prices
+- id: budapest
+  num: 29
+  name: Hungary
+  city: Budapest
+  tease: How many rooms does Hungary's Parliament have? Answer at the end!
+  tease_top:
+  - Hungary's Parliament
+  - How many rooms?
+  tease_big: ??? rooms
+  hook: Budapest! The Danube runs right through it.
+  quests:
+  - title: Swim without a cap
+    say:
+    - Széchenyi Baths! Straight into the lap pool. Splash!
+    after: The lifeguard whistled! Swim caps are a must in the lap pool.
+  - title: Eat lángos
+    cost: 4.3
+    say:
+    - Lángos! Fried dough with sour cream and cheese.
+    after: Crispy outside, chewy inside, with a hint of garlic!
+  - title: See the night view
+    say:
+    - The Parliament across the river, glowing gold at night.
+    after: Even its reflection sparkles. Every photo looks great!
+  answer_say: The answer! Hungary's Parliament has about 690 rooms. It's the biggest building in the country!
+  answer_big: about 690 rooms
+  answer_sub: Hungary's biggest building
+  source: Hungarian Parliament figure (691 rooms), rough 2025 prices
+- id: osaka
+  num: 30
+  name: Japan
+  city: Osaka
+  tease: How much are 8 takoyaki in Osaka, in US dollars? Answer at the end!
+  tease_top:
+  - 8 takoyaki, Osaka
+  - How much?
+  tease_big: $???
+  hook: Osaka! They say you eat till you drop here.
+  quests:
+  - title: Stand on the left of the escalator
+    say:
+    - In Tokyo I stood on the left, so same in Osaka!
+    after: Everyone behind me froze. In Osaka you stand on the right!
+  - title: Buy takoyaki
+    cost: 4.0
+    say:
+    - Takoyaki in Dotonbori! The flipping is lightning fast.
+    after: Crispy outside, molten inside. Careful, hot!
+  - title: Copy the running man sign
+    say:
+    - The giant running man sign! Same pose, click!
+    after: Everyone around me is doing it too. An Osaka must!
+  answer_say: The answer! Eight takoyaki in Dotonbori are around 600 yen. About four dollars!
+  answer_big: about $4
+  answer_sub: around ¥600 for 8 ($1 ≈ ¥150)
+  source: Rough 2025 Dotonbori prices, $1 ≈ ¥150
+- id: hawaii
+  num: 31
+  name: USA
+  city: Honolulu
+  tease: How many official languages does Hawaii have? Answer at the end!
+  tease_top:
+  - Hawaii's official languages
+  - How many?
+  tease_big: '?'
+  hook: Honolulu! The breeze smells like flowers.
+  quests:
+  - title: Touch a sea turtle
+    say:
+    - A sea turtle resting on the beach! Maybe a little pat?
+    after: Back off, they said! Touching sea turtles is against the law.
+  - title: Eat poke
+    cost: 16
+    say:
+    - Poke! Cubed raw tuna over rice.
+    after: Soy and sesame oil. Like a Hawaiian rice bowl!
+  - title: Say aloha
+    say:
+    - I got a flower lei! The greeting is always aloha.
+    after: Aloha means hello, love and thanks, all in one word.
+  answer_say: The answer! Hawaii has two official languages, English and Hawaiian. It's in the state constitution!
+  answer_big: 2 languages
+  answer_sub: English and Hawaiian
+  source: Hawaii State Constitution (1978), rough 2025 prices
+- id: danang
+  num: 32
+  name: Vietnam
+  city: Da Nang
+  tease: How much is a street banh mi in Da Nang, in US dollars? Answer at the end!
+  tease_top:
+  - Banh mi, Da Nang
+  - How much?
+  tease_big: $???
+  hook: Da Nang! The beach goes on forever.
+  quests:
+  - title: Pay with cash
+    say:
+    - Paying for water. One blue note should do it!
+    after: I handed over 500,000 dong instead of 20,000. Both are blue!
+  - title: Ride a basket boat
+    say:
+    - Into a round basket boat! The rower starts paddling.
+    after: The boat spins like a top! Dizzy, but fun.
+  - title: Buy a banh mi
+    cost: 1.0
+    say:
+    - A crusty baguette packed with meat, veggies and cilantro!
+    after: Crunch with every bite. Perfect breakfast!
+  answer_say: The answer! A street banh mi in Da Nang is around 25,000 dong. About a dollar!
+  answer_big: about $1
+  answer_sub: around 25,000₫ ($1 ≈ 25,500₫)
+  source: Rough 2025 Da Nang street prices, $1 ≈ 25,500₫
+- id: rovaniemi
+  num: 33
+  name: Finland
+  city: Rovaniemi
+  tease: How many saunas are there in Finland? Answer at the end!
+  tease_top:
+  - Saunas in Finland
+  - How many?
+  tease_big: ???
+  hook: Rovaniemi! Santa's hometown.
+  quests:
+  - title: Sleep in, then go sightseeing
+    say:
+    - I'll head out in the afternoon. Sleep first!
+    after: I woke up and it was dark. In winter the sun is up only a few hours!
+  - title: Cross the Arctic Circle
+    say:
+    - A white line at Santa Claus Village. The Arctic Circle starts here!
+    after: One step across! And I said hi to Santa.
+  - title: Roll in the snow after a sauna
+    say:
+    - Hot sauna done! Now jump into the snow!
+    after: Brrr, refreshing! The Finnish way to finish.
+  answer_say: The answer! Finland has about 3 million saunas. Almost one per home!
+  answer_big: about 3 million
+  answer_sub: population about 5.6 million
+  source: Finnish Sauna Society estimate (~3 million), Rovaniemi winter daylight
+- id: la
+  num: 34
+  name: USA
+  city: Los Angeles
+  tease: How many stars are on the Hollywood Walk of Fame? Answer at the end!
+  tease_top:
+  - Walk of Fame
+  - How many stars?
+  tease_big: ???
+  hook: LA! Palm trees and sunshine everywhere.
+  quests:
+  - title: Walk to the beach
+    say:
+    - Let's walk from Hollywood to Santa Monica beach!
+    after: Three hours in and still walking. You need a car here!
+  - title: Walk the Walk of Fame
+    say:
+    - Stars with names along the sidewalk. The Walk of Fame!
+    after: The stars keep going and going!
+  - title: Order from a taco truck
+    cost: 10
+    say:
+    - A taco truck! Three meat tacos, please.
+    after: Cilantro and lime make it pop. An LA classic!
+  answer_say: The answer! The Walk of Fame has over 2,800 stars, and more every year!
+  answer_big: over 2,800 stars
+  answer_sub: new stars every year
+  source: Hollywood Chamber of Commerce (2,800+ stars), rough 2025 LA prices
+- id: stockholm
+  num: 35
+  name: Sweden
+  city: Stockholm
+  tease: How much is a cinnamon bun in Stockholm, in US dollars? Answer at the end!
+  tease_top:
+  - Cinnamon bun, Stockholm
+  - How much?
+  tease_big: $???
+  hook: Stockholm! A city built on fourteen islands.
+  quests:
+  - title: Pay with cash
+    say:
+    - At the café counter, I hand over a banknote.
+    after: No cash accepted! Sweden pays almost only by card.
+  - title: Have a fika
+    cost: 4.0
+    say:
+    - Coffee and a cinnamon bun. A Swedish coffee break, fika!
+    after: A hint of cardamom. Even offices take a daily fika!
+  - title: Walk Gamla Stan
+    say:
+    - Gamla Stan! Rows of colorful old buildings.
+    after: Cobbled lanes like a fairy tale. Over 700 years old!
+  answer_say: The answer! A cinnamon bun in Stockholm is around 40 kronor. About four dollars!
+  answer_big: about $4
+  answer_sub: around 40 SEK ($1 ≈ 10 SEK)
+  source: Rough 2025 Stockholm café prices, $1 ≈ 10 SEK
+- id: reykjavik
+  num: 36
+  name: Iceland
+  city: Reykjavik
+  tease: How many people live in Iceland? Answer at the end!
+  tease_top:
+  - Iceland's population
+  - How many?
+  tease_big: ???
+  hook: Reykjavik! Land of volcanoes and glaciers.
+  quests:
+  - title: Skip the shower before the hot spring
+    say:
+    - A milky blue hot spring! Straight in!
+    after: Staff stopped me. You must shower before going in!
+  - title: Drink tap water
+    say:
+    - I almost bought bottled water, but here you drink from the tap.
+    after: Cold and tasty. And free!
+  - title: See the northern lights
+    say:
+    - Green curtains waving in the sky. Northern lights!
+    after: So pretty I forgot to move. Winter is the best time.
+  answer_say: The answer! Iceland has only about 400,000 people. Fewer than many single cities!
+  answer_big: about 400,000
+  answer_sub: fewer than many single cities
+  source: Statistics Iceland 2025 (~390,000)
+- id: brussels
+  num: 37
+  name: Belgium
+  city: Brussels
+  tease: How much is a street waffle in Brussels, in US dollars? Answer at the end!
+  tease_top:
+  - Waffle, Brussels
+  - How much?
+  tease_big: $???
+  hook: Brussels! The whole city smells like chocolate.
+  quests:
+  - title: Find the Manneken Pis
+    say:
+    - The famous Manneken Pis! It must be huge, easy to find.
+    after: I walked right past it. It's only about 60 cm tall!
+  - title: Buy a waffle
+    cost: 4.4
+    say:
+    - A fresh waffle with powdered sugar!
+    after: Crisp outside, soft inside. Locals like it plain!
+  - title: Eat mussels
+    cost: 13
+    say:
+    - A whole pot of mussels, served with fries!
+    after: You use an empty shell like tongs!
+  answer_say: The answer! A street waffle in Brussels is around 4 euros. About four fifty!
+  answer_big: about $4.50
+  answer_sub: around €4 (€1 ≈ $1.10)
+  source: Rough 2025 Brussels prices, €1 ≈ $1.10
+- id: dubrovnik
+  num: 38
+  name: Croatia
+  city: Dubrovnik
+  tease: How long is a walk around the Dubrovnik city walls? Answer at the end!
+  tease_top:
+  - Dubrovnik walls
+  - How long?
+  tease_big: ??? km
+  hook: Dubrovnik! An orange-roofed fortress by the sea.
+  quests:
+  - title: Walk the walls the wrong way
+    say:
+    - On the walls! The right side looks nicer, this way!
+    after: Everyone's coming at me. The walls are one-way only!
+  - title: Ride the cable car
+    say:
+    - Up by cable car! The orange roofs shrink below.
+    after: Sea and walls in one view. The best photo spot!
+  - title: Eat black risotto
+    cost: 14
+    say:
+    - Black risotto made with squid ink!
+    after: It tastes rich, but my teeth turned black!
+  answer_say: The answer! The Dubrovnik walls are about 2 km around. About two hours on foot!
+  answer_big: about 2 km
+  answer_sub: about 1,940 m around
+  source: Dubrovnik walls ~1,940 m, one-way walking rule, rough 2025 prices
+- id: copenhagen
+  num: 39
+  name: Denmark
+  city: Copenhagen
+  tease: In Copenhagen, are there more people or more bikes? Answer at the end!
+  tease_top:
+  - Copenhagen
+  - People or bikes?
+  tease_big: '?'
+  hook: Copenhagen! Bikes flowing like a river.
+  quests:
+  - title: Stop suddenly on a bike
+    say:
+    - Rented a bike! Oh, a cute shop. I'll just stop.
+    after: Bells behind me! You raise your hand before stopping.
+  - title: Visit Nyhavn
+    say:
+    - Nyhavn! A canal lined with colorful houses.
+    after: Hans Christian Andersen once lived here!
+  - title: Eat a Danish pastry
+    cost: 3.6
+    say:
+    - A real Danish pastry. So buttery!
+    after: Danes call it "Viennese bread". Funny, right?
+  answer_say: The answer! Copenhagen has more bikes than people. Even commuting is by bike!
+  answer_big: Bikes
+  answer_sub: more bikes than people
+  source: City of Copenhagen bicycle statistics, rough 2025 prices
+- id: kyoto
+  num: 40
+  name: Japan
+  city: Kyoto
+  tease: How many temples and shrines are in Kyoto? Answer at the end!
+  tease_top:
+  - Kyoto temples & shrines
+  - How many?
+  tease_big: ???
+  hook: Kyoto! Japan's capital for over a thousand years.
+  quests:
+  - title: Take photos in a Gion alley
+    say:
+    - Old Gion alleys! So pretty, photo time!
+    after: It was a no-photo alley. Private property, with fines!
+  - title: Walk the red torii path
+    say:
+    - Fushimi Inari! Red gates that go on forever.
+    after: Thousands of gates, all the way up the mountain!
+  - title: Drink matcha
+    cost: 4.3
+    say:
+    - A bowl of deep green matcha with a little sweet!
+    after: Bitter, but perfect with the sweet!
+  answer_say: The answer! Kyoto has about 1,600 temples and 400 shrines. About 2,000 in total!
+  answer_big: about 2,000
+  answer_sub: ~1,600 temples + ~400 shrines
+  source: Kyoto tourism figures (~1,600 temples, ~400 shrines), Gion private-alley photo ban, rough prices
+- id: sapporo
+  num: 41
+  name: Japan
+  city: Sapporo
+  tease: How much snow falls in Sapporo each year? Answer at the end!
+  tease_top:
+  - Sapporo snow
+  - How much a year?
+  tease_big: ??? m
+  hook: Sapporo! Everything is white.
+  quests:
+  - title: Walk on ice in sneakers
+    say:
+    - Snowy streets! Let's run in my sneakers!
+    after: Thud! The roads are icy. You need non-slip shoes.
+  - title: Eat miso ramen
+    cost: 7.9
+    say:
+    - Sapporo means miso ramen! With butter and corn on top.
+    after: Rich and hot. The cold is gone!
+  - title: See the snow festival
+    say:
+    - A giant castle made of snow! A snow festival sculpture.
+    after: Lit up at night, even prettier! It's held in February.
+  answer_say: The answer! Sapporo gets about 5 m of snow a year. Huge for a big city!
+  answer_big: about 5 m
+  answer_sub: average yearly snowfall ~4.8 m
+  source: Japan Meteorological Agency normal (~479 cm), rough 2025 prices
+- id: shanghai
+  num: 42
+  name: China
+  city: Shanghai
+  tease: How tall is Shanghai Tower? Answer at the end!
+  tease_top:
+  - Shanghai Tower
+  - How tall?
+  tease_big: ??? m
+  hook: Shanghai! It looks like the future.
+  quests:
+  - title: Stick chopsticks in rice
+    say:
+    - Waiting for dumplings. I'll stand my chopsticks in the rice.
+    after: Everyone gasped! It looks like funeral incense. Rude!
+  - title: Eat xiaolongbao
+    cost: 5.0
+    say:
+    - Xiaolongbao! Thin wrappers full of hot soup.
+    after: On a spoon, poke it first. Soup explosion!
+  - title: See the Bund at night
+    say:
+    - The Bund! The towers across the river glow like rainbows.
+    after: Old buildings face giant skyscrapers!
+  answer_say: The answer! Shanghai Tower is about 632 m tall. The tallest building in China!
+  answer_big: about 632 m
+  answer_sub: China's tallest building
+  source: Shanghai Tower official height 632 m, rough 2025 prices
+- id: chiangmai
+  num: 43
+  name: Thailand
+  city: Chiang Mai
+  tease: How much is a bowl of khao soi in Chiang Mai, in US dollars? Answer at the end!
+  tease_top:
+  - Khao soi, Chiang Mai
+  - How much?
+  tease_big: $???
+  hook: Chiang Mai! An old city ringed by mountains.
+  quests:
+  - title: Ride an elephant
+    say:
+    - Elephant sanctuary! Can I ride one?
+    after: No riding! You feed them and bathe with them instead.
+  - title: Visit Doi Suthep
+    say:
+    - Doi Suthep, a golden temple on a mountain! Over 300 steps.
+    after: The whole city below me. Sparkling!
+  - title: Eat khao soi
+    cost: 1.7
+    say:
+    - Curry soup noodles, topped with crispy fried noodles!
+    after: Gently spicy. Northern Thailand's signature dish.
+  answer_say: The answer! Khao soi in Chiang Mai is around 60 baht. About a dollar eighty!
+  answer_big: about $1.80
+  answer_sub: around ฿60 ($1 ≈ ฿33)
+  source: Rough 2025 Chiang Mai prices, $1 ≈ ฿33
+- id: phuket
+  num: 44
+  name: Thailand
+  city: Phuket
+  tease: How much is a coconut on a Phuket beach, in US dollars? Answer at the end!
+  tease_top:
+  - Coconut, Phuket
+  - How much?
+  tease_big: $???
+  hook: Phuket! The sea is emerald green.
+  quests:
+  - title: Step on a rolling coin
+    say:
+    - My coin is rolling away! I'll stomp on it.
+    after: Everyone gasped! The King's face is on it. Stepping on it is very rude.
+  - title: Ride a longtail boat
+    say:
+    - A longtail boat! The engine is so loud.
+    after: Rocky islands shooting out of the sea!
+  - title: Drink a coconut
+    cost: 2.3
+    say:
+    - A coconut on the beach! Chopped open with a straw.
+    after: Cool and lightly sweet. Bye-bye heat!
+  answer_say: The answer! A beach coconut in Phuket is around 80 baht. About two forty!
+  answer_big: about $2.40
+  answer_sub: around ฿80 ($1 ≈ ฿33)
+  source: Rough 2025 Phuket beach prices, $1 ≈ ฿33
+- id: hochiminh
+  num: 45
+  name: Vietnam
+  city: Ho Chi Minh City
+  tease: How many motorbikes are in Ho Chi Minh City? Answer at the end!
+  tease_top:
+  - Saigon motorbikes
+  - How many?
+  tease_big: ???
+  hook: Ho Chi Minh City! The motorbikes sound like music.
+  quests:
+  - title: Run across the street
+    say:
+    - A flood of motorbikes! I'll sprint through a gap!
+    after: Honk honk! Walk slowly and steadily, and they flow around you.
+  - title: Drink condensed milk coffee
+    cost: 1.3
+    say:
+    - Cà phê sữa đá! Iced coffee with condensed milk.
+    after: Strong and sweet. Sip it on a tiny plastic stool!
+  - title: Eat broken rice
+    cost: 1.8
+    say:
+    - Cơm tấm! Broken rice with grilled pork.
+    after: Sweet, salty and smoky. A Saigon breakfast classic!
+  answer_say: The answer! Ho Chi Minh City has over 7 million motorbikes. Almost one per person!
+  answer_big: over 7 million
+  answer_sub: population about 9 million
+  source: HCMC transport department figures (7M+ motorbikes), rough 2025 prices
+- id: nice
+  num: 46
+  name: France
+  city: Nice
+  tease: What covers Nice's beaches instead of sand? Answer at the end!
+  tease_top:
+  - Nice beaches
+  - If not sand, what?
+  tease_big: '?'
+  hook: Nice! A sunny city by the sea.
+  quests:
+  - title: Have dinner at 4 p.m.
+    say:
+    - Hungry! It's 4 p.m., but let's get dinner.
+    after: Closed! Dinner service starts around 7.
+  - title: Eat socca
+    cost: 2.9
+    say:
+    - Socca, a chickpea pancake! A Nice market favorite.
+    after: Crispy and nutty, with a sprinkle of pepper!
+  - title: Stroll by the sea
+    say:
+    - The Promenade des Anglais! Blue chairs facing the sea.
+    after: The sea is so deep blue. That's why it's the Côte d'Azur!
+  answer_say: The answer! Nice's beaches have round pebbles instead of sand. Bring water shoes!
+  answer_big: Pebbles
+  answer_sub: pebbles, not sand
+  source: Nice's pebble beaches, rough 2025 prices
+- id: barcelona
+  num: 47
+  name: Spain
+  city: Barcelona
+  tease: How long has Sagrada Família been under construction? Answer at the end!
+  tease_top:
+  - Sagrada Família
+  - Building for how long?
+  tease_big: ??? years
+  hook: Barcelona! Even the buildings are curvy.
+  quests:
+  - title: Show up without a ticket
+    say:
+    - Sagrada Família! I'll just buy a ticket at the door.
+    after: Sold out today! You have to book a time slot ahead.
+  - title: Eat tapas
+    cost: 6.4
+    say:
+    - Patatas bravas, fries with spicy sauce!
+    after: The fun is sharing lots of little plates.
+  - title: Walk Park Güell
+    say:
+    - Park Güell, with a sparkling mosaic lizard!
+    after: From the colorful bench, I see the city and the sea!
+  answer_say: The answer! Sagrada Família began in 1882. Over 140 years of building!
+  answer_big: over 140 years
+  answer_sub: started in 1882
+  source: Sagrada Família Foundation (begun 1882), rough 2025 prices
+- id: munich
+  num: 48
+  name: Germany
+  city: Munich
+  tease: How many people visit Oktoberfest each year? Answer at the end!
+  tease_top:
+  - Oktoberfest
+  - How many visitors?
+  tease_big: ???
+  hook: Munich! Home of the famous beer festival.
+  quests:
+  - title: Vacuum on a Sunday
+    say:
+    - Sunday morning cleaning! Vacuum on, vroom!
+    after: The neighbor knocked. Sundays are for quiet rest!
+  - title: Eat a pretzel
+    cost: 2.1
+    say:
+    - A Bavarian pretzel, twisted and salty!
+    after: Chewy outside, soft inside. Locals eat it with white sausage!
+  - title: Watch the Glockenspiel
+    say:
+    - Figures dance on the city hall clock tower!
+    after: Spinning to the bells. Over 100 years old!
+  answer_say: The answer! About 6 million people visit Oktoberfest every year. The world's biggest beer festival!
+  answer_big: about 6 million
+  answer_sub: the world's biggest beer festival
+  source: City of Munich Oktoberfest figures (~6 million a year), rough 2025 prices
+- id: vancouver
+  num: 49
+  name: Canada
+  city: Vancouver
+  tease: Is Vancouver's Stanley Park bigger than Central Park? Answer at the end!
+  tease_top:
+  - Stanley Park vs Central Park
+  - Which is bigger?
+  tease_big: '?'
+  hook: Vancouver! Ocean and snowy peaks in one view.
+  quests:
+  - title: Jaywalk
+    say:
+    - No cars? It's red, but I'll just cross!
+    after: A police officer called me over. Jaywalking means a fine!
+  - title: Eat poutine
+    cost: 6.4
+    say:
+    - Poutine! Fries with cheese curds and gravy.
+    after: Stretchy cheese! Canada's favorite snack.
+  - title: Bike the seawall
+    say:
+    - Biking the seawall around the park!
+    after: Ocean on one side, forest on the other. Almost 10 km!
+  answer_say: The answer! Stanley Park is about 405 hectares. Bigger than Central Park!
+  answer_big: Yes, bigger
+  answer_sub: ~405 ha vs ~341 ha
+  source: City of Vancouver (Stanley Park ~405 ha), Central Park ~341 ha, rough prices
+- id: porto
+  num: 50
+  name: Portugal
+  city: Porto
+  tease: How much is a francesinha in Porto, in US dollars? Answer at the end!
+  tease_top:
+  - Francesinha, Porto
+  - How much?
+  tease_big: $???
+  hook: Porto! Blue-tiled buildings everywhere.
+  quests:
+  - title: Eat the "free" bread
+    say:
+    - Bread and olives arrived without ordering. Must be free!
+    after: It's on the bill! Touch it, and you pay for it.
+  - title: Cross the Dom Luís Bridge
+    say:
+    - Walking the top deck of the iron bridge!
+    after: Colorful riverside houses below. Cool breeze!
+  - title: Eat a francesinha
+    cost: 13
+    say:
+    - A francesinha! Meat sandwich, melted cheese, lots of sauce.
+    after: So heavy! One plate fills me up all day.
+  answer_say: The answer! A francesinha in Porto is around 12 euros. About thirteen dollars!
+  answer_big: about $13
+  answer_sub: around €12 (€1 ≈ $1.10)
+  source: Rough 2025 Porto prices, €1 ≈ $1.10
+- id: santorini
+  num: 51
+  name: Greece
+  city: Santorini
+  tease: Why is Santorini shaped like a crescent? Answer at the end!
+  tease_top:
+  - Santorini's crescent shape
+  - Why?
+  tease_big: '?'
+  hook: Santorini! White villages hanging on cliffs.
+  quests:
+  - title: Flush toilet paper
+    say:
+    - Hotel bathroom! Toilet paper goes in the toilet, right?
+    after: Almost clogged! In Greece, paper goes in the bin.
+  - title: Watch the Oia sunset
+    say:
+    - White houses and blue domes in Oia. Sunset time!
+    after: The sky turned pink. Everyone clapped!
+  - title: Eat tomato fritters
+    cost: 4.3
+    say:
+    - Santorini's famous tomato fritters!
+    after: Crispy, sweet and tangy. The island's tomatoes are small and intense.
+  answer_say: The answer! A huge volcanic eruption about 3,600 years ago collapsed the island's center!
+  answer_big: A volcanic eruption
+  answer_sub: the Minoan eruption, ~3,600 years ago
+  source: Minoan eruption (~1600 BC), Greek toilet paper custom, rough prices
+- id: cappadocia
+  num: 52
+  name: Turkey
+  city: Cappadocia
+  tease: How many hot air balloons fill Cappadocia's morning sky? Answer at the end!
+  tease_top:
+  - Cappadocia balloons
+  - How many?
+  tease_big: ???
+  hook: Cappadocia! Mushroom-shaped rocks everywhere.
+  quests:
+  - title: Ride a balloon in the afternoon
+    say:
+    - Balloon time! It's 3 p.m., no rush.
+    after: Not a single one. They only fly at calm dawn!
+  - title: Sleep in a cave hotel
+    say:
+    - A cave hotel carved into rock! Round rooms!
+    after: Cool in summer, warm in winter. Amazing!
+  - title: Eat pottery kebab
+    cost: 11
+    say:
+    - A kebab cooked in a clay pot. Crack it open with a hammer!
+    after: Tender slow-cooked meat. Cracking it is the best part!
+  answer_say: The answer! On a good morning, over 100 balloons fill the sky. A sea of balloons!
+  answer_big: over 100
+  answer_sub: on clear, calm mornings
+  source: Cappadocia balloon flights (100+ on good days), rough 2025 prices
+- id: venice
+  num: 53
+  name: Italy
+  city: Venice
+  tease: How many bridges are in Venice? Answer at the end!
+  tease_top:
+  - Bridges in Venice
+  - How many?
+  tease_big: ???
+  hook: Venice! Canals instead of streets.
+  quests:
+  - title: Feed the pigeons
+    say:
+    - Pigeons in St Mark's Square! Some crumbs for you.
+    after: Police stopped me. Feeding pigeons means a fine!
+  - title: Ride a gondola
+    say:
+    - Gondola time! The gondolier sings as he rows.
+    after: Gliding through narrow canals. So romantic!
+  - title: Eat cicchetti
+    cost: 2.1
+    say:
+    - Cicchetti at a bar! Little bites on bread.
+    after: The creamy cod one is the Venetian classic!
+  answer_say: The answer! Venice has about 400 bridges, linking over 100 little islands!
+  answer_big: about 400
+  answer_sub: linking 118 islands
+  source: City of Venice (~400 bridges, 118 islands), pigeon feeding ban, rough prices
+- id: luxor
+  num: 54
+  name: Egypt
+  city: Luxor
+  tease: How many columns stand in Karnak's great hall? Answer at the end!
+  tease_top:
+  - Karnak Temple
+  - How many columns?
+  tease_big: ???
+  hook: Luxor! A city full of giant temples.
+  quests:
+  - title: Visit the Valley of the Kings without water
+    say:
+    - The Valley of the Kings! Quick visit, no water needed.
+    after: So dizzy. There's no shade, so always bring water!
+  - title: Sail a felucca
+    say:
+    - A felucca on the Nile! Powered only by wind.
+    after: Floating on the Nile at sunset. So peaceful!
+  - title: Eat ta'ameya
+    cost: 0.3
+    say:
+    - Ta'ameya, Egyptian falafel made from fava beans!
+    after: Crispy outside, green inside. Wrapped in bread!
+  answer_say: The answer! Karnak's great hall has 134 giant columns. Like a stone forest!
+  answer_big: 134 columns
+  answer_sub: Karnak's Hypostyle Hall
+  source: Karnak Hypostyle Hall (134 columns), rough 2025 Luxor prices
+- id: ulaanbaatar
+  num: 55
+  name: Mongolia
+  city: Ulaanbaatar
+  tease: How many farm animals are there per person in Mongolia? Answer at the end!
+  tease_top:
+  - Mongolia
+  - Animals per person?
+  tease_big: ???
+  hook: Ulaanbaatar! Beyond the city, it's all grassland.
+  quests:
+  - title: Step on the ger threshold
+    say:
+    - Visiting a nomad's ger! I'll step right on the threshold.
+    after: The host waved me off! Stepping on the threshold is very rude.
+  - title: Ride a horse on the steppe
+    say:
+    - Endless grassland! Let's ride a small, tough Mongolian horse.
+    after: Racing the wind! Mongolian kids start riding at three or four!
+  - title: Eat khuushuur
+    cost: 2.1
+    say:
+    - Khuushuur! Fried dumplings stuffed with meat.
+    after: Full of juicy mutton. Eat it with your hands!
+  answer_say: The answer! Mongolia has about 70 million farm animals. About 20 per person!
+  answer_big: about 20 animals
+  answer_sub: ~70M livestock, ~3.5M people
+  source: Mongolia National Statistics Office (~70M livestock), population ~3.5M
+- id: tbilisi
+  num: 56
+  name: Georgia
+  city: Tbilisi
+  tease: How old is Georgia's winemaking history? Answer at the end!
+  tease_top:
+  - Georgian wine
+  - How many years?
+  tease_big: ??? years
+  hook: Tbilisi! Balcony houses on every hill.
+  quests:
+  - title: Toast with beer
+    say:
+    - A Georgian feast, a supra! I raise my beer for a toast.
+    after: Everyone paused. Tradition says toasts are made with wine!
+  - title: Eat khachapuri
+    cost: 2.9
+    say:
+    - Boat-shaped bread with cheese, butter and an egg yolk!
+    after: Tear off the crust and dip it in the cheese. So rich!
+  - title: Visit the sulfur baths
+    say:
+    - Sulfur baths under brick domes! It smells like eggs.
+    after: My skin feels smooth. Even the city's name means "warm place"!
+  answer_say: The answer! Georgia has made wine for about 8,000 years. The oldest in the world!
+  answer_big: about 8,000 years
+  answer_sub: made in clay qvevri jars
+  source: Neolithic wine residue in Georgia (~8,000 years, 2017 study), rough 2025 prices
+- id: samarkand
+  num: 57
+  name: Uzbekistan
+  city: Samarkand
+  tease: How much is a loaf of bread in Uzbekistan, in US dollars? Answer at the end!
+  tease_top:
+  - Bread, Uzbekistan
+  - How much?
+  tease_big: $???
+  hook: Samarkand! A city on the Silk Road.
+  quests:
+  - title: Put bread upside down
+    say:
+    - Bought a round non bread! Down it goes, upside down.
+    after: A lady quickly flipped it back. Never put bread upside down!
+  - title: Visit Registan Square
+    say:
+    - Three buildings covered in blue tiles. Registan Square!
+    after: Such detailed patterns. Some are over 600 years old!
+  - title: Eat plov
+    cost: 4.3
+    say:
+    - Plov! Rice cooked with meat and carrots in a giant pot.
+    after: Rich and filling. It's served at every wedding!
+  answer_say: The answer! A round non bread is around 5,000 som. About forty cents!
+  answer_big: about 40¢
+  answer_sub: around 5,000 som ($1 ≈ 12,500 som)
+  source: Rough 2025 Samarkand market prices, $1 ≈ 12,500 som
+- id: almaty
+  num: 58
+  name: Kazakhstan
+  city: Almaty
+  tease: Where does Kazakhstan rank among the world's biggest countries? Answer at the end!
+  tease_top:
+  - Kazakhstan's size
+  - What rank?
+  tease_big: '#?'
+  hook: Almaty! Snowy peaks stand behind the city.
+  quests:
+  - title: Wear shoes inside a home
+    say:
+    - Invited to a local friend's home! I'll walk right in.
+    after: Everyone stared at my feet. Shoes come off at the door!
+  - title: Ride up Kok Tobe
+    say:
+    - Cable car up Kok Tobe hill! Snowy mountains behind.
+    after: The whole city below! They call it the city of apples.
+  - title: Eat beshbarmak
+    cost: 5.7
+    say:
+    - Beshbarmak! Boiled meat over wide flat noodles.
+    after: The name means "five fingers". It was eaten by hand!
+  answer_say: The answer! Kazakhstan is the 9th biggest country in the world, and the biggest with no sea coast!
+  answer_big: 9th biggest
+  answer_sub: the largest landlocked country
+  source: Area ~2.72M km² (9th largest), rough 2025 prices
+- id: siemreap
+  num: 59
+  name: Cambodia
+  city: Siem Reap
+  tease: How long ago was Angkor Wat built? Answer at the end!
+  tease_top:
+  - Angkor Wat
+  - Built how long ago?
+  tease_big: ??? years
+  hook: Siem Reap! Temples hidden in the jungle.
+  quests:
+  - title: Pat a child's head
+    say:
+    - A cute kid waves at me! A little head pat.
+    after: Mom looked shocked. The head is sacred, so don't touch it!
+  - title: See sunrise at Angkor Wat
+    say:
+    - 5 a.m.! Waiting for sunrise by the pond.
+    after: The sky turns orange behind the towers, mirrored in the pond!
+  - title: Eat amok
+    cost: 2.9
+    say:
+    - Amok! Fish curry in a banana leaf bowl.
+    after: Soft coconut flavor. Cambodia's signature dish.
+  answer_say: The answer! Angkor Wat was built about 900 years ago. The largest religious monument in the world!
+  answer_big: about 900 years ago
+  answer_sub: built in the early 1100s
+  source: UNESCO (early 12th century), rough 2025 Siem Reap prices
+- id: luangprabang
+  num: 60
+  name: Laos
+  city: Luang Prabang
+  tease: Does Laos have a coastline? Answer at the end!
+  tease_top:
+  - Laos
+  - Is there a sea?
+  tease_big: '?'
+  hook: Luang Prabang! A quiet old town between rivers.
+  quests:
+  - title: Flash photos at the alms giving
+    say:
+    - Monks collecting alms at dawn! Flash on, click!
+    after: Everyone stared. You should watch quietly from a distance!
+  - title: Swim at Kuang Si Falls
+    say:
+    - Kuang Si Falls, sky-blue steps of water!
+    after: So refreshing! Limestone gives it that color.
+  - title: Eat sticky rice
+    cost: 1.4
+    say:
+    - Sticky rice in a bamboo basket! Squish it by hand.
+    after: Roll it into a ball and dip it in the sauce!
+  answer_say: The answer! Laos has no coastline. The only landlocked country in Southeast Asia!
+  answer_big: 'No'
+  answer_sub: Southeast Asia's only landlocked country
+  source: Laos is Southeast Asia's only landlocked country, rough 2025 prices
+- id: doha
+  num: 61
+  name: Qatar
+  city: Doha
+  tease: How much is a liter of gas in Qatar, in US dollars? Answer at the end!
+  tease_top:
+  - Gas in Qatar
+  - How much a liter?
+  tease_big: $???
+  hook: Doha! A shining city in the desert.
+  quests:
+  - title: Tour a mosque at prayer time
+    say:
+    - The white grand mosque! I'll visit at Friday noon.
+    after: It's prayer time. Visitors come after prayers!
+  - title: Explore Souq Waqif
+    say:
+    - Souq Waqif, a mud-walled market! Spices everywhere.
+    after: There's a falcon shop. There's even a falcon hospital!
+  - title: Walk the Corniche
+    say:
+    - The Corniche, a 7 km seaside walk!
+    after: The skyline sparkles across the bay. Cool night breeze!
+  answer_say: The answer! Gas in Qatar is about 2 riyals a liter. About fifty-five cents!
+  answer_big: about 55¢
+  answer_sub: about QR2 a liter ($1 ≈ QR3.64)
+  source: QatarEnergy 2025 fuel prices (~QR2/L), $1 ≈ QR3.64
+- id: rio
+  num: 62
+  name: Brazil
+  city: Rio de Janeiro
+  tease: How tall is Rio's Christ the Redeemer? Answer at the end!
+  tease_top:
+  - Christ the Redeemer
+  - How tall?
+  tease_big: ??? m
+  hook: Rio! Christ the Redeemer watches from the mountain.
+  quests:
+  - title: Make the OK sign
+    say:
+    - Delicious! I make the OK sign with my fingers.
+    after: Awkward silence. In Brazil, that's a rude gesture!
+  - title: Walk Copacabana Beach
+    say:
+    - Copacabana! Along the wavy-patterned sidewalk.
+    after: Beach volleyball everywhere. Everyone's having fun!
+  - title: Eat pão de queijo
+    cost: 1.1
+    say:
+    - Pão de queijo, little cheese breads!
+    after: So chewy! They're made with tapioca flour.
+  answer_say: The answer! Christ the Redeemer is about 30 m tall, 38 m with its pedestal!
+  answer_big: about 30 m
+  answer_sub: 38 m with pedestal
+  source: Christ the Redeemer 30 m (+8 m pedestal), rough 2025 Rio prices
+- id: buenosaires
+  num: 63
+  name: Argentina
+  city: Buenos Aires
+  tease: What time do Argentines usually eat dinner? Answer at the end!
+  tease_top:
+  - Dinner in Argentina
+  - What time?
+  tease_big: '?'
+  hook: Buenos Aires! The Paris of South America.
+  quests:
+  - title: Stir the mate straw
+    say:
+    - They handed me mate! I'll stir it with the metal straw.
+    after: The host stopped me. Stirring clogs the straw!
+  - title: Watch tango
+    say:
+    - Tango in La Boca! Their feet are so fast.
+    after: Spinning in front of colorful houses. Tango's hometown!
+  - title: Eat asado
+    cost: 18
+    say:
+    - Asado, beef slow-grilled over coals!
+    after: Thick but tender. Families grill it every weekend.
+  answer_say: The answer! Argentines usually eat dinner at 9 or 10 p.m. That's when restaurants fill up!
+  answer_big: 9-10 pm
+  answer_sub: restaurants fill up late
+  source: Argentina's late dinner culture, rough 2025 prices
+- id: santiago
+  num: 64
+  name: Chile
+  city: Santiago
+  tease: How long is Chile from north to south? Answer at the end!
+  tease_top:
+  - Chile's length
+  - How many km?
+  tease_big: ??? km
+  hook: Santiago! Capital of the long, skinny country.
+  quests:
+  - title: Pay the bus in cash
+    say:
+    - On a Santiago bus! I hold out some coins...
+    after: No cash! You need a transit card.
+  - title: Ride up San Cristóbal Hill
+    say:
+    - Up the funicular to the white statue on the hill!
+    after: The Andes stretch behind the city!
+  - title: Eat an empanada
+    cost: 2.9
+    say:
+    - An empanada with beef, onion and olives!
+    after: Hot from the oven, with egg inside too!
+  answer_say: The answer! Chile is about 4,300 km long, yet less than 180 km wide on average!
+  answer_big: about 4,300 km
+  answer_sub: average width ~177 km
+  source: Chile ~4,300 km long, ~177 km average width, rough prices
+- id: havana
+  num: 65
+  name: Cuba
+  city: Havana
+  tease: What decade are Havana's classic cars from? Answer at the end!
+  tease_top:
+  - Havana's classic cars
+  - What decade?
+  tease_big: '?'
+  hook: Havana! Rows of pastel buildings.
+  quests:
+  - title: Use Wi-Fi anywhere
+    say:
+    - Time to post photos! Wi-Fi... where is it?
+    after: Everyone gathers in parks. You buy a Wi-Fi card and connect there!
+  - title: Ride a classic car
+    say:
+    - A pink convertible taxi! Down the seaside road!
+    after: The engine roars. It's like time travel!
+  - title: Eat ropa vieja
+    cost: 5.7
+    say:
+    - Ropa vieja, shredded beef stew!
+    after: The name means "old clothes". The meat looks like rags!
+  answer_say: The answer! Most of Havana's classic cars are 1950s American cars. Still working as taxis!
+  answer_big: the 1950s
+  answer_sub: mostly American cars
+  source: Cuba's 1950s American classic cars, rough 2025 prices
+- id: nairobi
+  num: 66
+  name: Kenya
+  city: Nairobi
+  tease: How far is Nairobi National Park from downtown? Answer at the end!
+  tease_top:
+  - Nairobi National Park
+  - How far from downtown?
+  tease_big: ??? km
+  hook: Nairobi! Where African safaris begin.
+  quests:
+  - title: Use a plastic bag
+    say:
+    - Bought souvenirs! Into my plastic bag they go.
+    after: The clerk was shocked! Plastic bags are banned in Kenya.
+  - title: Go on safari
+    say:
+    - Safari by jeep! There's a giraffe!
+    after: Skyscrapers behind, giraffes in front. Amazing!
+  - title: Eat ugali
+    cost: 2.1
+    say:
+    - Ugali, a cornmeal dish, with stew on the side!
+    after: Pinch it off, roll it, and dip!
+  answer_say: The answer! Nairobi National Park is just about 7 km from downtown. Safari next to skyscrapers!
+  answer_big: about 7 km
+  answer_sub: a national park inside a city
+  source: Kenya Wildlife Service (~7 km from city center), 2017 plastic bag ban
+- id: dublin
+  num: 67
+  name: Ireland
+  city: Dublin
+  tease: Are there snakes in Ireland? Answer at the end!
+  tease_top:
+  - Ireland
+  - Any snakes?
+  tease_big: '?'
+  hook: Dublin! Four seasons in one day.
+  quests:
+  - title: Wait for table service
+    say:
+    - Sitting in the pub, waiting for someone to take my order.
+    after: 30 minutes, nobody came. You order at the bar!
+  - title: Walk Temple Bar
+    say:
+    - Temple Bar, with its famous red pub!
+    after: Fiddle music drifting down the street!
+  - title: Eat Irish stew
+    cost: 16
+    say:
+    - Irish stew, lamb and potatoes slow-cooked!
+    after: Warm and hearty. Perfect for a rainy day.
+  answer_say: The answer! Ireland has no native snakes. After the Ice Age, the sea kept them out!
+  answer_big: No snakes
+  answer_sub: no native snakes
+  source: No native snakes in Ireland (post-glacial sea level rise), rough 2025 prices
+- id: krakow
+  num: 68
+  name: Poland
+  city: Kraków
+  tease: How deep is the salt mine near Kraków? Answer at the end!
+  tease_top:
+  - Wieliczka Salt Mine
+  - How deep?
+  tease_big: ??? m
+  hook: Kraków! A fairy-tale medieval square.
+  quests:
+  - title: Give two flowers
+    say:
+    - Flowers for my host! Two roses, please.
+    after: The florist stopped me. Even numbers are for funerals!
+  - title: Hear the trumpet call
+    say:
+    - Every hour, a trumpet call from St Mary's tower!
+    after: The tune stops halfway. Because of an old legend!
+  - title: Eat pierogi
+    cost: 6.4
+    say:
+    - Pierogi, Polish dumplings with potato and cheese!
+    after: Topped with fried onions. So chewy!
+  answer_say: The answer! The Wieliczka Salt Mine goes about 327 m deep. Even its chapel is made of salt!
+  answer_big: about 327 m
+  answer_sub: an underground chapel of salt
+  source: Wieliczka Salt Mine (327 m deep), rough 2025 Kraków prices
+- id: interlaken
+  num: 69
+  name: Switzerland
+  city: Interlaken
+  tease: How high is Europe's highest train station? Answer at the end!
+  tease_top:
+  - Jungfraujoch station
+  - How high?
+  tease_big: ??? m
+  hook: Interlaken! A town between two lakes.
+  quests:
+  - title: Go up the mountain in a T-shirt
+    say:
+    - Sunny day! T-shirt all the way up to Jungfraujoch!
+    after: Brrr! It's below zero up there, even in summer.
+  - title: Ride the mountain train
+    say:
+    - The cog railway starts climbing!
+    after: A glacier through a window inside the tunnel. Wow!
+  - title: Eat rösti
+    cost: 6.4
+    say:
+    - Rösti, a crispy shredded potato pancake!
+    after: Crispy outside, soft inside. Perfect with a fried egg!
+  answer_say: The answer! Jungfraujoch station sits at about 3,454 m. Europe's highest train station!
+  answer_big: about 3,454 m
+  answer_sub: Europe's highest train station
+  source: Jungfrau Railway (3,454 m), rough 2025 prices
+- id: agra
+  num: 70
+  name: India
+  city: Agra
+  tease: How long did it take to build the Taj Mahal? Answer at the end!
+  tease_top:
+  - The Taj Mahal
+  - Years to build?
+  tease_big: ??? years
+  hook: Agra! A white marble wonder awaits.
+  quests:
+  - title: Visit the Taj Mahal on Friday
+    say:
+    - It's Friday! Finally, the Taj Mahal!
+    after: Closed! It shuts on Fridays for prayers.
+  - title: Enter at sunrise
+    say:
+    - At sunrise, the white marble glows pink!
+    after: Perfect symmetry, even in the reflecting pool!
+  - title: Eat petha
+    cost: 0.4
+    say:
+    - Petha, Agra's famous candied pumpkin!
+    after: Clear and sweet, like a chewy jelly!
+  answer_say: The answer! The Taj Mahal took about 20 years to build, with some 20,000 workers!
+  answer_big: about 20 years
+  answer_sub: begun 1632, ~20,000 workers
+  source: UNESCO and Archaeological Survey of India (c. 1632-1653), closed Fridays, rough prices
+- id: cancun
+  num: 71
+  name: Mexico
+  city: Cancún
+  tease: How many steps does the Chichén Itzá pyramid have? Answer at the end!
+  tease_top:
+  - Chichén Itzá pyramid
+  - How many steps?
+  tease_big: ???
+  hook: Cancún! The Caribbean is mint green.
+  quests:
+  - title: Swim in a cenote with sunscreen
+    say:
+    - A cenote, a clear pool in a cave! Sunscreen on, jump in!
+    after: Rinse off first, they said. Sunscreen pollutes the water!
+  - title: See the pyramid
+    say:
+    - The great stepped pyramid of Chichén Itzá!
+    after: Clap your hands, and it echoes like a bird call!
+  - title: Eat cochinita pibil tacos
+    cost: 3.6
+    say:
+    - Tacos with pork marinated in orange and spices!
+    after: Pickled red onions on top make it pop!
+  answer_say: The answer! The pyramid at Chichén Itzá has 365 steps. One for each day of the year!
+  answer_big: 365 steps
+  answer_sub: 91 per side + 1 on top
+  source: El Castillo, Chichén Itzá (4 × 91 + 1 steps), rough 2025 prices
+- id: chefchaouen
+  num: 72
+  name: Morocco
+  city: Chefchaouen
+  tease: How much is a glass of mint tea in Chefchaouen, in US dollars? Answer at the end!
+  tease_top:
+  - Mint tea, Chefchaouen
+  - How much?
+  tease_big: $???
+  hook: Chefchaouen! The whole town is blue.
+  quests:
+  - title: Photograph people without asking
+    say:
+    - A man in the blue alley looks so cool! Sneaky photo.
+    after: He covered his face. Always ask people first!
+  - title: Walk the blue alleys
+    say:
+    - Walls, stairs, doors, all blue!
+    after: Like walking in the sky. Lots of cats too!
+  - title: Drink mint tea
+    cost: 1.0
+    say:
+    - Sweet Moroccan tea with fresh mint!
+    after: Lots of sugar. Very sweet!
+  answer_say: The answer! Mint tea in Chefchaouen is around 10 dirhams. About a dollar!
+  answer_big: about $1
+  answer_sub: around 10 MAD ($1 ≈ 9.2 MAD)
+  source: Rough 2025 Chefchaouen café prices, $1 ≈ 9.2 MAD
+- id: lima
+  num: 73
+  name: Peru
+  city: Lima
+  tease: What "cooks" the fish in ceviche instead of fire? Answer at the end!
+  tease_top:
+  - Ceviche
+  - Cooked with what?
+  tease_big: '?'
+  hook: Lima! South America's food capital.
+  quests:
+  - title: Gulp tap water
+    say:
+    - Thirsty! A glass of tap water, gulp!
+    after: My stomach rumbles. Here you should drink bottled water!
+  - title: Walk the Miraflores cliffs
+    say:
+    - A clifftop park in Miraflores! The Pacific below.
+    after: Paragliders soaring over my head!
+  - title: Eat ceviche
+    cost: 11
+    say:
+    - Ceviche! Raw fish tossed with onion and chili.
+    after: Tangy and fresh. Lima is a foodie city!
+  answer_say: The answer! Ceviche fish is "cooked" with lime juice, not fire. The acid turns it white!
+  answer_big: Lime juice
+  answer_sub: cooked by acid, not heat
+  source: Peruvian ceviche (cured in lime juice), rough 2025 Lima prices
+- id: bergen
+  num: 74
+  name: Norway
+  city: Bergen
+  tease: How many days a year does it rain in Bergen? Answer at the end!
+  tease_top:
+  - Rain in Bergen
+  - Days per year?
+  tease_big: ??? days
+  hook: Bergen! A harbor ringed by seven mountains.
+  quests:
+  - title: Walk with an umbrella
+    say:
+    - Raining again! Umbrella up, harbor walk!
+    after: The wind flipped my umbrella. Everyone wears raincoats here!
+  - title: Walk Bryggen
+    say:
+    - Bryggen, colorful wooden houses on the harbor!
+    after: Old merchants lived here. A UNESCO site!
+  - title: Eat shrimp at the fish market
+    cost: 11
+    say:
+    - A bag of freshly boiled shrimp at the fish market!
+    after: So plump! Locals pile it on bread.
+  answer_say: The answer! It rains over 200 days a year in Bergen. One of Europe's rainiest cities!
+  answer_big: over 200 days
+  answer_sub: one of Europe's rainiest cities
+  source: Norwegian Meteorological Institute (200+ rainy days a year), rough prices
+- id: xian
+  num: 75
+  name: China
+  city: Xi'an
+  tease: How many terracotta warriors are there? Answer at the end!
+  tease_top:
+  - Terracotta Army
+  - How many warriors?
+  tease_big: ???
+  hook: Xi'an! An ancient capital of China.
+  quests:
+  - title: Touch a terracotta warrior
+    say:
+    - Soldiers made of clay! Can I get close and touch one?
+    after: The guard whistled! They're over 2,000 years old. No touching!
+  - title: Bike on the city wall
+    say:
+    - Biking on top of Xi'an's city wall! 14 km around.
+    after: A breeze on the wall. The old city all around me!
+  - title: Eat roujiamo
+    cost: 1.4
+    say:
+    - Roujiamo, a Chinese burger with meat in crispy bread!
+    after: Tender, salty meat. A Xi'an specialty!
+  answer_say: The answer! There are about 8,000 terracotta warriors. Every face is different!
+  answer_big: about 8,000
+  answer_sub: the First Emperor's army
+  source: Emperor Qin's Mausoleum museum (~8,000 figures est.), Xi'an wall ~14 km, rough prices
+- id: penang
+  num: 76
+  name: Malaysia
+  city: Penang
+  tease: How much is char kway teow in Penang, in US dollars? Answer at the end!
+  tease_top:
+  - Char kway teow, Penang
+  - How much?
+  tease_big: $???
+  hook: Penang! A street food paradise.
+  quests:
+  - title: Bring durian to the hotel
+    say:
+    - Bought a durian, the king of fruits! I'll eat it in my room.
+    after: Stopped at the door. Banned because of the smell!
+  - title: Walk the mural streets
+    say:
+    - Street art in George Town! Kids on a bicycle.
+    after: A real bicycle is attached. I joined the photo!
+  - title: Eat char kway teow
+    cost: 2.1
+    say:
+    - Char kway teow, flat rice noodles fried over high heat!
+    after: So smoky! With shrimp and cockles.
+  answer_say: The answer! Char kway teow in Penang is around 9 ringgit. About two dollars!
+  answer_big: about $2
+  answer_sub: around RM9 ($1 ≈ RM4.4)
+  source: Rough 2025 Penang hawker prices, $1 ≈ RM4.4
+- id: sanfrancisco
+  num: 77
+  name: USA
+  city: San Francisco
+  tease: What color is the Golden Gate Bridge, really? Answer at the end!
+  tease_top:
+  - Golden Gate Bridge
+  - Real color?
+  tease_big: '?'
+  hook: San Francisco! The hills are like roller coasters.
+  quests:
+  - title: Wear shorts in July
+    say:
+    - It's July, so shorts and a T-shirt. Summer trip!
+    after: Fog rolled in. Brrr! Summer can be the chilliest season here!
+  - title: Ride a cable car
+    cost: 7.9
+    say:
+    - A cable car up the hill! Hanging off the side!
+    after: So steep! Ding ding goes the bell!
+  - title: Eat chowder in a bread bowl
+    cost: 9.3
+    say:
+    - Clam chowder inside a sourdough bread bowl!
+    after: I ate the bowl too. No dishes!
+  answer_say: The answer! The Golden Gate Bridge is painted "International Orange", to stand out in the fog!
+  answer_big: Orange
+  answer_sub: 'official color: International Orange'
+  source: Golden Gate Bridge District (International Orange), rough 2025 prices
+- id: lasvegas
+  num: 78
+  name: USA
+  city: Las Vegas
+  tease: How many hotel rooms are in Las Vegas? Answer at the end!
+  tease_top:
+  - Las Vegas hotel rooms
+  - How many?
+  tease_big: ???
+  hook: Las Vegas! A city of lights in the desert.
+  quests:
+  - title: Take photos in a casino
+    say:
+    - A sparkling casino! Souvenir photo, click!
+    after: Staff stopped me. No photos at the gaming tables!
+  - title: Watch the fountain show
+    say:
+    - A musical fountain show on the hotel lake!
+    after: The water dances sky-high. And it's free!
+  - title: Eat at a buffet
+    cost: 36
+    say:
+    - A buffet that never ends! How many plates?
+    after: Plate number five. It's not cheap though!
+  answer_say: The answer! Las Vegas has about 150,000 hotel rooms. One night each would take over 400 years!
+  answer_big: about 150,000
+  answer_sub: over 400 years, one night each
+  source: LVCVA (~150,000 rooms), rough 2025 prices
+- id: florence
+  num: 79
+  name: Italy
+  city: Florence
+  tease: How many steps to the top of Florence's Duomo? Answer at the end!
+  tease_top:
+  - Florence's Duomo
+  - How many steps?
+  tease_big: ???
+  hook: Florence! Where the Renaissance began.
+  quests:
+  - title: Eat on church steps
+    say:
+    - Got gelato! I'll sit on the church steps to eat.
+    after: Police said get up. Eating on the steps means a fine!
+  - title: Cross the Ponte Vecchio
+    say:
+    - Jewelry shops line the bridge!
+    after: Built in the Middle Ages, it even survived the war!
+  - title: Eat bistecca alla fiorentina
+    cost: 43
+    say:
+    - A huge T-bone steak! It weighs a kilo!
+    after: Charred outside, rare inside. That's the way here!
+  answer_say: The answer! It's 463 steps to the top of Florence's Duomo. No elevator!
+  answer_big: 463 steps
+  answer_sub: Brunelleschi's dome
+  source: Florence Duomo (463 steps), church-step eating ban, rough prices
+- id: seville
+  num: 80
+  name: Spain
+  city: Seville
+  tease: How many tiled benches are in Seville's Plaza de España? Answer at the end!
+  tease_top:
+  - Plaza de España benches
+  - How many?
+  tease_big: ???
+  hook: Seville! Orange trees line the streets.
+  quests:
+  - title: Shop at 3 p.m.
+    say:
+    - Souvenir shopping! It's 3 p.m.
+    after: Shutters down! Many shops close in the hot afternoon.
+  - title: Watch flamenco
+    say:
+    - Clapping and stomping heels! A flamenco show!
+    after: Spinning to the guitar. Goosebumps!
+  - title: Eat jamón
+    cost: 11
+    say:
+    - A plate of thin-sliced Iberian ham!
+    after: It melts in my mouth. From acorn-fed pigs!
+  answer_say: The answer! Plaza de España has 48 tiled benches, one for each Spanish province!
+  answer_big: 48 benches
+  answer_sub: one per province
+  source: Plaza de España, Seville (48 provincial alcoves), rough 2025 prices
+- id: fussen
+  num: 81
+  name: Germany
+  city: Füssen
+  tease: Which Disney castle did Neuschwanstein inspire? Answer at the end!
+  tease_top:
+  - Neuschwanstein
+  - Which Disney castle?
+  tease_big: '?'
+  hook: Füssen! A fairy-tale castle on the hill.
+  quests:
+  - title: Take photos inside the castle
+    say:
+    - The king's rooms are stunning! Phone out, click!
+    after: The guide stopped me. No photos inside!
+  - title: Walk to Marienbrücke
+    say:
+    - Marienbrücke over the gorge! The castle, straight ahead.
+    after: The bridge wobbles a bit. But what a view!
+  - title: Eat schweinshaxe
+    cost: 16
+    say:
+    - Schweinshaxe, roast pork knuckle with crackling skin!
+    after: Skin crunchy like chips, meat juicy!
+  answer_say: The answer! Neuschwanstein inspired Disney's Sleeping Beauty Castle!
+  answer_big: Sleeping Beauty Castle
+  answer_sub: inspired Disneyland's castle
+  source: Neuschwanstein as inspiration for Disneyland's Sleeping Beauty Castle, rough prices
+- id: abudhabi
+  num: 82
+  name: UAE
+  city: Abu Dhabi
+  tease: How big is the carpet in Abu Dhabi's white mosque? Answer at the end!
+  tease_top:
+  - Sheikh Zayed Mosque carpet
+  - How big?
+  tease_big: ??? m²
+  hook: Abu Dhabi! The white mosque is dazzling.
+  quests:
+  - title: Walk barefoot on the dunes
+    say:
+    - Soft desert sand! Shoes off, barefoot time!
+    after: Ouch, hot! Midday sand can burn your feet.
+  - title: Visit the white mosque
+    say:
+    - Sheikh Zayed Mosque, with 82 white marble domes!
+    after: Even the floral floors sparkle. So huge!
+  - title: Eat luqaimat
+    cost: 1.4
+    say:
+    - Luqaimat! Little fried dough balls with date syrup.
+    after: Crispy outside, fluffy inside. Can't stop!
+  answer_say: The answer! The mosque's carpet covers about 5,600 m². One of the largest hand-knotted carpets on Earth!
+  answer_big: about 5,600 m²
+  answer_sub: among the largest hand-knotted carpets
+  source: Sheikh Zayed Grand Mosque (5,627 m² carpet, 82 domes), rough prices
+- id: quebec
+  num: 83
+  name: Canada
+  city: Quebec City
+  tease: What language do most people speak in Quebec? Answer at the end!
+  tease_top:
+  - Quebec
+  - What language?
+  tease_big: '?'
+  hook: Quebec City! A walled city that feels like Europe.
+  quests:
+  - title: Go out without gloves
+    say:
+    - Snow in the old town! Gloves? Too much hassle.
+    after: My hands froze! Winter can hit minus 20.
+  - title: Eat maple taffy
+    cost: 2.1
+    say:
+    - Hot maple syrup poured on snow, rolled on a stick!
+    after: It turned into chewy candy! A Canadian winter treat.
+  - title: See the castle hotel
+    say:
+    - A green-roofed castle on the hill! It's actually a hotel.
+    after: Called the most photographed hotel in the world!
+  answer_say: The answer! Most people in Quebec speak French. Even the signs are in French!
+  answer_big: French
+  answer_sub: Quebec's official language
+  source: French, Quebec's official language, rough 2025 prices
+- id: fukuoka
+  num: 84
+  name: Japan
+  city: Fukuoka
+  tease: How many yatai food stalls are in Fukuoka? Answer at the end!
+  tease_top:
+  - Fukuoka yatai
+  - How many?
+  tease_big: ???
+  hook: Fukuoka! So close to Korea.
+  quests:
+  - title: Eat while walking
+    say:
+    - A convenience store rice ball! I'll eat while walking.
+    after: Everyone eats standing still. Eating while walking is rude!
+  - title: Eat tonkotsu ramen
+    cost: 5.7
+    say:
+    - Hakata ramen in creamy pork broth, super thin noodles!
+    after: Say "kaedama" for extra noodles in the same broth!
+  - title: Visit a yatai
+    say:
+    - Glowing yatai food stalls by the river!
+    after: I made friends with the guy next to me!
+  answer_say: The answer! Fukuoka has about 100 yatai stalls. The most in Japan!
+  answer_big: about 100
+  answer_sub: Japan's yatai capital
+  source: Fukuoka City yatai figures (~100), rough 2025 prices
+- id: tallinn
+  num: 85
+  name: Estonia
+  city: Tallinn
+  tease: Which famous video-call app was built in Estonia? Answer at the end!
+  tease_top:
+  - Made in Estonia
+  - Which video-call app?
+  tease_big: '?'
+  hook: Tallinn! Medieval walls still standing.
+  quests:
+  - title: Drag a suitcase over cobbles
+    say:
+    - Rolling my suitcase over the old town cobblestones!
+    after: Clunk clunk! A wheel almost fell off. So bumpy!
+  - title: See the old town towers
+    say:
+    - Towers with red cone roofs in a row!
+    after: Few places keep this much of their medieval walls!
+  - title: Eat black rye bread
+    cost: 3.6
+    say:
+    - Black rye bread! A staple in Estonia.
+    after: Slightly sour and chewy. Best with butter!
+  answer_say: The answer! Skype was built by Estonian developers. A true digital nation!
+  answer_big: Skype
+  answer_sub: digital nation Estonia
+  source: Skype's original developers were Estonian, rough 2025 prices
+- id: riga
+  num: 86
+  name: Latvia
+  city: Riga
+  tease: What were Riga Central Market's buildings originally? Answer at the end!
+  tease_top:
+  - Riga Central Market
+  - Originally what?
+  tease_big: '?'
+  hook: Riga! A city of Art Nouveau buildings.
+  quests:
+  - title: Walk into a pretty building
+    say:
+    - An Art Nouveau building covered in carvings! Let's peek inside.
+    after: People live there! Admire it from outside.
+  - title: Explore the Central Market
+    cost: 2.1
+    say:
+    - A market under giant arched roofs! Smoked fish everywhere.
+    after: Five huge halls. One of Europe's biggest markets!
+  - title: Eat grey peas with bacon
+    cost: 4.3
+    say:
+    - Latvian grey peas with bacon!
+    after: Nutty and salty. Eaten at Christmas too!
+  answer_say: The answer! Riga Central Market was built from old zeppelin hangars. That's why the roofs are arched!
+  answer_big: Zeppelin hangars
+  answer_sub: opened as a market in 1930
+  source: Riga Central Market (built from zeppelin hangars, opened 1930), rough prices
+- id: vilnius
+  num: 87
+  name: Lithuania
+  city: Vilnius
+  tease: How many articles are in the constitution of Vilnius's artist republic? Answer at the end!
+  tease_top:
+  - Užupis constitution
+  - How many articles?
+  tease_big: ???
+  hook: Vilnius! Church towers rising like a forest.
+  quests:
+  - title: Wear a hat in the cathedral
+    say:
+    - The white Vilnius Cathedral! I'll stroll in with my hat on.
+    after: A grandma pointed at my hat. It comes off in church!
+  - title: Visit the Republic of Užupis
+    say:
+    - Across the bridge, the artists' "Republic of Užupis"!
+    after: Its constitution hangs on a wall in many languages!
+  - title: Eat cepelinai
+    cost: 6.4
+    say:
+    - Cepelinai, potato dumplings shaped like zeppelins!
+    after: Huge and filling, with lots of sour cream!
+  answer_say: The answer! Užupis's constitution has 41 articles. One says a cat doesn't have to love its owner!
+  answer_big: 41 articles
+  answer_sub: '"independence day" every April 1'
+  source: Constitution of the Republic of Užupis (41 articles), rough 2025 prices
+- id: bled
+  num: 88
+  name: Slovenia
+  city: Bled
+  tease: How many steps lead up to Bled Island's church? Answer at the end!
+  tease_top:
+  - Bled Island church
+  - How many steps?
+  tease_big: ???
+  hook: Bled! A tiny island in the middle of a lake.
+  quests:
+  - title: Eat cream cake by hand
+    say:
+    - Bled's famous cream cake! Pick it up and bite!
+    after: Cream everywhere! You eat it with a fork.
+  - title: Ride a pletna boat
+    say:
+    - A wooden pletna boat to the island!
+    after: The rower stands to row. A job passed down for generations!
+  - title: Ring the wishing bell
+    say:
+    - The island church's wishing bell! Pull the rope, ding!
+    after: Ring it and your wish comes true. Mine's a secret!
+  answer_say: The answer! There are 99 steps up to the island church. Grooms carry their brides up on the wedding day!
+  answer_big: 99 steps
+  answer_sub: grooms carry brides up
+  source: Bled Island church (99 steps, wedding custom), rough prices
+- id: valletta
+  num: 89
+  name: Malta
+  city: Valletta
+  tease: How big is Malta, the EU's smallest country? Answer at the end!
+  tease_top:
+  - Malta
+  - How big?
+  tease_big: ??? km²
+  hook: Valletta! A fortress city of honey-colored stone.
+  quests:
+  - title: Look the wrong way crossing
+    say:
+    - Checking left before crossing. All clear!
+    after: A car honks from the right! In Malta, cars drive on the left!
+  - title: See the noon cannon
+    say:
+    - A cannon fires at noon over the harbor!
+    after: BOOM! It made me jump. They do it daily!
+  - title: Eat a pastizz
+    cost: 1.1
+    say:
+    - A pastizz, flaky pastry filled with ricotta!
+    after: So flaky. Malta's favorite snack!
+  answer_say: The answer! Malta is about 316 km². The smallest country in the European Union!
+  answer_big: about 316 km²
+  answer_sub: the EU's smallest country
+  source: Malta ~316 km², EU's smallest member, rough 2025 prices
+- id: luxembourg
+  num: 90
+  name: Luxembourg
+  city: Luxembourg City
+  tease: What's free for everyone in Luxembourg? Answer at the end!
+  tease_top:
+  - Luxembourg
+  - What's free?
+  tease_big: '?'
+  hook: Luxembourg! A city built over a gorge.
+  quests:
+  - title: Get lost in the casemates
+    say:
+    - Tunnels inside the rock fortress! Any path will do.
+    after: The same tunnel again and again. They once ran 17 km!
+  - title: Ride a train across the border
+    say:
+    - Let's ride the train to the next country!
+    after: I dozed off and I'm already in France. Tiny country!
+  - title: Eat gromperekichelcher
+    cost: 2.1
+    say:
+    - Gromperekichelcher, crispy potato fritters. What a name!
+    after: Dip in apple sauce. Easy to eat, hard to say!
+  answer_say: The answer! In Luxembourg, buses, trains and trams are all free. Since 2020!
+  answer_big: Public transport
+  answer_sub: free nationwide since 2020
+  source: Free nationwide public transport (March 2020), Bock casemates (originally ~17 km), rough prices
+- id: brasov
+  num: 91
+  name: Romania
+  city: Brașov
+  tease: Did "Dracula" really live in Bran Castle? Answer at the end!
+  tease_top:
+  - Dracula's castle
+  - Did he live there?
+  tease_big: '?'
+  hook: Brașov! A storybook town ringed by mountains.
+  quests:
+  - title: Leave trash outside
+    say:
+    - Trash bag outside the door! I'll deal with it tomorrow.
+    after: A bear raided it at night! Bears come into town here.
+  - title: Visit Bran Castle
+    say:
+    - Bran Castle with its pointy towers! Spooky!
+    after: Cozy inside. A queen once lived here!
+  - title: Eat sarmale
+    cost: 5.7
+    say:
+    - Sarmale, meat wrapped in cabbage leaves!
+    after: Served with sour cream and polenta!
+  answer_say: The answer! There's no proof the real Vlad III lived here. It's famous for looking like the novel's castle!
+  answer_big: 'No'
+  answer_sub: it just looks like the novel's castle
+  source: Bran Castle (no evidence Vlad III lived there; Queen Marie did), Brașov bears, rough prices
+- id: sofia
+  num: 92
+  name: Bulgaria
+  city: Sofia
+  tease: What does a nod mean in Bulgaria? Answer at the end!
+  tease_top:
+  - Nodding in Bulgaria
+  - What does it mean?
+  tease_big: '?'
+  hook: Sofia! An old city at the foot of a mountain.
+  quests:
+  - title: Use flash in the cathedral
+    say:
+    - Golden-domed Alexander Nevsky Cathedral! Flash on, click!
+    after: The caretaker waved no. No flash inside!
+  - title: Eat tarator
+    cost: 2.9
+    say:
+    - Tarator, cold yogurt and cucumber soup!
+    after: Cool and tangy. Bulgarian yogurt is famous!
+  - title: Fill up at the hot spring tap
+    say:
+    - Warm mineral water from a street tap!
+    after: Locals line up with jugs. It's free!
+  answer_say: The answer! In Bulgaria, a nod means "no" and a shake means "yes". Confusing!
+  answer_big: It means no
+  answer_sub: a head shake means "yes"
+  source: Bulgarian head gestures, Sofia's public mineral springs, rough prices
+- id: belgrade
+  num: 93
+  name: Serbia
+  city: Belgrade
+  tease: How much are ten ćevapi in Belgrade, in US dollars? Answer at the end!
+  tease_top:
+  - 10 ćevapi, Belgrade
+  - How much?
+  tease_big: $???
+  hook: Belgrade! City of the Sava and the Danube.
+  quests:
+  - title: Toast without eye contact
+    say:
+    - Cheers! Eyes on my glass, clink!
+    after: Everyone laughed. You must look people in the eye!
+  - title: Visit Kalemegdan Fortress
+    say:
+    - A fortress where two rivers meet!
+    after: Both rivers in one view. A sunset spot!
+  - title: Eat ćevapi
+    cost: 6.4
+    say:
+    - Ten ćevapi, little grilled meat fingers!
+    after: Stuffed in bread with onions. So smoky!
+  answer_say: The answer! Ten ćevapi in Belgrade are around 700 dinars. About six fifty!
+  answer_big: about $6.50
+  answer_sub: around 700 RSD ($1 ≈ 107 RSD)
+  source: Rough 2025 Belgrade prices, $1 ≈ 107 RSD
+- id: bratislava
+  num: 94
+  name: Slovakia
+  city: Bratislava
+  tease: How many countries does Bratislava border? Answer at the end!
+  tease_top:
+  - Bratislava
+  - Borders how many countries?
+  tease_big: '?'
+  hook: Bratislava! A small capital on the Danube.
+  quests:
+  - title: Walk without looking down
+    say:
+    - Old town stroll! Eyes straight ahead.
+    after: A bronze man peeking out of a manhole! Nearly tripped.
+  - title: Visit Bratislava Castle
+    say:
+    - A white square castle on the hill, like an upside-down table!
+    after: The Danube from the castle walls!
+  - title: Eat bryndzové halušky
+    cost: 5.0
+    say:
+    - Potato dumplings with sheep cheese and bacon!
+    after: Creamy and rich. Slovakia's national dish!
+  answer_say: The answer! Bratislava borders two countries, Austria and Hungary. The only capital like that!
+  answer_big: 2 countries
+  answer_sub: Austria and Hungary
+  source: Bratislava borders Austria and Hungary (the only capital bordering two countries), rough prices
+- id: ohrid
+  num: 95
+  name: North Macedonia
+  city: Ohrid
+  tease: How old is Lake Ohrid? Answer at the end!
+  tease_top:
+  - Lake Ohrid
+  - How old?
+  tease_big: ???
+  hook: Ohrid! A hillside town by the lake.
+  quests:
+  - title: Fish for trout
+    say:
+    - A crystal lake! Let's cast for trout!
+    after: It's a protected fish. No catching!
+  - title: See the clifftop church
+    say:
+    - Little St John at Kaneo church on the lakeside cliff!
+    after: Exactly like a postcard. The water is clear!
+  - title: Eat tavče gravče
+    cost: 4.3
+    say:
+    - Tavče gravče, beans baked in a clay pot!
+    after: A hint of paprika. The national dish!
+  answer_say: The answer! Lake Ohrid is over a million years old. One of the oldest lakes in Europe!
+  answer_big: over a million years
+  answer_sub: one of Europe's oldest lakes
+  source: UNESCO and research (1M+ years old), protected Ohrid trout, rough prices
+- id: baku
+  num: 96
+  name: Azerbaijan
+  city: Baku
+  tease: Why is Azerbaijan called the Land of Fire? Answer at the end!
+  tease_top:
+  - Azerbaijan
+  - Why "Land of Fire"?
+  tease_big: '?'
+  hook: Baku! A windy city on the Caspian Sea.
+  quests:
+  - title: Throw away leftover bread
+    say:
+    - Leftover bread, into the trash!
+    after: My host gasped! Bread is sacred. You don't throw it away.
+  - title: See the Flame Towers
+    say:
+    - Three flame-shaped towers! At night they flicker like fire.
+    after: The whole building is a screen. Looks like real fire!
+  - title: Drink tea with jam
+    cost: 1.1
+    say:
+    - Black tea in a pear-shaped glass, with jam instead of sugar!
+    after: A bite of jam, a sip of tea. Sweet!
+  answer_say: The answer! Natural gas seeps from the ground, and a hillside burns nonstop. The Land of Fire!
+  answer_big: Gas from the ground
+  answer_sub: Yanar Dag, the burning hillside
+  source: Yanar Dag natural gas fire, rough 2025 prices
+- id: yerevan
+  num: 97
+  name: Armenia
+  city: Yerevan
+  tease: Why are Yerevan's buildings pink? Answer at the end!
+  tease_top:
+  - Yerevan
+  - Why pink?
+  tease_big: '?'
+  hook: Yerevan! The whole city glows pink.
+  quests:
+  - title: Look for a bus to Mount Ararat
+    say:
+    - Giant snowy Mount Ararat outside! Let's take a bus there.
+    after: It's across the border in Türkiye. Look, don't go!
+  - title: Climb the Cascade
+    say:
+    - The Cascade, a giant white stairway! To the top!
+    after: On clear days, the snowy peak beyond the city!
+  - title: Watch lavash baking
+    cost: 1.4
+    say:
+    - Thin bread slapped onto the wall of an underground oven!
+    after: Paper-thin lavash. It's on UNESCO's heritage list!
+  answer_say: The answer! Yerevan is built from pink volcanic tuff stone. Its nickname is the Pink City!
+  answer_big: Pink volcanic stone
+  answer_sub: 'nickname: the Pink City'
+  source: Yerevan's pink tuff architecture, lavash on UNESCO list (2014), rough prices
+- id: tunis
+  num: 98
+  name: Tunisia
+  city: Tunis
+  tease: Which famous movie was filmed in Tunisia's desert? Answer at the end!
+  tease_top:
+  - Tunisia's desert
+  - Which movie?
+  tease_big: '?'
+  hook: Tunis! Home of ancient Carthage.
+  quests:
+  - title: Pay the first price
+    say:
+    - A pretty plate in the medina market! I'll pay the first price.
+    after: The next person paid half! Haggling is normal here.
+  - title: Visit Sidi Bou Said
+    say:
+    - Sidi Bou Said, white walls and blue doors!
+    after: The Mediterranean sparkles, same blue as the doors!
+  - title: Eat a brik
+    cost: 2.9
+    say:
+    - A brik, a whole egg in thin fried pastry!
+    after: Bite in and the yolk runs. Careful!
+  answer_say: The answer! Tunisia's desert villages were filmed as Tatooine in Star Wars. The name comes from a nearby town!
+  answer_big: Star Wars
+  answer_sub: filmed as Tatooine
+  source: Star Wars Tatooine sets in Tunisia (Matmata, Tozeur; named after Tataouine), rough prices
+- id: addisababa
+  num: 99
+  name: Ethiopia
+  city: Addis Ababa
+  tease: How many months are in the Ethiopian calendar? Answer at the end!
+  tease_top:
+  - Ethiopian calendar
+  - How many months?
+  tease_big: ???
+  hook: Addis Ababa! Coffee's homeland.
+  quests:
+  - title: Leave after one cup
+    say:
+    - A coffee ceremony! One cup done, time to go?
+    after: Everyone looked sad. You usually stay for three rounds!
+  - title: Eat injera
+    cost: 2.9
+    say:
+    - Injera, a sour spongy bread, piled with stews!
+    after: Tear it and scoop. No spoon needed!
+  - title: See Lucy at the museum
+    say:
+    - Lucy, a 3.2-million-year-old human ancestor!
+    after: Only about a meter tall. Tiny, but a legend!
+  answer_say: The answer! The Ethiopian calendar has 13 months. The last one is only 5 or 6 days long!
+  answer_big: 13 months
+  answer_sub: last month is 5-6 days
+  source: Ethiopian calendar (12 × 30 days + 5-6), Lucy at the National Museum, rough prices
+- id: uyuni
+  num: 100
+  name: Bolivia
+  city: Uyuni
+  tease: How big is Bolivia's Uyuni salt flat? Answer at the end!
+  tease_top:
+  - Uyuni salt flat
+  - How big?
+  tease_big: ??? km²
+  hook: Uyuni! The ground is all white salt.
+  quests:
+  - title: Visit the salt flat without sunglasses
+    say:
+    - An endless white salt flat! I left my sunglasses at the hotel.
+    after: Too bright to open my eyes! The glare is fierce.
+  - title: Take mirror photos
+    say:
+    - After rain, the salt flat turns into a mirror!
+    after: Like walking on the sky. Only in the rainy season!
+  - title: Sleep in a salt hotel
+    say:
+    - A hotel where walls and beds are made of salt blocks!
+    after: Don't lick the walls, they said. Probably salty!
+  answer_say: The answer! The Uyuni salt flat covers about 10,000 km². The biggest salt flat in the world!
+  answer_big: about 10,000 km²
+  answer_sub: the world's largest salt flat
+  source: Salar de Uyuni ~10,582 km², rough prices
+- id: quito
+  num: 101
+  name: Ecuador
+  city: Quito
+  tease: Is Quito's famous equator line really on the equator? Answer at the end!
+  tease_top:
+  - The equator monument
+  - On the real equator?
+  tease_big: '?'
+  hook: Quito! A city near the middle of the world.
+  quests:
+  - title: Balance an egg on the equator
+    say:
+    - They say eggs stand up on the equator. Let's try!
+    after: It rolled away. The equator doesn't make eggs stand!
+  - title: Ride the TelefériQo
+    say:
+    - A cable car up to a lookout about 4,000 m high!
+    after: Clouds below my feet! A row of volcanoes!
+  - title: Eat locro de papa
+    cost: 1.4
+    say:
+    - Locro de papa, a potato soup topped with avocado!
+    after: Melted cheese, so cozy. Perfect up in the mountains!
+  answer_say: The answer! The famous equator monument line is about 240 m off the real equator. An old measuring error!
+  answer_big: About 240 m off
+  answer_sub: measured again with GPS
+  source: Mitad del Mundo monument (~240 m from the true equator), rough prices
+- id: cartagena
+  num: 102
+  name: Colombia
+  city: Cartagena
+  tease: Where does Colombia rank in world coffee production? Answer at the end!
+  tease_top:
+  - Colombian coffee
+  - World rank?
+  tease_big: '#?'
+  hook: Cartagena! A walled city on the Caribbean.
+  quests:
+  - title: Photograph the fruit ladies
+    say:
+    - Fruit sellers in bright dresses! Click!
+    after: She held out her hand. A tip is expected for photos!
+  - title: Walk the walled city
+    say:
+    - Balconies overflowing with flowers! Walls wrap the town.
+    after: A cool breeze on the walls at sunset!
+  - title: Eat an arepa
+    cost: 1.1
+    say:
+    - An arepa, fried corn dough with an egg inside!
+    after: Crispy outside, gooey yolk inside!
+  answer_say: The answer! Colombia is one of the world's top 3 coffee producers, famous for arabica!
+  answer_big: top 3
+  answer_sub: with Brazil and Vietnam
+  source: International Coffee Organization data (Colombia ~3rd), rough prices
+- id: antigua
+  num: 103
+  name: Guatemala
+  city: Antigua
+  tease: How many volcanoes surround Antigua, Guatemala? Answer at the end!
+  tease_top:
+  - Antigua
+  - How many volcanoes?
+  tease_big: '?'
+  hook: Antigua! A colorful old town under volcanoes.
+  quests:
+  - title: Wait for a bus without waving
+    say:
+    - A colorful chicken bus is coming! I'll just wait at the stop.
+    after: It zoomed past! You have to wave it down.
+  - title: Watch a volcano
+    say:
+    - Smoke puffing from Fuego volcano in the distance!
+    after: At night, red lava glows. It's active!
+  - title: Drink Guatemalan coffee
+    cost: 2.1
+    say:
+    - A cup of coffee grown in volcanic soil!
+    after: Hints of chocolate. Rich and smooth!
+  answer_say: The answer! Antigua is surrounded by three volcanoes, and Fuego is still active!
+  answer_big: 3 volcanoes
+  answer_sub: Agua, Fuego, Acatenango
+  source: Volcanoes around Antigua (Agua, Fuego, Acatenango), rough prices
+- id: sanjose
+  num: 104
+  name: Costa Rica
+  city: San José
+  tease: What doesn't Costa Rica have that most countries do? Answer at the end!
+  tease_top:
+  - Costa Rica
+  - What's missing?
+  tease_big: '?'
+  hook: San José! A land of jungles and volcanoes.
+  quests:
+  - title: Touch a sloth
+    say:
+    - A sloth hanging in a tree! Maybe a little pet?
+    after: The guide stopped me. Never touch wild animals!
+  - title: Cross a cloud forest bridge
+    say:
+    - A hanging bridge over the cloud forest! Treetops below me.
+    after: A green bird zips through the mist!
+  - title: Eat gallo pinto
+    cost: 4.3
+    say:
+    - Gallo pinto, rice and black beans fried together! Breakfast!
+    after: Served with eggs and fried plantains!
+  answer_say: The answer! Costa Rica has no army. It abolished it in 1948 and spent the money on schools!
+  answer_big: An army
+  answer_sub: abolished in 1948
+  source: Costa Rica abolished its army (1948, 1949 constitution), rough prices
+- id: montevideo
+  num: 105
+  name: Uruguay
+  city: Montevideo
+  tease: What year did Uruguay host the first World Cup? Answer at the end!
+  tease_top:
+  - Uruguay's first World Cup
+  - What year?
+  tease_big: ????
+  hook: Montevideo! A city on a river as wide as a sea.
+  quests:
+  - title: Go swimming in July
+    say:
+    - It's July, so it's summer! Beach swim time!
+    after: Brrr! In the Southern Hemisphere, July is winter.
+  - title: Walk the Rambla
+    say:
+    - La Rambla, a seaside walk over 20 km long!
+    after: Everyone walks with a mate thermos under their arm!
+  - title: Eat a chivito
+    cost: 8.6
+    say:
+    - A chivito, a sandwich with steak, ham, cheese and egg!
+    after: Too thick for my mouth! Uruguay's national sandwich.
+  answer_say: The answer! The first World Cup was in Uruguay in 1930, and Uruguay won!
+  answer_big: '1930'
+  answer_sub: host Uruguay won
+  source: FIFA (1930 World Cup in Uruguay), rough prices
+- id: accra
+  num: 106
+  name: Ghana
+  city: Accra
+  tease: Where does Ghana rank in world cocoa production? Answer at the end!
+  tease_top:
+  - Ghana's cocoa
+  - World rank?
+  tease_big: '#?'
+  hook: Accra! Where chocolate's beans grow.
+  quests:
+  - title: Pay with my left hand
+    say:
+    - Bought mangoes at the market! Here's the money, left hand.
+    after: Her face froze. The right hand is the polite one!
+  - title: Watch a drum show
+    say:
+    - Drums on the beach! Everyone's dancing.
+    after: I joined in. The rhythm takes over!
+  - title: Eat jollof rice
+    cost: 2.9
+    say:
+    - Jollof rice, cooked in spicy tomato sauce!
+    after: Spicy and rich. Every West African country says theirs is best!
+  answer_say: The answer! Ghana is the world's 2nd biggest cocoa producer!
+  answer_big: 2nd in the world
+  answer_sub: Côte d'Ivoire is 1st
+  source: International Cocoa Organization (Ghana 2nd), rough prices
+- id: dakar
+  num: 107
+  name: Senegal
+  city: Dakar
+  tease: How tall is Dakar's giant monument? Answer at the end!
+  tease_top:
+  - Dakar's giant statue
+  - How tall?
+  tease_big: ??? m
+  hook: Dakar! At the western tip of mainland Africa.
+  quests:
+  - title: Eat from the middle of the shared plate
+    say:
+    - One big shared platter! I'll grab from the tasty middle!
+    after: Everyone laughed. You eat only from your side!
+  - title: See the giant monument
+    say:
+    - A giant bronze statue on a hill! Enormous!
+    after: Taller than the Statue of Liberty. Africa's tallest!
+  - title: Eat thieboudienne
+    cost: 2.9
+    say:
+    - Thieboudienne, tomato rice with fish and vegetables!
+    after: Senegal's national dish. The crispy bottom is the best!
+  answer_say: The answer! The African Renaissance Monument is about 49 m tall. The tallest statue in Africa!
+  answer_big: about 49 m
+  answer_sub: taller than the Statue of Liberty
+  source: African Renaissance Monument (~49 m, 2010), rough prices
+- id: portlouis
+  num: 108
+  name: Mauritius
+  city: Port Louis
+  tease: Which extinct bird lived only on Mauritius? Answer at the end!
+  tease_top:
+  - Only on Mauritius
+  - Which extinct bird?
+  tease_big: '?'
+  hook: Mauritius! A gem in the Indian Ocean.
+  quests:
+  - title: Stand on coral
+    say:
+    - Tired from snorkeling. I'll rest standing on the coral.
+    after: No! Coral is alive, and stepping on it kills it.
+  - title: See the underwater waterfall
+    say:
+    - From the air, it looks like a waterfall under the sea!
+    after: It's actually an illusion made by flowing sand!
+  - title: Eat dholl puri
+    cost: 1.1
+    say:
+    - Dholl puri, thin lentil flatbread wrapped around curry!
+    after: Soft and savory. A Mauritian street snack!
+  answer_say: The answer! The dodo lived only on Mauritius. It vanished in the 1600s!
+  answer_big: The dodo
+  answer_sub: extinct in the 1600s
+  source: Dodo (endemic to Mauritius, extinct 17th century), rough prices
+- id: kasane
+  num: 109
+  name: Botswana
+  city: Kasane
+  tease: How many elephants live in Botswana? Answer at the end!
+  tease_top:
+  - Botswana's elephants
+  - How many?
+  tease_big: ???
+  hook: Kasane! Gateway to elephant country.
+  quests:
+  - title: Stand up in the safari jeep
+    say:
+    - An elephant herd! I'll stand up to see better.
+    after: The guide said sit. Standing up startles the animals!
+  - title: Take a river safari
+    say:
+    - A boat safari on the Chobe River! A hippo yawns.
+    after: Elephants swimming across, trunks up like snorkels!
+  - title: Eat seswaa
+    cost: 4.3
+    say:
+    - Seswaa, slow-boiled shredded beef!
+    after: With maize porridge. A celebration dish!
+  answer_say: The answer! Botswana has about 130,000 elephants. The most in the world!
+  answer_big: about 130,000
+  answer_sub: world's largest elephant population
+  source: Botswana elephant population (~130,000, aerial surveys), rough prices
+- id: kigali
+  num: 110
+  name: Rwanda
+  city: Kigali
+  tease: What do Rwandans do on the last Saturday of every month? Answer at the end!
+  tease_top:
+  - Rwanda, last Saturday
+  - What happens?
+  tease_big: '?'
+  hook: Kigali! Called Africa's cleanest city.
+  quests:
+  - title: Get close to a gorilla
+    say:
+    - A mountain gorilla in the forest! One step closer!
+    after: The guide said stop. Stay at least 7 m away!
+  - title: Walk the clean streets
+    say:
+    - Walking around Kigali, and there's no litter anywhere!
+    after: Green trees on every hill. The land of a thousand hills!
+  - title: Drink Rwandan coffee
+    cost: 1.4
+    say:
+    - A cup of coffee grown on Rwanda's hills!
+    after: Fruity and bright!
+  answer_say: The answer! On the last Saturday of each month, Rwandans clean up together. It's called Umuganda!
+  answer_big: A national cleanup
+  answer_sub: Umuganda
+  source: Rwanda's Umuganda (last Saturday monthly), 7 m gorilla distance rule, rough prices
+- id: bishkek
+  num: 111
+  name: Kyrgyzstan
+  city: Bishkek
+  tease: Does Kyrgyzstan's Lake Issyk-Kul freeze in winter? Answer at the end!
+  tease_top:
+  - Lake Issyk-Kul
+  - Does it freeze?
+  tease_big: '?'
+  hook: Bishkek! A country that's 90% mountains.
+  quests:
+  - title: Wave at a golden eagle
+    say:
+    - A golden eagle on a hunter's arm! I wave like crazy.
+    after: It flared its wings! Sudden moves scare it.
+  - title: Visit Lake Issyk-Kul
+    say:
+    - Lake Issyk-Kul, a huge lake ringed by snowy peaks!
+    after: It goes on forever, like a sea!
+  - title: Eat lagman
+    cost: 2.9
+    say:
+    - Lagman, hand-pulled noodles with stir-fried meat!
+    after: So chewy. A Silk Road noodle!
+  answer_say: The answer! Lake Issyk-Kul never freezes, even in winter. Its name means "warm lake"!
+  answer_big: It never freezes
+  answer_sub: the name means "warm lake"
+  source: 'Lake Issyk-Kul (doesn''t freeze: salty and deep), rough prices'
+- id: manama
+  num: 112
+  name: Bahrain
+  city: Manama
+  tease: How old is Bahrain's Tree of Life? Answer at the end!
+  tease_top:
+  - Tree of Life
+  - How old?
+  tease_big: ???
+  hook: Manama! An island nation in the Gulf.
+  quests:
+  - title: Drink water in public during Ramadan
+    say:
+    - So hot! Gulping water in the middle of the street!
+    after: During Ramadan, don't eat or drink in public by day!
+  - title: See the Tree of Life
+    say:
+    - One big tree standing alone in the desert!
+    after: Where it gets water is still a mystery!
+  - title: Visit a pearl shop
+    say:
+    - A shop of pearls from Bahrain's sea! Sparkling.
+    after: Divers once gathered them by hand. It's a UNESCO site!
+  answer_say: The answer! The Tree of Life is about 400 years old, in a desert with almost no rain!
+  answer_big: about 400 years
+  answer_sub: alone in the desert
+  source: Bahrain's Tree of Life (~400 years), Pearling Path UNESCO (2012), rough prices
+- id: boracay
+  num: 113
+  name: Philippines
+  city: Boracay
+  tease: How long is Boracay's White Beach? Answer at the end!
+  tease_top:
+  - Boracay's White Beach
+  - How long?
+  tease_big: ??? km
+  hook: Boracay! Sand as white as snow.
+  quests:
+  - title: Build a sandcastle
+    say:
+    - White sand! Time to build a giant sandcastle!
+    after: Beach patrol came. Sandcastles are banned here!
+  - title: Ride a paraw sailboat
+    say:
+    - A paraw sailboat with outriggers! Into the sunset!
+    after: Orange sky, sparkling sea!
+  - title: Drink a mango shake
+    cost: 1.8
+    say:
+    - Boracay's famous mango shake! Large, please!
+    after: Like a whole mango in a cup. So thick!
+  answer_say: The answer! Boracay's White Beach is about 4 km long, with sand as fine as flour!
+  answer_big: about 4 km
+  answer_sub: sand as fine as flour
+  source: Boracay White Beach ~4 km, 2019 sandcastle ban, rough prices
+- id: yogyakarta
+  num: 114
+  name: Indonesia
+  city: Yogyakarta
+  tease: How many Buddha statues does Borobudur have? Answer at the end!
+  tease_top:
+  - Borobudur
+  - How many Buddhas?
+  tease_big: ???
+  hook: Yogyakarta! A city of temples and volcanoes.
+  quests:
+  - title: Climb straight to the top
+    say:
+    - Borobudur! Straight up to the top!
+    after: Blocked! The top has a daily limit and special sandals.
+  - title: See sunrise over the temple
+    say:
+    - The sun rises over misty jungle, with volcanoes beyond!
+    after: Light streams between bell-shaped stupas. Magical!
+  - title: Eat gudeg
+    cost: 1.4
+    say:
+    - Gudeg, young jackfruit stewed sweet!
+    after: Sweet and tender. Yogya's signature dish!
+  answer_say: The answer! Borobudur has 504 Buddha statues. The largest Buddhist temple in the world!
+  answer_big: 504 statues
+  answer_sub: world's largest Buddhist temple
+  source: UNESCO Borobudur (504 Buddha statues), 2023 upper-level limits, rough prices

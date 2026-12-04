@@ -83,5 +83,10 @@
     "job": "dentist",
     "at": "20261129-235240",
     "video_id": "make:Accepted"
+  },
+  {
+    "job": "pharmacist",
+    "at": "20261204-235238",
+    "video_id": "make:Accepted"
   }
 ]

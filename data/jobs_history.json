@@ -173,5 +173,10 @@
     "job": "insurance_agent",
     "at": "20261205-142818",
     "video_id": "make:Accepted"
+  },
+  {
+    "job": "tour_guide",
+    "at": "20261205-225244",
+    "video_id": "make:Accepted"
   }
 ]

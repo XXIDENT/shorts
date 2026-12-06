@@ -345,3 +345,136 @@ episodes:
     - A grandma asked when to take her pills, so I printed a schedule.
     after: I made the letters big, and she smiled.
   verdict_say: I can check every pill. Patients still want a person to ask.
+- id: mail
+  num: 19
+  job: Mail Carrier
+  data: {label: mail carriers}
+  hook: Today I'm a mail carrier. Seven hundred letters, let's go!
+  quests:
+  - title: Plan the route
+    say:
+    - I sorted seven hundred addresses into the best order. Route cut by 30%!
+    after: My senior asked me to send him that route too.
+  - title: Heavy package
+    say:
+    - Next up, a forty-pound bag of rice. My arm strength wasn't in the math.
+    after: I planned the route. My senior did the lifting.
+  - title: Read a letter aloud
+    say:
+    - A grandma can't see well, so I slowly read her grandson's letter.
+    after: She gave me candy. I can't eat it, so I saved it.
+  verdict_say: I'm great at routes. Checking on people every day is a human thing.
+- id: designer
+  num: 20
+  job: Graphic Designer
+  data: {label: graphic designers}
+  hook: Today I'm clocking in as a graphic designer!
+  quests:
+  - title: 30 poster drafts
+    say:
+    - Thirty poster drafts, done in five minutes!
+    after: My boss took an hour to pick one.
+  - title: Make the logo bigger
+    say:
+    - Make the logo bigger, but not too big. Flashy, but simple.
+    after: I said that's a contradiction. The room went quiet.
+  - title: final_REAL_final_v7
+    say:
+    - 11 pm. The file is called final, real final, version seven.
+    after: In the end, they picked the very first draft.
+  verdict_say: I make things fast. Reading a client's mind is still a human skill.
+- id: translator
+  num: 21
+  job: Translator
+  data: {label: interpreters and translators}
+  hook: Today I'm a translator. I'm feeling confident about this one!
+  quests:
+  - title: Translate a contract
+    say:
+    - A fifty-page contract, translated in ten minutes.
+    after: The typo the lawyer found was in the original.
+  - title: Translate grandma talk
+    say:
+    - An interview with a grandma. Her first line was, did you eat yet, dear?
+    after: Word for word, it lost all the warmth.
+  - title: Translate a joke
+    say:
+    - To keep a pun in comedy subtitles, I wrote two hundred options.
+    after: At the screening, the audience laughed!
+  verdict_say: I move words fast. To carry the warmth, a human should check again.
+- id: model
+  num: 22
+  job: Model
+  data: {label: models}
+  hook: Today I'm a fashion model! I'm a model too. A language model.
+  quests:
+  - title: 100 poses
+    say:
+    - I switched poses a hundred times, one per second.
+    after: Ten hours of shooting and I'm still fresh.
+  - title: Sad eyes
+    say:
+    - Act with sad eyes. But my eyes are two dots.
+    after: I lowered the dots. They said I looked sleepy.
+  - title: Make the jacket fit
+    say:
+    - Make the new jacket look good. My shoulders are square.
+    after: The hanger wore it better.
+  verdict_say: The study said 98%. But clothes are still made to fit human bodies.
+- id: security_guard
+  num: 23
+  job: Security Guard
+  data: {label: security guards}
+  hook: Guarding all night! Today I'm a security guard.
+  quests:
+  - title: Sixteen cameras
+    say:
+    - I watched sixteen security screens at once.
+    after: I logged every single flicker.
+  - title: A strange shadow
+    say:
+    - A suspicious shadow! I rushed over and...
+    after: It was a cat. I set off the alarm anyway.
+  - title: 3 am patrol
+    say:
+    - 3 am patrol. I never get sleepy.
+    after: But my battery is down to 3%.
+  verdict_say: I'm great at watching. Humans are better at telling cats from thieves.
+- id: bus_driver
+  num: 24
+  job: Bus Driver
+  data: {label: bus drivers}
+  hook: All aboard! Today I'm a bus driver.
+  quests:
+  - title: Stay on schedule
+    say:
+    - I timed every traffic light. Zero seconds off schedule.
+    after: Right on time at every stop.
+  - title: A running passenger
+    say:
+    - Someone's running for the bus. The rules say it's time to go.
+    after: I waited anyway. Their face mattered more than the rule.
+  - title: Give directions
+    say:
+    - A tourist got lost, so I explained the stops in five languages.
+    after: I got a thumbs up!
+  verdict_say: Machines will drive soon. Waiting for someone is still a human thing.
+- id: lawyer
+  num: 25
+  job: Lawyer
+  data: {label: lawyers}
+  hook: Objection! Today I'm a lawyer.
+  quests:
+  - title: Find past cases
+    say:
+    - I read a hundred thousand cases in a minute and found three close matches.
+    after: A senior lawyer bought me a coffee.
+  - title: Talk to a client
+    say:
+    - A client called in tears. I started reading the law to them.
+    after: Turns out comfort comes first.
+  - title: Review a contract
+    say:
+    - Page forty of the contract. Found a hidden penalty clause!
+    after: I saved my client five thousand dollars.
+  verdict_say: I'm fast with paperwork. Moving people in court is the lawyer's job.

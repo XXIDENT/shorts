@@ -34,8 +34,8 @@ TRIP_HOURS = (9, 21)
 OUTROS = ["다음 여행지는 댓글로 정해 줘! 구독이랑 좋아요도 꾹!",
           "다음엔 어느 나라 갈까? 댓글로 추천해 줘! 구독, 좋아요 부탁해!",
           "너는 이 퀘스트 성공할 수 있어? 댓글로 알려 줘! 구독이랑 좋아요도!"]
-TITLES = ["AI 로봇이 {c}에서 살아남기 #Shorts", "{c} 가면 꼭 해 봐야 할 것 #Shorts",
-          "{c}에서 이거 하면 안 돼?! #Shorts", "모니의 {c} 여행 퀘스트 #Shorts"]
+# 제목: 편마다 그 편의 질문(tease)이나 실패 퀘스트로 만든다(고정 문구 반복 금지, 2026-11-30 진단).
+TITLES = ["{tease} #Shorts", "{c}에서 이거 하면 안 돼?! #Shorts", "{c}에서 '{fail}' 했다가 생긴 일 #Shorts"]
 SHORT_OUTROS = ["다음 나라는 어디로 갈까? 댓글로 골라 주고 구독!", "너라면 이 퀘스트 성공했을까? 댓글로! 구독도 꾹!",
                 "가 본 나라 있으면 댓글로 알려 줘! 구독도!"]
 if L.EN:
@@ -45,8 +45,7 @@ if L.EN:
     OUTROS = ["Where should I go next? Tell me in the comments, and hit subscribe!",
               "Pick my next country in the comments! Like and subscribe!",
               "Could you pass these quests? Comment below, and subscribe for more!"]
-    TITLES = ["A robot tries to survive in {c} #Shorts", "Things you must try in {c} #Shorts",
-              "Don't do this in {c}! #Shorts", "Moni's {c} travel quest #Shorts"]
+    TITLES = ["{tease} #Shorts", "Don't do this in {c}?! #Shorts", "I tried \"{fail}\" in {c}. Big mistake? #Shorts"]
 
 
 def load_trips() -> list[dict]:
@@ -79,18 +78,27 @@ def build_segments(ep: dict, seed: int) -> list[Seg]:
             segs.append(Seg("say", line, i))
         segs.append(Seg("result", q["after"], i))
     if J.CUT:   # 20초 편집: 정답만 짧게
-        ans = ep["answer_big"].replace("about ", "")
-        segs.append(Seg("data", f"The answer: about {ans}!" if L.EN else f"정답! {ep['answer_big'].replace('~', '에서 ')}!"))
+        # 영어 정답은 answer_big 그대로("about $6.50", "Bikes win!"). 예전엔 "about"을 늘 붙여서 "about No!"처럼 나왔다
+        segs.append(Seg("data", f"The answer: {ep['answer_big'].rstrip('!')}!" if L.EN else f"정답! {ep['answer_big'].replace('~', '에서 ')}!"))
     else:
         segs.append(Seg("data", ep["answer_say"]))
     segs.append(Seg("outro", rnd.choice(SHORT_OUTROS) if J.CUT else (ep.get("outro") or rnd.choice(OUTROS))))
     return segs
 
 
+def auto_title(ep: dict, c: str) -> str:
+    qs = ep["quests"]
+    fail = next((q for q in qs if q.get("result") == "fail"), qs[-1])["title"]
+    tease = ep.get("tease", "").replace(L.t("answer_end"), "").strip() or f"{c}?"
+    if L.EN and c in ("USA", "UAE", "Philippines", "Netherlands"):
+        c = "the " + c
+    return TITLES[ep["num"] % len(TITLES)].format(c=c, fail=fail, tease=tease)
+
+
 def metadata(ep: dict, seed: int) -> dict:
     rnd = random.Random(seed)
     c = ep["name"]
-    title = (ep.get("title_en") if L.EN else ep.get("title")) or TITLES[ep["num"] % len(TITLES)].format(c=c)
+    title = (ep.get("title_en") if L.EN else ep.get("title")) or auto_title(ep, c)
     lines = [L.t("quest_line", i=i + 1, title=q["title"], res=L.t(q["result"])) for i, q in enumerate(ep["quests"])]
     if L.EN:
         desc = (f"Moni's World Trip #{ep['num']:02d}: {c} {ep.get('city', '')}".strip() + "\n\n" + "\n".join(lines)
@@ -249,7 +257,7 @@ def main(argv: list[str] | None = None) -> int:
     ep = next(t for t in trips if t["id"] == args.trip) if args.trip else pick(trips, history)
     if ep is None:
         print("[trip] 남은 여행 대본이 없어요. config/trips.yaml에 나라를 추가하세요.")
-        return 0
+        return 1   # 실패로 끝내야 실패 이슈(알림)가 생긴다
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
     seed = (ep["num"] * 6007 + len(history)) & 0xFFFF
     if J.CUT:

@@ -123,5 +123,10 @@
     "trip": "uae",
     "at": "20261127-095320",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "bali",
+    "at": "20261208-050825",
+    "video_id": "make:Accepted"
   }
 ]

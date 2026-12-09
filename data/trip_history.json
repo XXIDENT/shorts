@@ -128,5 +128,10 @@
     "trip": "bali",
     "at": "20261208-050825",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "cebu",
+    "at": "20261209-025242",
+    "video_id": "make:Accepted"
   }
 ]

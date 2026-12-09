@@ -73,5 +73,10 @@
     "trip": "canada",
     "at": "20261129-015306",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "usa",
+    "at": "20261209-024347",
+    "video_id": "make:Accepted"
   }
 ]

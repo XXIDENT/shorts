@@ -133,5 +133,10 @@
     "trip": "cebu",
     "at": "20261209-025242",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "prague",
+    "at": "20261211-025242",
+    "video_id": "make:Accepted"
   }
 ]

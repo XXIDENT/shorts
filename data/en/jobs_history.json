@@ -103,5 +103,10 @@
     "job": "translator",
     "at": "20261211-001857",
     "video_id": "make:Accepted"
+  },
+  {
+    "job": "model",
+    "at": "20261213-011642",
+    "video_id": "make:Accepted"
   }
 ]

@@ -138,5 +138,10 @@
     "trip": "prague",
     "at": "20261211-025242",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "vienna",
+    "at": "20261213-025238",
+    "video_id": "make:Accepted"
   }
 ]

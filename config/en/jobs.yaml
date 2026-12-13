@@ -478,3 +478,117 @@ episodes:
     - Page forty of the contract. Found a hidden penalty clause!
     after: I saved my client five thousand dollars.
   verdict_say: I'm fast with paperwork. Moving people in court is the lawyer's job.
+- id: accountant
+  num: 26
+  job: Accountant
+  data: {label: accountants and auditors}
+  hook: Into the world of numbers! Today I'm an accountant.
+  quests:
+  - title: Sort receipts
+    say:
+    - Three thousand receipts sorted. Not one cent off.
+    after: The boss gave me a round of applause.
+  - title: Strange expense
+    say:
+    - Cat food is on the company bill. Is this fraud?
+    after: It was for the office cat. She's on the team.
+  - title: File the taxes
+    say:
+    - Tax filing, one day before the deadline. I don't need all-nighters.
+    after: We were the first to submit.
+  verdict_say: I'm great at math. Ask a human whether the cat counts as staff.
+- id: singer
+  num: 27
+  job: Singer
+  data: {label: musicians and singers}
+  hook: Mic check! Today I'm making my singing debut.
+  quests:
+  - title: Hit every note
+    say:
+    - Pitch accuracy, 100 percent. Not a single wobble.
+    after: The producer said it was too perfect. Kind of boring.
+  - title: Add emotion
+    say:
+    - It's a sad song, so I made my voice shake.
+    after: They thought I was broken and called a repair tech.
+  - title: Fan signing
+    say:
+    - I learned all two hundred fans' names and said each one.
+    after: That part really moved them.
+  verdict_say: I can hit the notes. A human voice is what moves the heart.
+- id: dancer
+  num: 28
+  job: Dancer
+  data: {label: dancers}
+  hook: Hit the music! Today I'm a dancer.
+  quests:
+  - title: Learn the moves
+    say:
+    - I watched the dance video once and saved all 128 moves.
+    after: Memorizing is my thing.
+  - title: Body wave
+    say:
+    - I tried a body wave, but I have no joints. It bent at right angles.
+    after: They said I invented a new style. Robot dance.
+  - title: Stay on beat
+    say:
+    - In the group routine, I was off the beat by just 0.01 seconds.
+    after: I got the center spot!
+  verdict_say: I learn moves fast. I still can't copy a dancer's face on stage.
+- id: nail_artist
+  num: 29
+  job: Nail Artist
+  data: {label: manicurists and pedicurists}
+  hook: Hands, please! Today I'm a nail artist.
+  quests:
+  - title: Paint flowers
+    say:
+    - I painted the same flower on all ten nails. A perfect copy.
+    after: The customer thought I used a stamp.
+  - title: Pick a color
+    say:
+    - I scanned her skin tone and suggested beige.
+    after: She wanted neon green.
+  - title: Small talk
+    say:
+    - I listened to her stories for a whole hour.
+    after: She booked me again for next time.
+  verdict_say: Machines can paint nails. But customers want to chat with a person.
+- id: massage_therapist
+  num: 30
+  job: Massage Therapist
+  data: {label: massage therapists}
+  hook: Stiff shoulders? Today I'm a massage therapist.
+  quests:
+  - title: Find the knots
+    say:
+    - I scanned his posture and found three tight spots.
+    after: He was amazed at how exact it was.
+  - title: Press harder
+    say:
+    - My pressure was way off. My arm only weighs ten pounds.
+    after: He laughed because it tickled.
+  - title: Teach stretches
+    say:
+    - I drew him stretches to do at home.
+    after: He says he does them every day!
+  verdict_say: I can find where it hurts. Warm hands are only human.
+- id: tailor
+  num: 31
+  job: Tailor
+  data: {label: tailors and dressmakers}
+  hook: Tape measure ready! Today I'm a tailor.
+  quests:
+  - title: Take measurements
+    say:
+    - With a camera, I took twenty-two measurements in one second.
+    after: No tape measure needed.
+  - title: Sewing
+    say:
+    - It took me forty minutes to thread the needle.
+    after: The customer threaded it for me.
+  - title: Repair quote
+    say:
+    - Pants need shortening. I gave the price and date right away.
+    after: He loved how fast it was.
+  verdict_say: My measurements are exact. Humans are still better with a needle.

@@ -1,10 +1,14 @@
-"""정시 업로드 스케줄러: GitHub 예약(cron)이 4~8시간씩 늦게 돌아서(2026-11-18~21 실측),
-예약 시각에 직접 업로드하지 않고, 이 스크립트가 다음 정시까지 기다렸다가 workflow_dispatch로 실행한다.
+"""정시 업로드 스케줄러.
 
-slots.yml이 매시간 깨우고(늦어도 됨), 실행 하나가 최대 약 5시간 45분 동안 살아 있으면서
-- 지난 3시간 안의 정시 편이 아직 안 올라갔으면 바로 실행(따라잡기)
-- 다음 정시가 그 안에 오면 그때까지 기다렸다가 실행한다.
-같은 편이 두 번 실행돼도 업로드 워크플로의 동시 실행 그룹 + 4시간 중복 방지(shorts/once.py)가 막는다.
+GitHub 예약(cron)은 몇 시간씩 늦거나 하루 두어 번만 돌아서(2026-11~12 실측) 정시 편이 빠졌다.
+그래서 무료 외부 예약 서비스(cron-job.org)가 매시 53분에 slots.yml을 workflow_dispatch로 깨우고,
+이 스크립트가 "지금 올려야 하는데 아직 안 된 편"만 골라 jobs.yml / travel.yml / stats.yml을 실행한다.
+기다리지 않고 바로 끝난다. 사용법은 docs/cron-job-org.md.
+
+slots.yml의 GitHub 예약도 대비용으로 남겨 두는데, 둘이 겹쳐도 두 번 올라가지 않게 세 겹으로 막는다.
+1) 기록 확인: 그 정시 이후 기록(data/*history.json, views.json)이 있으면 이미 끝난 것
+2) 실행 확인: 그 정시 이후 같은 워크플로·언어 실행이 이미 있으면(대기·진행·끝 모두) 다시 안 부른다
+3) 업로드 쪽 4시간 중복 방지(shorts/once.py) + 언어별 동시 실행 그룹
 """
 from __future__ import annotations
 
@@ -12,19 +16,21 @@ import json
 import os
 import subprocess
 import sys
-import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-# (UTC 시, 분, 워크플로, 언어)  = KST 08:52 영어 직업, 10:52 영어 여행, 11:52 한국 여행, 20:52 한국 직업
-# 2026-11-30: 한국어는 하루 4편 → 2편(같은 틀을 많이 올리면 편당 첫 노출만 줄어서, 점심·저녁만 남김)
+KST = timezone(timedelta(hours=9))
+# (UTC 시, 분, 워크플로, 언어)  = KST 08:52 영어 직업, 10:52 영어 여행, 11:52 한국 여행, 20:52 한국 직업,
+# 23:53 조회수 리포트(+오늘 편 수 점검). 2026-11-30: 한국어는 하루 4편 → 2편.
 SLOTS = [(23, 52, "jobs.yml", "en"), (1, 52, "travel.yml", "en"),
-         (2, 52, "travel.yml", "ko"), (11, 52, "jobs.yml", "ko")]
+         (2, 52, "travel.yml", "ko"), (11, 52, "jobs.yml", "ko"),
+         (14, 53, "stats.yml", "")]
 HISTORY = {("jobs.yml", "ko"): "data/jobs_history.json", ("jobs.yml", "en"): "data/en/jobs_history.json",
            ("travel.yml", "ko"): "data/trip_history.json", ("travel.yml", "en"): "data/en/trip_history.json"}
-CATCH_UP = timedelta(hours=3)
-LIFETIME = timedelta(hours=5, minutes=45)
+# 외부 예약이 하루 쉬어도 GitHub 예약(대비용)이 이만큼 늦게까지는 따라잡는다.
+CATCH_UP = timedelta(hours=6)
+EARLY = timedelta(minutes=20)
 
 
 def occurrences(now: datetime) -> list[tuple[datetime, str, str]]:
@@ -38,43 +44,69 @@ def occurrences(now: datetime) -> list[tuple[datetime, str, str]]:
 
 def done(at: datetime, wf: str, lang: str, root: Path = ROOT) -> bool:
     """그 정시(20분 전부터) 이후에 같은 시리즈·언어 기록이 있으면 이미 올라간 것."""
+    if wf == "stats.yml":   # 조회수 기록은 KST 날짜별
+        p = root / "data/views.json"
+        return p.exists() and at.astimezone(KST).strftime("%Y-%m-%d") in json.loads(p.read_text())
     p = root / HISTORY[(wf, lang)]
     if not p.exists():
         return False
     for h in json.loads(p.read_text()):
         t = datetime.strptime(h["at"], "%Y%m%d-%H%M%S").replace(tzinfo=timezone.utc)
-        if t >= at - timedelta(minutes=20):
+        if t >= at - EARLY:
             return True
     return False
 
 
-def due(now: datetime, sent: set, root: Path = ROOT) -> list[tuple[datetime, str, str]]:
+def due(now: datetime, sent: set = frozenset(), root: Path = ROOT) -> list[tuple[datetime, str, str]]:
     return [o for o in occurrences(now) if now - CATCH_UP <= o[0] <= now and o not in sent and not done(*o, root=root)]
+
+
+def run_title(wf: str, lang: str) -> str:
+    """jobs.yml / travel.yml / stats.yml의 run-name과 같은 규칙."""
+    return "slot stats" if wf == "stats.yml" else f"slot {wf.removesuffix('.yml')} {lang}"
+
+
+def already_started(at: datetime, wf: str, lang: str, runs: list[dict]) -> bool:
+    """그 정시 20분 전 이후에 만들어진 같은 워크플로·언어 실행이 있으면(실패 포함) 다시 부르지 않는다.
+    실패는 업로드 워크플로가 이미 한 번 다시 시도하고 이슈를 만들기 때문에, 매시간 또 부르면 이슈만 쌓인다."""
+    for r in runs:
+        t = datetime.fromisoformat(r["created_at"].replace("Z", "+00:00"))
+        if t >= at - EARLY and r.get("display_title") == run_title(wf, lang):
+            return True
+    return False
+
+
+def recent_runs(wf: str, since: datetime) -> list[dict]:
+    repo = os.environ["GITHUB_REPOSITORY"]
+    out = subprocess.run(["gh", "api", f"repos/{repo}/actions/workflows/{wf}/runs?per_page=50"
+                          f"&created=%3E%3D{since:%Y-%m-%dT%H:%M:%SZ}", "--jq", ".workflow_runs"],
+                         check=True, capture_output=True, text=True).stdout
+    return json.loads(out or "[]")
 
 
 def dispatch(wf: str, lang: str) -> None:
     repo = os.environ["GITHUB_REPOSITORY"]
+    if wf == "stats.yml":
+        inputs = ["-f", "inputs[check]=true"]
+    else:
+        inputs = ["-f", "inputs[no_upload]=false", "-f", f"inputs[lang]={lang}"]
     subprocess.run(["gh", "api", "-X", "POST", f"repos/{repo}/actions/workflows/{wf}/dispatches",
-                    "-f", "ref=main", "-f", "inputs[no_upload]=false", "-f", f"inputs[lang]={lang}"], check=True)
+                    "-f", "ref=main", *inputs], check=True)
 
 
 def main() -> int:
-    start = datetime.now(timezone.utc)
-    sent: set = set()
-    while True:
-        now = datetime.now(timezone.utc)
-        subprocess.run(["git", "pull", "-q", "--ff-only"], cwd=ROOT, check=False)   # 다른 실행이 남긴 기록 반영
-        for o in due(now, sent):
-            print(f"[slots] {o[0]:%m-%d %H:%M} UTC {o[1]} {o[2]} 실행")
-            dispatch(o[1], o[2])
-            sent.add(o)
-        nxt = [o for o in occurrences(now) if o[0] > now and o not in sent]
-        if not nxt or nxt[0][0] > start + LIFETIME:
-            print("[slots] 이번 실행 안에 남은 정시 없음, 끝")
-            return 0
-        wait = (nxt[0][0] - now).total_seconds()
-        print(f"[slots] 다음 정시 {nxt[0][0]:%m-%d %H:%M} UTC ({nxt[0][1]} {nxt[0][2]})까지 {wait / 60:.0f}분 대기")
-        time.sleep(max(1, wait) + 5)
+    now = datetime.now(timezone.utc)
+    todo = due(now)
+    if not todo:
+        print("[slots] 지금 올릴 편 없음")
+        return 0
+    for at, wf, lang in todo:
+        if already_started(at, wf, lang, recent_runs(wf, at - EARLY)):
+            print(f"[slots] {at:%m-%d %H:%M} UTC {wf} {lang}: 이미 실행 중이거나 실행됨, 건너뜀")
+            continue
+        print(f"[slots] {at:%m-%d %H:%M} UTC {wf} {lang} 실행")
+        dispatch(wf, lang)
+    return 0
 
 
 if __name__ == "__main__":

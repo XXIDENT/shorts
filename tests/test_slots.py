@@ -1,5 +1,5 @@
 import json
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 
 from scripts import slot_scheduler as S
 
@@ -10,20 +10,51 @@ def _hist(tmp, rel, stamps):
     p.write_text(json.dumps([{"at": s} for s in stamps]))
 
 
-def test_due_and_done(tmp_path):
+def _empty(tmp):
     for rel in S.HISTORY.values():
-        _hist(tmp_path, rel, [])
-    now = datetime(2026, 11, 21, 12, 0, tzinfo=timezone.utc)   # KST 21:00
-    d = S.due(now, set(), root=tmp_path)
-    assert [(o[1], o[2]) for o in d] == [("jobs.yml", "ko")]   # 11:52 한국 직업만 (02:52 한국 여행은 3시간 넘음)
+        _hist(tmp, rel, [])
+    (tmp / "data/views.json").write_text("{}")
+
+
+def test_due_and_done(tmp_path):
+    _empty(tmp_path)
+    now = datetime(2026, 11, 21, 11, 53, tzinfo=timezone.utc)   # KST 20:53, cron-job.org 정시 호출
+    d = S.due(now, root=tmp_path)
+    # 6시간 안에는 11:52 한국 직업만 (02:52 한국 여행은 6시간 넘음)
+    assert [(o[1], o[2]) for o in d] == [("jobs.yml", "ko")]
     _hist(tmp_path, "data/jobs_history.json", ["20261121-115500"])
-    assert S.due(now, set(), root=tmp_path) == []
+    assert S.due(now, root=tmp_path) == []
     # 전날 기록은 오늘 정시를 채우지 않는다
     _hist(tmp_path, "data/jobs_history.json", ["20261120-115500"])
-    assert len(S.due(now, set(), root=tmp_path)) == 1
+    assert len(S.due(now, root=tmp_path)) == 1
 
 
-def test_four_slots_a_day():
+def test_catch_up_when_late(tmp_path):
+    _empty(tmp_path)
+    now = datetime(2026, 11, 21, 6, 17, tzinfo=timezone.utc)   # 대비용 GitHub 예약이 늦게 돈 경우
+    got = {(o[1], o[2]) for o in S.due(now, root=tmp_path)}
+    assert got == {("travel.yml", "en"), ("travel.yml", "ko")}   # 전날 23:52 영어 직업은 6시간 넘음
+
+
+def test_stats_done_by_kst_date(tmp_path):
+    _empty(tmp_path)
+    now = datetime(2026, 11, 21, 14, 53, tzinfo=timezone.utc)
+    assert ("stats.yml", "") in {(o[1], o[2]) for o in S.due(now, root=tmp_path)}
+    (tmp_path / "data/views.json").write_text(json.dumps({"2026-11-21": {}}))
+    assert ("stats.yml", "") not in {(o[1], o[2]) for o in S.due(now, root=tmp_path)}
+
+
+def test_already_started():
+    at = datetime(2026, 11, 21, 11, 52, tzinfo=timezone.utc)
+    runs = [{"created_at": "2026-11-21T11:53:10Z", "display_title": "slot jobs ko"}]
+    assert S.already_started(at, "jobs.yml", "ko", runs)
+    assert not S.already_started(at, "jobs.yml", "en", runs)
+    old = [{"created_at": "2026-11-20T11:53:10Z", "display_title": "slot jobs ko"}]
+    assert not S.already_started(at, "jobs.yml", "ko", old)
+    assert S.run_title("stats.yml", "") == "slot stats"
+
+
+def test_four_uploads_a_day():
     occ = S.occurrences(datetime(2026, 11, 21, 12, tzinfo=timezone.utc))
-    day = [o for o in occ if o[0].date() == datetime(2026, 11, 21).date()]
+    day = [o for o in occ if o[0].date() == datetime(2026, 11, 21).date() and o[1] != "stats.yml"]
     assert len(day) == 4 and sum(o[2] == "en" for o in day) == 2

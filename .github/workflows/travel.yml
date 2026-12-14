@@ -1,7 +1,10 @@
 name: 모니 세계여행 쇼츠 (픽셀 3D)
 
+# 스케줄러(slots.yml)가 이 이름으로 이미 실행됐는지 확인한다(scripts/slot_scheduler.py run_title)
+run-name: ${{ github.event_name == 'workflow_dispatch' && inputs.no_upload == 'false' && format('slot travel {0}', inputs.lang || 'ko') || github.workflow }}
+
 on:
-  # 정시 업로드는 slots.yml(스케줄러)이 workflow_dispatch로 실행한다(GitHub 예약이 4~8시간 늦어서 직접 예약은 안 씀).
+  # 정시 업로드는 slots.yml(스케줄러, cron-job.org가 매시 깨움)이 workflow_dispatch로 실행한다.
   workflow_dispatch:
     inputs:
       country:

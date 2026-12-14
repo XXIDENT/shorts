@@ -88,5 +88,10 @@
     "trip": "china",
     "at": "20261213-015238",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "morocco",
+    "at": "20261214-054411",
+    "video_id": "make:Accepted"
   }
 ]

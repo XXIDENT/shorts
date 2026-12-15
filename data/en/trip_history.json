@@ -93,5 +93,10 @@
     "trip": "morocco",
     "at": "20261214-054411",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "peru",
+    "at": "20261215-020500",
+    "video_id": "make:Accepted"
   }
 ]

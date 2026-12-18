@@ -153,5 +153,10 @@
     "trip": "osaka",
     "at": "20261217-083425",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "hawaii",
+    "at": "20261218-064353",
+    "video_id": "make:Accepted"
   }
 ]

@@ -592,3 +592,117 @@ episodes:
     - Pants need shortening. I gave the price and date right away.
     after: He loved how fast it was.
   verdict_say: My measurements are exact. Humans are still better with a needle.
+- id: realtor
+  num: 32
+  job: Realtor
+  data: {label: real estate sales agents}
+  hook: Here to see a home? Today I'm a realtor.
+  quests:
+  - title: Find the right home
+    say:
+    - Out of two thousand listings, I found three perfect matches.
+    after: The client wants to go see them right now.
+  - title: Show the home
+    say:
+    - I said this home gets 82 percent southern sunlight.
+    after: The client wanted a feeling, not a number.
+  - title: Check the papers
+    say:
+    - I checked the property records for every risky item.
+    after: The client finally relaxed.
+  verdict_say: I find listings fast. Humans know the feel of a neighborhood.
+- id: insurance_agent
+  num: 33
+  job: Insurance Agent
+  data: {label: insurance sales agents}
+  hook: Selling peace of mind! Today I'm an insurance agent.
+  quests:
+  - title: Compare plans
+    say:
+    - I compared three hundred plans and found the cheapest one.
+    after: My client cut their bill in half.
+  - title: Sales call
+    say:
+    - The moment they picked up, I started reading clause twelve.
+    after: They hung up after one sentence.
+  - title: File a claim
+    say:
+    - I sorted the accident papers and helped file the claim.
+    after: The money arrived the very next day.
+  verdict_say: Machines win at comparing. People still need someone to call in hard times.
+- id: tour_guide
+  num: 34
+  job: Tour Guide
+  data: {label: tour guides}
+  hook: Follow the flag! Today I'm a tour guide.
+  quests:
+  - title: History talk
+    say:
+    - I gave the exact year for every single building.
+    after: Everyone was just taking photos.
+  - title: Pick a restaurant
+    say:
+    - I scanned ten thousand reviews to pick the best restaurant.
+    after: The line was two hours long.
+  - title: Lost tourist
+    say:
+    - One tourist vanished. I tracked them down in three minutes.
+    after: They were buying ice cream.
+  verdict_say: I know tons of facts. The fun of a trip is a guide who laughs with you.
+- id: reporter
+  num: 35
+  job: Reporter
+  data: {label: reporters and correspondents}
+  hook: Reporting live from the scene! Today I'm a reporter.
+  quests:
+  - title: Breaking news
+    say:
+    - Thirty seconds after it happened, my first draft was done.
+    after: We posted it first.
+  - title: Interview
+    say:
+    - A witness interview. I asked ten questions at once.
+    after: The witness ran away.
+  - title: Fact check
+    say:
+    - I checked three rumors against the records. Two were fake.
+    after: The editor praised me.
+  verdict_say: I write fast. Getting people to open up on the scene is the reporter's job.
+- id: writer
+  num: 36
+  job: Writer
+  data: {label: writers and authors}
+  hook: The first line is always the hardest. Today I'm a writer.
+  quests:
+  - title: Write a novel
+    say:
+    - I wrote a whole novel in an hour. Two hundred pages!
+    after: The editor said it's way too long.
+  - title: Touching scene
+    say:
+    - I wrote a scene where the hero cries...
+    after: Not a single reader cried.
+  - title: Research
+    say:
+    - I found and sorted every record about old village markets.
+    after: The author wants me on research only.
+  verdict_say: I can help with research and drafts. Lines that touch hearts are human.
+- id: counselor
+  num: 37
+  job: Counselor
+  data: {label: counselors and psychologists}
+  hook: Have a seat and relax. Today I'm a counselor.
+  quests:
+  - title: Just listen
+    say:
+    - I listened to my client for a full hour without interrupting.
+    after: They thanked me for listening.
+  - title: Offer solutions
+    say:
+    - Five worries, and I gave fifty solutions right away.
+    after: They just needed someone to understand.
+  - title: Tidy the notes
+    say:
+    - I organized the session notes and prepped the next session.
+    after: My mentor got to go home early.
+  verdict_say: I can help with notes. Opening up happens between people.

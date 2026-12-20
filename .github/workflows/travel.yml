@@ -99,8 +99,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/trip_history.json data/en/trip_history.json 2>/dev/null || git add data/trip_history.json 2>/dev/null || exit 0
           git commit -m "기록: 세계여행 쇼츠 $(date -u +%F)" || exit 0
-          git pull --rebase
-          git push
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep $((i*15)); done; exit 1
 
       - name: 실패하면 이슈로 알림
         if: failure() && github.event_name != 'pull_request'

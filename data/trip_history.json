@@ -163,5 +163,10 @@
     "trip": "danang",
     "at": "20261219-081122",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "rovaniemi",
+    "at": "20261220-063346",
+    "video_id": "make:Accepted"
   }
 ]

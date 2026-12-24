@@ -91,7 +91,7 @@ Actions 탭 → **채널 관리** → Run workflow
 | 11:53 | 한국 세계여행 |
 | 20:53 | 한국 직업체험 |
 
-GitHub 예약 실행은 하루 두어 번만 돌아서 정시 예약은 **cron-job.org(무료)**가 맡습니다. 매시 53분에 `slots.yml`을 깨우면 `scripts/slot_scheduler.py`가 그 시각 편만 실행합니다. 설정법은 [docs/cron-job-org.md](docs/cron-job-org.md). GitHub 예약은 대비용으로 남겨 두었고, 겹쳐도 두 번 올라가지 않습니다(기록·실행 확인 + `shorts/once.py` 4시간 중복 방지). 세계 랭킹·트렌드(`daily.yml`)는 수동 실행 전용이에요.
+GitHub 예약 실행은 하루 두어 번만 돌아서 `slots.yml`이 **스스로 이어 달립니다**. `scripts/slot_scheduler.py`가 그 시각 편을 실행하고, 다음 정시까지(최대 5시간) 기다렸다가 자기 자신을 다시 실행합니다. GitHub 예약은 이어 달리기가 끊겼을 때의 대비용이고, 겹쳐도 두 번 올라가지 않습니다(기록·실행 확인 + `shorts/once.py` 4시간 중복 방지). 세계 랭킹·트렌드(`daily.yml`)는 수동 실행 전용이에요.
 
 ## 조회수 리포트 (매일 23:53)
 

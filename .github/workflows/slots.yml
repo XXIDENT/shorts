@@ -1,9 +1,9 @@
 name: 정시 업로드 스케줄러
 
-# cron-job.org(무료)가 매시 53분에 이 워크플로를 workflow_dispatch로 깨운다(설정: docs/cron-job-org.md).
-# 스케줄러는 기다리지 않고, 지금 올려야 하는데 아직 안 된 편만 jobs.yml / travel.yml / stats.yml로 실행하고 끝난다.
-# 아래 GitHub 예약은 cron-job.org가 멈췄을 때를 위한 대비용(하루 두어 번만 돌아도 6시간 안의 빠진 편을 따라잡음).
-# 둘이 겹쳐도 기록·실행 확인 + 4시간 중복 방지로 두 번 올라가지 않는다.
+# 스스로 이어 달리는 스케줄러(외부 서비스·토큰 필요 없음):
+#   빠진 편 실행 → 다음 정시까지 대기(최대 5시간) → 자기 자신을 다시 실행
+# 아래 GitHub 예약은 이어 달리기가 끊겼을 때 다시 살리는 대비용. 이미 도는 중이면 차례를 기다렸다가 이어받는다.
+# 멈추려면 Actions 탭에서 이 워크플로를 Disable하고 실행 중인 것을 취소한다.
 on:
   schedule:
     - cron: "17 * * * *"
@@ -20,10 +20,17 @@ concurrency:
 jobs:
   dispatch:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - name: 빠진 정시 편 실행
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: python3 scripts/slot_scheduler.py
+      # 위가 실패해도 이어 달리기는 계속한다(취소했을 때만 멈춤)
+      - name: 다음 정시까지 대기
+        if: ${{ !cancelled() }}
+        run: python3 scripts/slot_scheduler.py wait
+      - name: 다음 실행 이어 달리기
+        if: ${{ !cancelled() }}
+        run: for i in 1 2 3; do python3 scripts/slot_scheduler.py chain && exit 0; sleep $((i*20)); done; exit 1

@@ -1,11 +1,10 @@
 """정시 업로드 스케줄러.
 
 GitHub 예약(cron)은 몇 시간씩 늦거나 하루 두어 번만 돌아서(2026-11~12 실측) 정시 편이 빠졌다.
-그래서 무료 외부 예약 서비스(cron-job.org)가 매시 53분에 slots.yml을 workflow_dispatch로 깨우고,
-이 스크립트가 "지금 올려야 하는데 아직 안 된 편"만 골라 jobs.yml / travel.yml / stats.yml을 실행한다.
-기다리지 않고 바로 끝난다. 사용법은 docs/cron-job-org.md.
+그래서 slots.yml이 스스로 이어 달린다: 지금 올려야 하는데 아직 안 된 편을 실행하고(인자 없음),
+다음 정시까지 기다린 뒤(wait) 자기 자신을 다시 실행한다(chain). GitHub 예약 시각에 기대지 않는다.
 
-slots.yml의 GitHub 예약도 대비용으로 남겨 두는데, 둘이 겹쳐도 두 번 올라가지 않게 세 겹으로 막는다.
+GitHub 예약은 이어 달리기가 끊겼을 때 다시 살리는 대비용으로 남겨 두는데, 둘이 겹쳐도 두 번 올라가지 않게 세 겹으로 막는다.
 1) 기록 확인: 그 정시 이후 기록(data/*history.json, views.json)이 있으면 이미 끝난 것
 2) 실행 확인: 그 정시 이후 같은 워크플로·언어 실행이 이미 있으면(대기·진행·끝 모두) 다시 안 부른다
 3) 업로드 쪽 4시간 중복 방지(shorts/once.py) + 언어별 동시 실행 그룹
@@ -16,6 +15,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -28,9 +28,13 @@ SLOTS = [(23, 52, "jobs.yml", "en"), (1, 52, "travel.yml", "en"),
          (14, 53, "stats.yml", "")]
 HISTORY = {("jobs.yml", "ko"): "data/jobs_history.json", ("jobs.yml", "en"): "data/en/jobs_history.json",
            ("travel.yml", "ko"): "data/trip_history.json", ("travel.yml", "en"): "data/en/trip_history.json"}
-# 외부 예약이 하루 쉬어도 GitHub 예약(대비용)이 이만큼 늦게까지는 따라잡는다.
+# 이어 달리기가 끊겨도 이만큼 늦게까지는 빠진 편을 따라잡는다.
 CATCH_UP = timedelta(hours=6)
 EARLY = timedelta(minutes=20)
+# GitHub 작업 하나는 최대 6시간이라 5시간마다 끊어서 이어 간다. 최소 대기는 오류 때 연달아 도는 것을 막는다.
+MAX_WAIT = timedelta(hours=5)
+MIN_WAIT = timedelta(minutes=1)
+AFTER_SLOT = timedelta(seconds=20)   # 정시를 살짝 지나서 깨어나야 due()에 잡힌다
 
 
 def occurrences(now: datetime) -> list[tuple[datetime, str, str]]:
@@ -94,7 +98,36 @@ def dispatch(wf: str, lang: str) -> None:
                     "-f", "ref=main", *inputs], check=True)
 
 
+def wait_time(now: datetime) -> timedelta:
+    """다음 정시까지 기다릴 시간(최소 1분, 최대 5시간)."""
+    nxt = min(o[0] for o in occurrences(now) if o[0] > now)
+    return max(MIN_WAIT, min(MAX_WAIT, nxt + AFTER_SLOT - now))
+
+
+def waiting(runs: list[dict]) -> bool:
+    """이미 차례를 기다리는 스케줄러가 있으면 그 실행이 이어받는다."""
+    return any(r.get("status") in ("queued", "pending", "waiting", "requested") for r in runs)
+
+
+def chain() -> None:
+    if waiting(recent_runs("slots.yml", datetime.now(timezone.utc) - timedelta(days=1))):
+        print("[slots] 대기 중인 실행이 이어받음")
+        return
+    repo = os.environ["GITHUB_REPOSITORY"]
+    subprocess.run(["gh", "api", "-X", "POST", f"repos/{repo}/actions/workflows/slots.yml/dispatches",
+                    "-f", "ref=main"], check=True)
+    print("[slots] 다음 실행 예약함")
+
+
 def main() -> int:
+    if sys.argv[1:] == ["wait"]:
+        w = wait_time(datetime.now(timezone.utc))
+        print(f"[slots] {w} 기다림", flush=True)
+        time.sleep(w.total_seconds())
+        return 0
+    if sys.argv[1:] == ["chain"]:
+        chain()
+        return 0
     now = datetime.now(timezone.utc)
     todo = due(now)
     if not todo:

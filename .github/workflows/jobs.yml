@@ -4,7 +4,7 @@ name: 픽셀 직업체험 쇼츠
 run-name: ${{ github.event_name == 'workflow_dispatch' && inputs.no_upload == 'false' && format('slot jobs {0}', inputs.lang || 'ko') || github.workflow }}
 
 on:
-  # 정시 업로드는 slots.yml(스케줄러, cron-job.org가 매시 깨움)이 workflow_dispatch로 실행한다.
+  # 정시 업로드는 slots.yml(스스로 이어 달리는 스케줄러)이 workflow_dispatch로 실행한다.
   workflow_dispatch:
     inputs:
       job:

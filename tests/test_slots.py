@@ -58,3 +58,20 @@ def test_four_uploads_a_day():
     occ = S.occurrences(datetime(2026, 11, 21, 12, tzinfo=timezone.utc))
     day = [o for o in occ if o[0].date() == datetime(2026, 11, 21).date() and o[1] != "stats.yml"]
     assert len(day) == 4 and sum(o[2] == "en" for o in day) == 2
+
+
+def test_wait_until_next_slot():
+    def w(*a):
+        return S.wait_time(datetime(2026, 12, 24, *a, tzinfo=timezone.utc)).total_seconds()
+    assert w(10, 52) == 3620                       # 11:52 한국 직업까지 1시간 + 20초
+    assert w(3, 0) == S.MAX_WAIT.total_seconds()   # 다음 정시가 멀면 5시간에서 끊음
+    assert w(11, 51, 59) == 60                     # 최소 1분
+    assert w(23, 53) == 2 * 3600 - 60 + 20         # 자정을 넘어 01:52
+    # 깨어난 시각에는 그 편이 바로 잡힌다
+    now = datetime(2026, 12, 24, 10, 52, tzinfo=timezone.utc)
+    assert any(now < o[0] <= now + S.wait_time(now) for o in S.occurrences(now))
+
+
+def test_chain_hands_over_to_waiting_run():
+    assert S.waiting([{"status": "in_progress"}, {"status": "pending"}])
+    assert not S.waiting([{"status": "in_progress"}, {"status": "completed"}])

@@ -173,5 +173,10 @@
     "trip": "la",
     "at": "20261223-032620",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "stockholm",
+    "at": "20261224-051702",
+    "video_id": "make:Accepted"
   }
 ]

@@ -178,5 +178,10 @@
     "trip": "stockholm",
     "at": "20261224-051702",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "reykjavik",
+    "at": "20261225-025340",
+    "video_id": "make:Accepted"
   }
 ]

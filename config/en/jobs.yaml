@@ -706,3 +706,117 @@ episodes:
     - I organized the session notes and prepped the next session.
     after: My mentor got to go home early.
   verdict_say: I can help with notes. Opening up happens between people.
+- id: kindergarten_teacher
+  num: 38
+  job: Kindergarten Teacher
+  data: {label: kindergarten teachers}
+  hook: Hi, kids! Today I'm a kindergarten teacher.
+  quests:
+  - title: Story time
+    say:
+    - I read the storybook in ten different voices.
+    after: The wolf voice got a round of applause.
+  - title: Nap time
+    say:
+    - It's nap time, but my screen is way too bright.
+    after: Everyone just stared at my screen.
+  - title: Stop a fight
+    say:
+    - A fight over blocks! I split them up perfectly evenly.
+    after: They both only wanted the red ones.
+  verdict_say: Kids don't calm down with numbers. They need a teacher who hugs.
+- id: dog_trainer
+  num: 39
+  job: Dog Trainer
+  data: {label: animal trainers}
+  hook: Sit! Today I'm a dog trainer.
+  quests:
+  - title: Teach sit
+    say:
+    - I said sit a thousand times, in the exact same tone.
+    after: The puppy treated me like background noise.
+  - title: Treat timing
+    say:
+    - A treat within half a second of a good move. Perfect timing.
+    after: It finally sat!
+  - title: Walk report
+    say:
+    - I logged the walk distance and behavior for the owner.
+    after: The owner loved the charts.
+  verdict_say: I'm good at records. Dogs like praise from people more than me.
+- id: app_developer
+  num: 40
+  job: App Developer
+  data: {label: software developers}
+  hook: Start coding! Today I'm an app developer.
+  quests:
+  - title: Make buttons
+    say:
+    - I made a hundred buttons in ten seconds.
+    after: But they all did the same thing.
+  - title: Fix a bug
+    say:
+    - I fixed one bug, and two new bugs appeared.
+    after: Developers say that's normal.
+  - title: Planning meeting
+    say:
+    - I asked what features people actually want.
+    after: They said that's the hardest question.
+  verdict_say: I write code fast too. Deciding what to build is a human job.
+- id: fashion_designer
+  num: 41
+  job: Fashion Designer
+  data: {label: fashion designers}
+  hook: To the runway! Today I'm a fashion designer.
+  quests:
+  - title: Trend forecast
+    say:
+    - I scanned a million photos to predict next year's color.
+    after: It's purple. Write that down.
+  - title: New design
+    say:
+    - I mixed a thousand popular outfits into a brand-new one.
+    after: They said it looks like something they've seen.
+  - title: Size chart
+    say:
+    - I built a twelve-size chart in one minute.
+    after: The factory loved it.
+  verdict_say: I'll do the analysis. Truly new style comes from human minds.
+- id: interior_designer
+  num: 42
+  job: Interior Designer
+  data: {label: interior designers}
+  hook: Let's change this home! Today I'm an interior designer.
+  quests:
+  - title: Move the furniture
+    say:
+    - I mapped how people walk and moved the sofa.
+    after: The room looks bigger!
+  - title: Pick colors
+    say:
+    - I painted everything the most popular white on record.
+    after: They said it looks like a hospital.
+  - title: Stay on budget
+    say:
+    - I planned the furniture list inside the budget. One cent left.
+    after: The client was amazed.
+  verdict_say: I help with the math. Feeling whose home it is takes a human.
+- id: fitness_trainer
+  num: 43
+  job: Fitness Trainer
+  data: {label: fitness trainers}
+  hook: One more rep! Today I'm a fitness trainer.
+  quests:
+  - title: Fix the form
+    say:
+    - I analyzed the squat and fixed the knee angle.
+    after: Their back hurts less now.
+  - title: Show a push-up
+    say:
+    - Push-up demo time. My arms are really short.
+    after: The member did the demo for me.
+  - title: Cheer them on
+    say:
+    - Last rep! I had a hundred cheers ready.
+    after: They did it!
+  verdict_say: I can check form. A human voice keeps you going when you want to quit.

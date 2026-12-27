@@ -188,5 +188,10 @@
     "trip": "brussels",
     "at": "20261226-025335",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "dubrovnik",
+    "at": "20261227-025305",
+    "video_id": "make:Accepted"
   }
 ]

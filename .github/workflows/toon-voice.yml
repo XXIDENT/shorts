@@ -1,0 +1,22 @@
+name: 만화체 샘플 음성
+# 만화체 샘플 대본이 바뀌면 음성만 만들어 'previews' 릴리스에 올린다(영상 업로드 없음).
+on:
+  push:
+    branches: ["claude/project-thread-r4kiof"]
+    paths: ["shorts/toon/*.json", ".github/workflows/toon-voice.yml"]
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q edge-tts requests
+      - run: |
+          python -m shorts.toon.voice shorts/toon/vietnam.json voice
+          tar czf toon-voice-vietnam.tgz -C voice .
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh release upload previews toon-voice-vietnam.tgz --clobber

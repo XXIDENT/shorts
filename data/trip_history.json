@@ -198,5 +198,10 @@
     "trip": "copenhagen",
     "at": "20261228-025318",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "kyoto",
+    "at": "20261229-025349",
+    "video_id": "make:Accepted"
   }
 ]

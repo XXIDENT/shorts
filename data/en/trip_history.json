@@ -163,5 +163,10 @@
     "trip": "rovaniemi",
     "at": "20261230-015355",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "la",
+    "at": "20261231-015313",
+    "video_id": "make:Accepted"
   }
 ]

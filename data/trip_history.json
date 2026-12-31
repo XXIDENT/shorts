@@ -208,5 +208,10 @@
     "trip": "sapporo",
     "at": "20261230-025312",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "shanghai",
+    "at": "20261231-025307",
+    "video_id": "make:Accepted"
   }
 ]

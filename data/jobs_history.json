@@ -258,5 +258,10 @@
     "job": "event_planner",
     "at": "20261230-115309",
     "video_id": "make:Accepted"
+  },
+  {
+    "job": "secretary",
+    "at": "20261231-115308",
+    "video_id": "make:Accepted"
   }
 ]

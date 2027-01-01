@@ -213,5 +213,10 @@
     "trip": "shanghai",
     "at": "20261231-025307",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "chiangmai",
+    "at": "20270101-030548",
+    "video_id": "make:Accepted"
   }
 ]

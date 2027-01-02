@@ -218,5 +218,10 @@
     "trip": "chiangmai",
     "at": "20270101-030548",
     "video_id": "make:Accepted"
+  },
+  {
+    "trip": "phuket",
+    "at": "20270102-025301",
+    "video_id": "make:Accepted"
   }
 ]
